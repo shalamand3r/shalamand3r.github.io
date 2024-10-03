@@ -11,7 +11,8 @@
           "class": "DepictionButtonView",
           "text": "Original Tweak",
           "action": "https://github.com/raulsaeed/TikTokPlusPlus",
-          "tintColor": "#2f1464"
+          "tintColor": "#2f1464",
+          "openExternal": true
         },
         {
           "class": "DepictionSeparatorView"
@@ -44,7 +45,8 @@
           "class": "DepictionButtonView",
           "text": "Join the Discord",
           "action": "https://discord.gg/twwttTGSuk",
-          "tintColor": "#5865f2"
+          "tintColor": "#5165f6",
+          "openExternal": true
         },
         {
           "class": "DepictionSeparatorView"
@@ -57,11 +59,6 @@
         {
           "title": "Last Updated",
           "text": "10/01/24",
-          "class": "DepictionTableTextView"
-        },
-        {
-          "title": "Developer",
-          "text": "raulsaeed",
           "class": "DepictionTableTextView"
         },
         {
@@ -104,7 +101,8 @@
           "class": "DepictionButtonView",
           "text": "Original Tweak",
           "action": "https://github.com/raulsaeed/TikTokPlusPlus",
-          "tintColor": "#2f1464"
+          "tintColor": "#2f1464",
+          "openExternal": true
         },
         {
           "class": "DepictionSeparatorView"
@@ -125,7 +123,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 1.1.1\n- 🆕 Enable transparent comment section\n- 🆕 Option to stop video looping\n- 🔧 Fixed button images"
+          "markdown": "### 1.1.1\n- 🆕 Enable transparent comment section\n- 🆕 Option to stop video looping\n- 🛠️ Fixed button images"
         },
         {
           "class": "DepictionSeparatorView"
@@ -141,7 +139,8 @@
           "class": "DepictionButtonView",
           "text": "Join the Discord",
           "action": "https://discord.gg/twwttTGSuk",
-          "tintColor": "#5865f2"
+          "tintColor": "#5165f6",
+          "openExternal": true
         },
         {
           "class": "DepictionSeparatorView"
@@ -154,11 +153,6 @@
         {
           "title": "Last Updated",
           "text": "10/01/24",
-          "class": "DepictionTableTextView"
-        },
-        {
-          "title": "Developer",
-          "text": "raulsaeed",
           "class": "DepictionTableTextView"
         },
         {
