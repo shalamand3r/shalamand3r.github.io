@@ -26,7 +26,7 @@
           "class": "DepictionSeparatorView"
         },
         {
-          "markdown": "### Customization:\n- 👁️‍🗨️ Show/Hide UI elements\n- 🛑 Disable pull-to-refresh\n- ⛔ Disable sensitive content warnings\n- 🖊️ Larger character limit (comments + bio)\n- 🕒 Force enable video progress bar\n- ✔️ Display a fake checkmark (CLIENT)\n- 🔢 Spoof follower/following count (CLIENT)\n",
+          "markdown": "### Customization:\n- 👁️‍🗨️ Show/Hide UI elements\n- 🛑 Disable pull-to-refresh\n- ⛔ Disable sensitive content warnings\n- 🖊️ Larger character limit (comments + bio)\n- 🕒 Force enable video progress bar\n",
           "useSpacing": true,
           "class": "DepictionMarkdownView"
         },
@@ -34,9 +34,12 @@
           "class": "DepictionSeparatorView"
         },
         {
-          "markdown": "### Spoofing & Privacy:\n- ✅ Confirm likes/comments/follows\n- 🌎 Region spoofing\n- 🔒 Lock app with biometrics\n",
+          "markdown": "### Spoofing & Privacy:\n- ✅ Confirm likes/comments/follows\n- 🌎 Region spoofing\n- 🔢 Spoof follower/following count (CLIENT)\n- 🔒 Lock app with biometrics\n",
           "useSpacing": true,
           "class": "DepictionMarkdownView"
+        },
+        {
+          "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionButtonView",
@@ -44,10 +47,6 @@
           "action": "https://discord.gg/twwttTGSuk",
           "openExternal": true,
           "tintColor": "#5865f2"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 8
         }
       ]
     },
@@ -91,15 +90,14 @@
           "markdown": "### 1.0.1\n- 🎉 Initial Release"
         },
         {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionButtonView",
           "text": "Join the Discord",
           "action": "https://discord.gg/twwttTGSuk",
           "openExternal": true,
           "tintColor": "#5865f2"
-        },
-        {
-          "class": "DepictionSpacerView",
-          "spacing": 8
         }
       ]
     }
