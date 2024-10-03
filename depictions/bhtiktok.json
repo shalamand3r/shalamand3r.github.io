@@ -114,16 +114,25 @@
           "markdown": "### 1.3.1\n- 🆕 Added a share sheet toggle"
         },
         {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "### 1.2.1\n- 🆕 Added the ability to download HD Videos\n\n"
         },
         {
-          "class": "DepictionMarkdownView",
-          "markdown": "### 1.1.1\n- 🆕 Enable transparent comment section\n- 🆕 Option to stop video looping\n- Fixed button images"
+          "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### 1.0.1\n- 🆕 Now supports iOS 17.0!"
+          "markdown": "### 1.1.1\n- 🆕 Enable transparent comment section\n- 🆕 Option to stop video looping\n- 🔧 Fixed button images"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.0.1\n- 🆕 Initial Release"
         },
         {
           "class": "DepictionSeparatorView"
