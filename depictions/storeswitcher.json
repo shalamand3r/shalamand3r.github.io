@@ -1,6 +1,6 @@
 {
   "minVersion": "0.1",
-  "headerImage": "https://github.com/shalamand3r/shalamand3r.github.io/blob/main/banners/tweaksettings.png?raw=true",
+  "headerImage": "https://github.com/shalamand3r/shalamand3r.github.io/blob/main/banners/storeswitcher.png?raw=true",
   "tintColor": "#213b4c",
   "tabs": [
     {
@@ -18,7 +18,7 @@
           "class": "DepictionSeparatorView"
         },
         {
-          "markdown": "### Features:\n- 🔄 Easily switch App Store accounts\n- 🔘 Adds a button in the account page of the App Store",
+          "markdown": "### Features:\n- 🔄 Easily switch App Store accounts\n- 🔘 Adds a button in the account section of the App Store (your profile picture)",
           "useSpacing": true,
           "class": "DepictionMarkdownView"
         },
@@ -26,9 +26,12 @@
           "class": "DepictionSeparatorView"
         },
         {
-          "markdown": "### Notes:\n- ‼️ Only previously signed-in accounts will show in the switcher menu. To add a new account, simply login to the App Store with a different account.",
+          "markdown": "### Notes:\n- ‼️ Only previously signed-in accounts will show in the switcher\n- 🔑 To add a new account, simply login to the App Store with another account",
           "useSpacing": true,
           "class": "DepictionMarkdownView"
+        },
+        {
+          "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionButtonView",
