@@ -53,8 +53,14 @@
           "markdown": "### Installing custom fonts:\n1. ⬇️ Download a .ttf font from Google Fonts\n2. 📂 Move the font to **/var/containers/Bundle/Application/.jbroot-XYZ/Library/A-Font**\n3. ✅ Apply the font and respring"
         },
         {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Notes: \n- ⚠️ You must have Filza installed to add custom fonts (TrollStore recommended)"
+        },
+        {
           "class": "DepictionSeparatorView",
-          "tintColor": "#4bb0bf"
         },
         {
           "class": "DepictionButtonView",
@@ -66,7 +72,7 @@
         {
           "class": "DepictionButtonView",
           "text": "Open Filza up to /Aplication/",
-          "action": "open",
+          "action": "https://shalamand3r.github.io/redirects/filzaredirect.html",
           "tintColor": "#0bb1db"
         },
         {
