@@ -18,17 +18,17 @@
           "class": "DepictionSeparatorView"
         },
         {
-          "markdown": "### Features:\n- 🎨 Ultimate iDevice customization\n- 🔧 Lots of options to configure!\n- 🌟 Beautiful UI",
+          "markdown": "### Features:\n- 🎨 All in one customization tweak\n- 🔧 Lots of options to configure!\n- 🌟 Beautiful UI by MTAC",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        },
+        {
+          "markdown": "### Notes:\n- ⚠️ Lynx Lite is a modified version of **Lynx 2** for Roothide/Bootstrap users",
           "useSpacing": true,
           "class": "DepictionMarkdownView"
         },
         {
           "class": "DepictionSeparatorView"
-        },
-        {
-          "markdown": "### Notes:\n- ✅ App-specific features continue to work\n- ⚠️ Springboard and similar options such as Lockscreen will not work",
-          "useSpacing": true,
-          "class": "DepictionMarkdownView"
         },
         {
           "class": "DepictionSeparatorView"
@@ -52,6 +52,20 @@
           "action": "https://havoc.app/package/lynxtwo",
           "openExternal": true,
           "tintColor": "#5b40d6"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "markdown": "### 2.5.5\n- 📝 Updated name from **Lynx 2** to **Lynx Lite** due to limited capabilities",
+          "class": "DepictionMarkdownView"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "markdown": "### 2.5.4\n- 🛠️ Bug fixes",
+          "class": "DepictionMarkdownView"
         },
         {
           "class": "DepictionSeparatorView"
