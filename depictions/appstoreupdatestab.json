@@ -18,7 +18,7 @@
           "class": "DepictionSeparatorView"
         },
         {
-          "markdown": "### ✨ Features:\n- AppStoreUpdatesTab replaces the **Arcade** button with the legacy **Updates** tab in the App Store",
+          "markdown": "### ✨ Features:\n- AppStoreUpdatesTab replaces the **Arcade** button with the **Updates** tab in the App Store",
           "useSpacing": true,
           "class": "DepictionMarkdownView"
         },
@@ -57,7 +57,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ⚠️ Notes: \n- AppStoreUpdatesTab may interfere with **Lynx Lite's** built in **Legacy Updates Button** feature",
+          "markdown": "### ⚠️ Notes: \n- AppStoreUpdatesTab may interfere with Lynx's **Use Updates Button** feature",
         },
         {
           "class": "DepictionSeparatorView"
