@@ -5,13 +5,12 @@
 
 [![](https://img.shields.io/badge/LiveSafariReborn-ff766a?style=for-the-badge&logo=safari&logoColor=white)](https://github.com/shalamand3r/LiveSafariReborn)
 [![](https://img.shields.io/badge/StandByNow-404040?style=for-the-badge&logo=weightsandbiases&logoColor=white)](https://github.com/shalamand3r/StandByNow)
-
-`https://shalamand3r.github.io`
+</div>
 
 ---
 
-### 🗄️ Legacy Archive
-**arm64e · Roothide · Bootstrap**
+### arm64e Archive
 
-Looking for the original collection? All legacy projects have been moved to the archive but remain **fully functional and installable**. Simply add the repository to your package manager to access all archived tweaks.
-</div>
+shalaREPO was originally created to host a collection of RootHide/Bootstrap-compatible tweaks in one place. This was especially useful before tools like NathanLR, when iOS versions such as 17.0 did not yet support SpringBoard injection. Now that SpringBoard injection has been accomplished, these tweaks are *technically• no longer needed. The older tweaks have been archived so they stay out of the way, but they **remain installable**.
+
+Add shalaREPO on a device running an arm64e jailbreak to access the archived tweaks.
