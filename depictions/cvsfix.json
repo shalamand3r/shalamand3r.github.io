@@ -1,6 +1,7 @@
 {
   "minVersion": "0.1",
-  "tintColor": "#ff7fbd",
+  "headerImage": "https://github.com/shalamand3r/shalamand3r.github.io/blob/main/banners/cvsfix.png?raw=true",
+  "tintColor": "#cc0000",
   "tabs": [
     {
       "class": "DepictionStackView",
@@ -8,7 +9,20 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Bypass jailbreak detection in the App Store **CVS** app (`com.cvs.cvspharmacy`).\n\n### How It Works\nHooks common jailbreak path, URL scheme, `dyld` image name, and `SIGTRAP` checks inside `CVSOnlineiPhone` so the app opens normally on rootless jailbreaks.",
+          "markdown": "Bypass jailbreak detection in the App Store **CVS** app.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### How It Works\nHooks common jailbreak path, URL scheme, `dyld` image name, and `SIGTRAP` checks inside `CVSOnlineiPhone` (`com.cvs.cvspharmacy`) so the app opens normally on rootless jailbreaks.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Notes\n- Tested on iOS 17.0 with Dopamine and ElleKit 1.2.\n- Hooks `__opendir2` and `__kill` instead of `opendir`/`kill` to avoid ElleKit's recursive exception handler (`SIGILL`).",
           "useSpacing": true
         }
       ]

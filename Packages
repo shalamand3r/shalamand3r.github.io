@@ -2187,11 +2187,12 @@ SHA256: 9316190c7123cc35fd52f7ebce12b626192bb7ccb060727ff5a63337d6f118c9
 
 Package: com.shalamand3r.chase17fix
 Name: Chase17Fix
-Description: Keep App Store Chase v4.750 working on iOS 17.0-17.3.1 without tweak injection or wiping app data.
+Description: Keep Chase working on iOS 17.0–17.3.1
 Depends: firmware (>= 16.0), firmware (<< 17.4)
 Maintainer: shalamand3r
 Author: shalamand3r
 Section: Utilities
+Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/chase17fix.png?raw=true
 SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/chase17fix.json
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -2204,11 +2205,12 @@ SHA256: aa95e3f5f7b63deb1e80a87d72fea941209484d229a0da3e176f0f8d9af7b20e
 
 Package: com.shalamand3r.cvsfix
 Name: CVSFix
-Description: Bypass jailbreak detection in CVS (com.cvs.cvspharmacy).
+Description: Bypass jailbreak detection in CVS
 Depends: mobilesubstrate
 Maintainer: shalamand3r
 Author: shalamand3r
 Section: Tweaks
+Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/cvsfix.png?raw=true
 SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/cvsfix.json
 Architecture: iphoneos-arm64
 Version: 1.0.0
