@@ -1,0 +1,29 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#ff7fbd",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Bypass jailbreak detection in the App Store **CVS** app (`com.cvs.cvspharmacy`).\n\n### How It Works\nHooks common jailbreak path, URL scheme, `dyld` image name, and `SIGTRAP` checks inside `CVSOnlineiPhone` so the app opens normally on rootless jailbreaks.",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.0.0\n- Initial release.\n- Hooks `__opendir2` and `__kill` instead of `opendir`/`kill` to avoid ElleKit 1.2's recursive exception handler (`SIGILL`).",
+          "useSpacing": true
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}

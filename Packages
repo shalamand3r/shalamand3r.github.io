@@ -2184,3 +2184,38 @@ Size: 153616
 MD5sum: 717be2ff528704a0e09bdb6b6d685c81
 SHA1: e5ef71ee2e08f53817f6d99b8d1e4c9cdc82cfc8
 SHA256: 9316190c7123cc35fd52f7ebce12b626192bb7ccb060727ff5a63337d6f118c9
+
+Package: com.shalamand3r.chase17fix
+Name: Chase17Fix
+Description: Keep App Store Chase v4.750 working on iOS 17.0-17.3.1 without tweak injection or wiping app data.
+Depends: firmware (>= 16.0), firmware (<< 17.4)
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Utilities
+SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/chase17fix.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 167
+Filename: ./debs/chase17fix/com.shalamand3r.chase17fix_1.0.0_iphoneos-arm64.deb
+Size: 14866
+MD5sum: b16441c1222abc9c545df634c66b55ee
+SHA1: 6daec16f38515446e224b1bd7571591761db5c9c
+SHA256: aa95e3f5f7b63deb1e80a87d72fea941209484d229a0da3e176f0f8d9af7b20e
+
+Package: com.shalamand3r.cvsfix
+Name: CVSFix
+Description: Bypass jailbreak detection in CVS (com.cvs.cvspharmacy).
+Depends: mobilesubstrate
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/cvsfix.json
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 165
+Filename: ./debs/cvsfix/com.shalamand3r.cvsfix_1.0.0_iphoneos-arm64.deb
+Size: 10190
+MD5sum: d53337c23d680342595c55b2884f71fc
+SHA1: 1df6ee43d0aca896a4fc67ad9cc7cfc30b246539
+SHA256: 71c3781ce32e10785513e2eb42fc122a80e1131fa1d548062985b955b2190593
+
