@@ -2205,21 +2205,21 @@ SHA256: aa95e3f5f7b63deb1e80a87d72fea941209484d229a0da3e176f0f8d9af7b20e
 
 Package: com.shalamand3r.cvsfix
 Name: CVSFix
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Depends: ellekit, firmware (>= 16.0)
 Description: Bypass jailbreak detection in CVS
-Depends: mobilesubstrate
+Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/cvsfix.png?raw=true
+SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/cvsfix.json
 Maintainer: shalamand3r
 Author: shalamand3r
 Section: Tweaks
-Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/cvsfix.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/cvsfix.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
 Installed-Size: 165
 Filename: ./debs/cvsfix/com.shalamand3r.cvsfix_1.0.0_iphoneos-arm64.deb
-Size: 10190
-MD5sum: d53337c23d680342595c55b2884f71fc
-SHA1: 1df6ee43d0aca896a4fc67ad9cc7cfc30b246539
-SHA256: 71c3781ce32e10785513e2eb42fc122a80e1131fa1d548062985b955b2190593
+Size: 6220
+MD5sum: f24452dbdf213fbd272c549d6e0c93f6
+SHA1: 6b46262d1555b861a29484e8b099f20967ee9473
+SHA256: c7d2835684bb72cbc5cc836af5f1d9b4b32ff881ca565621de368382f70c713e
 
 Package: com.shalamand3r.fixmyfacetime
 Name: FixMyFaceTime

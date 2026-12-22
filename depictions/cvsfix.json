@@ -1,7 +1,7 @@
 {
   "minVersion": "0.1",
   "headerImage": "https://github.com/shalamand3r/shalamand3r.github.io/blob/main/banners/cvsfix.png?raw=true",
-  "tintColor": "#cc0000",
+  "tintColor": "#fb4174",
   "tabs": [
     {
       "class": "DepictionStackView",
@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Bypass jailbreak detection in CVS!",
+          "markdown": "Bypass jailbreak detection in CVS! (iOS 16.0+)",
           "useSpacing": true
         },
         {
@@ -22,7 +22,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Tested on iOS 17.0 with Dopamine and ElleKit 1.2.",
+          "markdown": "Tested on iOS 17.0 with Dopamine.",
           "useSpacing": true
         }
       ]
