@@ -719,6 +719,25 @@ Name: LiveSafariReborn
 Sileodepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/livesafarireborn.json
 
 Package: com.shalamand3r.relayrace
+Name: RelayRace
+Pre-Depends: ellekit
+Depends: firmware (= 17.0)
+Description: Fix iCloud Private Relay on iOS 17.0
+Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/relayrace.png?raw=true
+SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/relayrace.json
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 1336
+Filename: ./debs/relayrace/com.shalamand3r.relayrace_1.0_iphoneos-arm64.deb
+Size: 334164
+MD5sum: 5a5e3d2a7021e80fa9bae5f00406ffb9
+SHA1: 853aa6f50eade50c1b5a243cf250d6768c6ca81f
+SHA256: 98b9db963afb14056ca7fb4d81b39ce63b05fcd84c64efcad5abf400a70f0a85
+
+Package: com.shalamand3r.relayrace
 Version: 1.1
 Architecture: iphoneos-arm64
 Maintainer: shalamand3r
@@ -916,38 +935,6 @@ Author: CydiaGeek
 Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/fastdeletekey.png?raw=true
 Name: FastDeleteKey
 Sileodepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/fastdeletekey.json
-
-Package: gameseagull
-Version: 2.1
-Architecture: iphoneos-arm64e
-Maintainer: fiore
-Filename: ./debs/archive/trollstore/gameseagull.deb
-Size: 900
-MD5sum: 94a909944f8b729fbd60f66c5ac6fb4e
-SHA1: c8979c92e7185fca6298801ef7334c52c8fa5c55
-SHA256: 69d50d5f6fc30d6ad9c6f5f7716f5f5770b0f8aa10efdc41db6b92221eb35630
-Section: TrollStore
-Description: GamePigeon cheats!
-Author: fiore
-Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/gameseagull.png?raw=true
-Name: GameSeagull
-Sileodepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/gameseagull.json
-
-Package: geranium
-Version: 1.1.3
-Architecture: iphoneos-arm64e
-Maintainer: c22dev
-Filename: ./debs/archive/trollstore/geranium.deb
-Size: 900
-MD5sum: a2ab5856753f70392f74c798304873ad
-SHA1: 62913bdcab23ef9004d82160ccac75abdf778d67
-SHA256: 806ecfe1cb80440e48f6e602da3358f5297f61caae2308999ada40a55c801649
-Section: TrollStore
-Description: LocSim, Daemon Manager and Cleaner!
-Author: c22dev
-Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/geranium.png?raw=true
-Name: Geranium
-Sileodepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/geranium.json
 
 Package: hotspotqr
 Version: 1.1.4
@@ -2216,10 +2203,10 @@ Author: shalamand3r
 Section: Tweaks
 Installed-Size: 165
 Filename: ./debs/cvsfix/com.shalamand3r.cvsfix_1.0.0_iphoneos-arm64.deb
-Size: 6220
-MD5sum: f24452dbdf213fbd272c549d6e0c93f6
-SHA1: 6b46262d1555b861a29484e8b099f20967ee9473
-SHA256: c7d2835684bb72cbc5cc836af5f1d9b4b32ff881ca565621de368382f70c713e
+Size: 6176
+MD5sum: 56febdea202c2197796e929c7e6f9994
+SHA1: c27613e392a203510f00c49a735da6abf31609a2
+SHA256: 8aa173bc7b3623c93bfe60c66cf78234e362f04cdd3a16d7cf8cd5553f187287
 
 Package: com.shalamand3r.fixmyfacetime
 Name: FixMyFaceTime
