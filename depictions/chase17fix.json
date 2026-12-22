@@ -17,12 +17,12 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Chase17Fix updates Chase's cached config (`mobileConfig_Chase_Prod.json`) to allow iOS 16.0+ and locks it with `uchg` so the app runs natively without tweak injection.",
+          "markdown": "Nothing injects into Chase. On install (`postinst`), Chase17Fix edits Chase's cached version-check config (`mobileConfig_Chase_Prod.json`) to allow iOS 16.0+ and locks it read-only (`uchg`) so the iOS 17.4+ popup stops showing. Uninstalling (`postrm`) unlocks it.",
           "useSpacing": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**Setup:**\n1. Install **Chase v4.750** from the App Store (no need to reinstall or wipe data if you already have it).\n2. On a fresh install, open Chase once so it downloads its config, then force-close it.\n3. Install **Chase17Fix** and reopen Chase.\n\n*If Chase crashes on launch, install **Choicy** (`Settings → Choicy → Applications → Chase`) and enable **Disable Tweak Injection**.*",
+          "markdown": "**Setup:**\n1. Install the last compatible version of **Chase** from the App Store (**v4.750**, skip if you already have it).\n2. *(Fresh install only)* Open Chase once so it downloads its config, then force-close it.\n3. Install **Chase17Fix** and reopen Chase.\n\n*If Chase crashes on launch, install **Choicy** (`Settings → Choicy → Applications → Chase`) and enable **Disable Tweak Injection**.*",
           "useSpacing": true
         }
       ]

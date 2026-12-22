@@ -2174,21 +2174,21 @@ SHA256: 9316190c7123cc35fd52f7ebce12b626192bb7ccb060727ff5a63337d6f118c9
 
 Package: com.shalamand3r.chase17fix
 Name: Chase17Fix
-Description: Keep Chase working on iOS 17.0–17.3.1
-Depends: firmware (>= 16.0), firmware (<< 17.4)
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Keep Chase working on iOS 17.0-17.3.1
+Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/chase17fix.png?raw=true
+SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/chase17fix.json
 Maintainer: shalamand3r
 Author: shalamand3r
 Section: Utilities
-Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/chase17fix.png?raw=true
-SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/chase17fix.json
-Architecture: iphoneos-arm64
-Version: 1.0.0
+Depends: firmware (>= 16.0), firmware (<< 17.4)
 Installed-Size: 167
 Filename: ./debs/chase17fix/com.shalamand3r.chase17fix_1.0.0_iphoneos-arm64.deb
-Size: 14866
-MD5sum: b16441c1222abc9c545df634c66b55ee
-SHA1: 6daec16f38515446e224b1bd7571591761db5c9c
-SHA256: aa95e3f5f7b63deb1e80a87d72fea941209484d229a0da3e176f0f8d9af7b20e
+Size: 14904
+MD5sum: 6aefe57f794ce2a47c524b8bf4ee385a
+SHA1: d5f9dee802ad27e54e6f04e001050cbaa3891d94
+SHA256: 704ede27ab1e73cf2959db4b40fd64e606f7289a7666358c49fe17307ff03398
 
 Package: com.shalamand3r.cvsfix
 Name: CVSFix
