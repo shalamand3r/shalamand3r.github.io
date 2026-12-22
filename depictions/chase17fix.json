@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Keep App Store **Chase (v4.750)** working on **iOS 17.0–17.3.1** without tweak injection or wiping app data.",
+          "markdown": "Keep Chase v4.750 working! (iOS 17.0–17.3.1)",
           "useSpacing": true
         },
         {
@@ -17,12 +17,12 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### How It Works\nOn first launch, Chase caches its remote config (`mobileConfig_Chase_Prod.json`) with `BlockOSVersionsBelow: \"17.4\"`, causing the blocking iOS 17.4+ popup on subsequent launches. `Chase17Fix` updates that cached config to allow iOS 16.0+ and locks it with `UF_IMMUTABLE` (`chflags uchg`) so `APIGuard` runs 100% natively with zero tweak injection.",
+          "markdown": "Chase17Fix updates Chase's cached config (`mobileConfig_Chase_Prod.json`) to allow iOS 16.0+ and locks it with `uchg` so the app runs natively without tweak injection.",
           "useSpacing": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Instructions\n1. Install **Chase v4.750** from the App Store (no need to wipe data if already installed and opened once).\n2. In **Choicy** (`Settings -> Choicy -> Applications -> Chase`), enable **Disable Tweak Injection**.\n3. If it's a fresh Chase install, open Chase once so it creates its config cache, then close it.\n4. Install **Chase17Fix** and reopen Chase.",
+          "markdown": "**Setup:** Disable tweak injection for Chase in Choicy. On a fresh Chase install, open it once and close it before installing Chase17Fix.",
           "useSpacing": true
         }
       ]
@@ -33,7 +33,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.0\n- Initial release.\n- Native rootless CLI (`/var/jb/usr/bin/chase17fix lock|unlock`) with automatic `postinst` lock and `postrm` unlock.",
+          "markdown": "### Version 1.0.0\n- Initial release",
           "useSpacing": true
         }
       ]

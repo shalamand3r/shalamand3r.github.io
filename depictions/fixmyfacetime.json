@@ -1,0 +1,48 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://github.com/shalamand3r/shalamand3r.github.io/blob/main/banners/fixmyfacetime.png?raw=true",
+  "tintColor": "#30ccb2",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Fix Group FaceTime and SharePlay! (iOS 17.0+)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "FixMyFaceTime fixes Group FaceTime and SharePlay by bumping `x-protocol-version` to `1850` during FaceTime registration in `identityservicesd`.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Important:** After installing (or uninstalling) and respringing, go to **Settings → FaceTime**, turn FaceTime **off for 5 seconds**, and turn it back **on** (or sign out and back in) so your device re-registers.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Tested on iOS 17.0 with Dopamine. iOS 17.0.1+ is untested. YMMV.",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.0.0\n- Initial release",
+          "useSpacing": true
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}

@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Bypass jailbreak detection in the App Store **CVS** app.",
+          "markdown": "Bypass jailbreak detection in CVS!",
           "useSpacing": true
         },
         {
@@ -17,12 +17,12 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### How It Works\nHooks common jailbreak path, URL scheme, `dyld` image name, and `SIGTRAP` checks inside `CVSOnlineiPhone` (`com.cvs.cvspharmacy`) so the app opens normally on rootless jailbreaks.",
+          "markdown": "CVSFix hooks jailbreak path, URL scheme, `dyld` image, and `SIGTRAP` checks in `CVSOnlineiPhone` so the app opens normally on rootless jailbreaks.",
           "useSpacing": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Notes\n- Tested on iOS 17.0 with Dopamine and ElleKit 1.2.\n- Hooks `__opendir2` and `__kill` instead of `opendir`/`kill` to avoid ElleKit's recursive exception handler (`SIGILL`).",
+          "markdown": "Tested on iOS 17.0 with Dopamine and ElleKit 1.2.",
           "useSpacing": true
         }
       ]
@@ -33,7 +33,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.0\n- Initial release.\n- Hooks `__opendir2` and `__kill` instead of `opendir`/`kill` to avoid ElleKit 1.2's recursive exception handler (`SIGILL`).",
+          "markdown": "### Version 1.0.0\n- Initial release",
           "useSpacing": true
         }
       ]
