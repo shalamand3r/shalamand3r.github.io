@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Keep Chase v4.750 working! (iOS 17.0–17.3.1)",
+          "markdown": "Keep Chase v4.750 working! (iOS 16.0+)",
           "useSpacing": true
         },
         {
@@ -17,12 +17,20 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Nothing injects into Chase. On install (`postinst`), Chase17Fix edits Chase's cached version-check config (`mobileConfig_Chase_Prod.json`) to allow iOS 16.0+ and locks it read-only (`uchg`) so the iOS 17.4+ popup stops showing. Uninstalling (`postrm`) unlocks it.",
+          "markdown": "Nothing injects into Chase. On install (`postinst`), Chase17Fix edits Chase's cached version-check config (`mobileConfig_Chase_Prod.json`) to allow iOS 16.0+ and locks it read-only (`uchg`) so the iOS 17.4+ popup stops showing. Uninstalling (`prerm`) unlocks it.",
           "useSpacing": true
         },
         {
           "class": "DepictionMarkdownView",
           "markdown": "**Setup:**\n1. Install the last compatible version of **Chase** from the App Store (**v4.750**, skip if you already have it).\n2. *(Fresh install only)* Open Chase once so it downloads its config, then force-close it.\n3. Install **Chase17Fix** and reopen Chase.\n\n*If Chase crashes on launch, install **Choicy** (`Settings → Choicy → Applications → Chase`) and enable **Disable Tweak Injection**.*",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*Tested on iOS 17.0 with Dopamine. iOS 16.x and 17.0.1–17.3.1 are untested. YMMV.*",
           "useSpacing": true
         }
       ]
@@ -33,7 +41,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.0\n- Initial release",
+          "markdown": "### Version 1.0.1\n- Fixed uninstalling not unlocking Chase's config files\n- Now listed for iOS 16.0+ (iOS 16 is experimental and untested)\n\n### Version 1.0.0\n- Initial release",
           "useSpacing": true
         }
       ]
