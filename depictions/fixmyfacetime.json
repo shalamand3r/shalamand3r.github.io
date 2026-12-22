@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Fix Group FaceTime and SharePlay! (iOS 17.0+)",
+          "markdown": "Fix Group FaceTime and SharePlay! (iOS 17.x)",
           "useSpacing": true
         },
         {
