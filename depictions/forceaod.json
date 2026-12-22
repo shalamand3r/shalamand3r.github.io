@@ -25,8 +25,11 @@
           "useSpacing": true
         },
         {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
-          "markdown": "Tested on iPhone 13 Pro on iOS 17.0. iOS 16, 18 and 26 are untested. YMMV.",
+          "markdown": "*Tested on iPhone 13 Pro on iOS 17.0. iOS 16, 18 and 26 are untested. YMMV.*",
           "useSpacing": true
         }
       ]

@@ -26,8 +26,11 @@
           "useSpacing": true
         },
         {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
-          "markdown": "Tested on iOS 17.0 with Dopamine. iOS 17.0.1+ is untested. YMMV.",
+          "markdown": "*Tested on iOS 17.0 with Dopamine. iOS 17.0.1+ is untested. YMMV.*",
           "useSpacing": true
         }
       ]
