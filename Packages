@@ -2261,3 +2261,21 @@ Size: 4508
 MD5sum: 30af93fbf12600e3b2db0231b07bfde9
 SHA1: 7a4556aafde09d70efe52b7ea21323db303a556f
 SHA256: f6a31e2d9202454b12504dc7ede696938ceabc238bb60279e037414a8bfb3ae5
+
+Package: com.shalamand3r.sevenelevenfix
+Name: SevenElevenFix
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Depends: ellekit, firmware (>= 16.0)
+Description: Disable MobileProtect in 7-Eleven
+Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/sevenelevenfix.png?raw=true
+SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/sevenelevenfix.json
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Installed-Size: 163
+Filename: ./debs/sevenelevenfix/com.shalamand3r.sevenelevenfix_1.0.0_iphoneos-arm64.deb
+Size: 5678
+MD5sum: f42e4d10186c8e2c80f25f56af7cbdf4
+SHA1: b621c662a7c89dafefc7d2aebcf730976f4bfb90
+SHA256: 6f0999b37b70159fe5b04184595e483a8525ab1d19fb82a76ceac5edd61c4579

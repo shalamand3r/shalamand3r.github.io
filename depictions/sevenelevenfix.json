@@ -1,0 +1,51 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://github.com/shalamand3r/shalamand3r.github.io/blob/main/banners/sevenelevenfix.png?raw=true",
+  "tintColor": "#f88b1b",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Disable MobileProtect in 7-Eleven! (iOS 16.0+)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "SevenElevenFix disables `MobileProtect` constructors (`__DATA,__mod_init_func`) and `+load` methods (`__DATA,__objc_nlclslist`) at launch in 7-Eleven.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Signing in on iOS 16.0–17.3.1:** iOS 17.4+ trusts these natively, but older versions need both official Sectigo root certificates installed and trusted (**Settings → General → VPN & Device Management**, then **Settings → General → About → Certificate Trust Settings**):\n- [Sectigo Root R46](http://crt.sectigo.com/SectigoPublicServerAuthenticationRootR46.crt)\n- [Sectigo Root E46](http://crt.sectigo.com/SectigoPublicServerAuthenticationRootE46.crt)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*Tested on iOS 17.0 with Dopamine.*",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.0.0\n- Initial release",
+          "useSpacing": true
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}
