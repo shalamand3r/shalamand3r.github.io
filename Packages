@@ -556,24 +556,6 @@ Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/clean
 Name: Clean Tab
 Sileodepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/cleantab.json
 
-Package: colorboard
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Guillermo Moran
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/colorboard.deb
-Size: 5294
-MD5sum: d80313e6deb871688f59076830373e07
-SHA1: fbc2a8733f88a9a9fdb1e1c16242aefadeac2ced
-SHA256: 6442dde11567900057eba8fdd79f7ed5eadf86927efb14747e77910dea7d9475
-Section: Tweaks
-Description: Adaptive keyboard color!
-Author: Guillermo Moran
-Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/colorboard.png?raw=true
-Name: ColorBoard
-Sileodepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/colorboard.json
-
 Package: com.mrgcgamer.libgcuniversal
 Version: 1.7.1
 Architecture: iphoneos-arm64e
