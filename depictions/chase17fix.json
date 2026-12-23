@@ -17,7 +17,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Nothing injects into Chase. On install (`postinst`), Chase17Fix edits Chase's cached version-check config (`mobileConfig_Chase_Prod.json`) to allow iOS 16.0+ and locks it read-only (`uchg`) so the iOS 17.4+ popup stops showing. Uninstalling (`prerm`) unlocks it.",
+          "markdown": "Nothing injects into Chase. On install (`postinst`), Chase17Fix edits Chase's cached version-check config (`mobileConfig_Chase_Prod.json`) to allow iOS 16.0+ and locks it read-only (`uchg`) so the iOS 17.4+ popup stops showing. Uninstalling (`prerm`) removes the edited files so Chase downloads fresh ones.",
           "useSpacing": true
         },
         {
@@ -41,7 +41,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.1\n- Fixed uninstalling not unlocking Chase's config files\n- Now listed for iOS 16.0+ (iOS 16 is experimental and untested)\n\n### Version 1.0\n- Initial release",
+          "markdown": "### Version 1.0.2\n- Fail installs cleanly if Chase is missing, unopened, or has an unknown config\n- Report failed patches to dpkg instead of hiding them\n- Delete edited files on uninstall so Chase downloads fresh ones\n- Close Chase before patching and verify the lock\n- Ask Sileo and Zebra for a respring after a successful install (\"Done\" is misleading)\n- Add a `chase17fix status` CLI command (no one is using this !)\n\n### Version 1.0.1\n- Fixed uninstalling not unlocking Chase's config files\n- Now listed for iOS 16.0+ (iOS 16 is experimental and untested)\n\n### Version 1.0\n- Initial release",
           "useSpacing": true
         }
       ]
