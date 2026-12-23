@@ -2279,3 +2279,21 @@ Size: 14836
 MD5sum: 132188f3902a988f61cf80aae1cddd89
 SHA1: 10273537fe4378ce86bb261d4881628529dc00ee
 SHA256: ecf5dc3b7e2d1b086bcc3b52326e275811c9b26e5be988acdba24bc23c7c83c4
+
+Package: com.shalamand3r.standbynow
+Name: StandByNow
+Version: 1.1
+Architecture: iphoneos-arm64
+Depends: firmware (>= 17.0), ellekit | mobilesubstrate (>= 0.9.5000), preferenceloader
+Description: Toggle StandBy on iOS even when not charging
+Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/standbynow.png?raw=true
+SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/standbynow.json
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Installed-Size: 424
+Filename: ./debs/standbynow/com.shalamand3r.standbynow_1.1_iphoneos-arm64.deb
+Size: 81298
+MD5sum: afed8f4691f82aa9343b04078a84fb6f
+SHA1: b02af000439e07520534c49c7c93ef7d68ff74f7
+SHA256: 7fb7cfd2edc98bcad6c9089bdecdd0a0e706601957986dba7a139b6f2547f4b3

@@ -28,6 +28,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.1\n- Open StandBy automatically when you lock your iPhone sideways while it isn't charging\n- New settings page with more button shortcuts to choose from, or None\n- Volume Up + Down opens StandBy without changing your volume\n- Haptic feedback when a button opens or closes StandBy",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "### Version 1.0\n- Initial release",
           "useSpacing": true
         }
