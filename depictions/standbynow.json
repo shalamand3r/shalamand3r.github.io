@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Toggle StandBy on iOS even when not charging. (iOS 17.0+)",
+          "markdown": "StandBy without a charger. Lock your iPhone and turn it sideways. (iOS 17.0+)",
           "useSpacing": true
         },
         {
@@ -17,7 +17,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "*This is a **fork** of pookjw's [StandPad](https://github.com/pookjw/StandPad). Activation gestures taken from wrp1002's [Flashlight Settings](https://github.com/wrp1002/FlashlightSettings)*",
+          "markdown": "*This is a **fork** of pookjw's [StandPad](https://github.com/pookjw/StandPad). Button shortcuts in 1.x were taken from wrp1002's [FlashlightSettings](https://github.com/wrp1002/FlashlightSettings).*",
           "useSpacing": true
         }
       ]
@@ -26,6 +26,11 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 2.0\n- Simplified to open StandBy automatically when your locked iPhone is turned sideways\n- Lets iOS handle opening and closing StandBy natively (with a 3-second settle window)\n- Removed button shortcuts, CoreMotion polling, and the settings page\n- Dropped UIKit, CoreMotion, and PreferenceLoader dependencies",
+          "useSpacing": true
+        },
         {
           "class": "DepictionMarkdownView",
           "markdown": "### Version 1.1\n- Open StandBy automatically when you lock your iPhone sideways while it isn't charging\n- New settings page with more button shortcuts to choose from, or None\n- Volume Up + Down opens StandBy without changing your volume\n- Haptic feedback when a button opens or closes StandBy",

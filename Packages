@@ -2316,6 +2316,24 @@ MD5sum: afed8f4691f82aa9343b04078a84fb6f
 SHA1: b02af000439e07520534c49c7c93ef7d68ff74f7
 SHA256: 7fb7cfd2edc98bcad6c9089bdecdd0a0e706601957986dba7a139b6f2547f4b3
 
+Package: com.shalamand3r.standbynow
+Name: StandByNow
+Description: StandBy without a charger. Lock your iPhone and turn it sideways
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Depends: firmware (>= 17.0), ellekit | mobilesubstrate (>= 0.9.5000)
+Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/standbynow.png?raw=true
+SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/standbynow.json
+Architecture: iphoneos-arm64
+Version: 2.0
+Installed-Size: 168
+Filename: ./debs/standbynow/com.shalamand3r.standbynow_2.0_iphoneos-arm64.deb
+Size: 6386
+MD5sum: 885f0644340de1c54ad506afc9d0258e
+SHA1: c869e601615248f2ee8f78dc664e962778553462
+SHA256: 1155c8b287c2c882a8bc343dc1747ee9b72608ee09bd5ecc21e2c18d5507b94e
+
 Package: com.shalamand3r.livesafarireborn
 Name: LiveSafariReborn
 Depends: firmware (>= 15.0), mobilesubstrate
