@@ -41,7 +41,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.0\n- Initial release",
+          "markdown": "### Version 1.0\n- Initial release",
           "useSpacing": true
         }
       ]

@@ -41,7 +41,12 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.0\n- Initial release",
+          "markdown": "### Version 1.0.1\n- Skip all gray and white pixels when picking an app icon's dominant color\n- Fix hue wrap so red icons aren't split across bins\n- Override inherited methods cleanly without touching the parent class",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.0\n- Initial release",
           "useSpacing": true
         }
       ]

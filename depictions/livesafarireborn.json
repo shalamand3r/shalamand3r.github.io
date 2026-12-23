@@ -38,7 +38,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0\n- Rootless support added\n- Icon masking updated to squircle design",
+          "markdown": "### Version 1.0\n- Initial release",
           "useSpacing": true
         }
       ]

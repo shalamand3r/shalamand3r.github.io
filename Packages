@@ -2315,3 +2315,21 @@ Size: 60438
 MD5sum: 7e3c55872cb44bda4a68f03042c3bcab
 SHA1: f88b1c44df4c356eaf31059338df7a0d6e36423a
 SHA256: ec0fa7d62d5a693ebca21207b99df435deb695cb013d8e9d2f9fe29cbc737211
+
+Package: com.shalamand3r.colorboardreborn
+Name: ColorBoardReborn
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Depends: ellekit, firmware (>= 15.0)
+Description: Adaptive keyboard colors matching the active app
+Icon: https://github.com/shalamand3r/shalamand3r.github.io/blob/main/icons/colorboardreborn.png?raw=true
+SileoDepiction: https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/depictions/colorboardreborn.json
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Installed-Size: 167
+Filename: ./debs/colorboardreborn/com.shalamand3r.colorboardreborn_1.0.1_iphoneos-arm64.deb
+Size: 14962
+MD5sum: 6fb059feb42ffcc5d21ed0e34e744cc0
+SHA1: e4987508dab1b4c03589559be086c7e6bd2ffc36
+SHA256: 9599d3145b5b8ba340fe36156b7deeca2b3cc9c002d9ca6aa4c9d09c13d7b662
