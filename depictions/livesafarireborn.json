@@ -28,6 +28,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.3\n- Smoother needle rotation with blended animations\n- Cached rounded icon and overlay images to reduce redraw work\n- Increased heading filter to reduce unnecessary updates\n- Stops heading updates when icon animation is disallowed",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "### Version 1.1\n- Significantly reduced CPU and sensor usage\n- Smooth display-rate needle movement with efficient heading updates\n- Stops heading updates when the Safari icon is not visible\n- Immediately parks the needle and disables live heading in Low Power Mode\n- Preserves the native rounded iOS icon shape\n- Improved iPhone and iPad reliability",
           "useSpacing": true
         },
