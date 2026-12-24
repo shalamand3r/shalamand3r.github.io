@@ -22,7 +22,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**Important:** After installing (or uninstalling) and respringing, go to **Settings → FaceTime**, turn FaceTime **off for 5 seconds**, and turn it back **on** (or sign out and back in) so your device re-registers.",
+          "markdown": "**Important:** After installing (or uninstalling), `identityservicesd` restarts automatically (do a **userspace reboot** if needed; a regular respring does not restart it). Then go to **Settings → FaceTime**, turn FaceTime **off for 5 seconds**, and turn it back **on** (or sign out and back in) so your device re-registers.",
           "useSpacing": true
         },
         {
@@ -41,7 +41,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.1\n- Now only installs on iOS 17 (it never did anything on iOS 18+)\n\n### Version 1.0\n- Initial release",
+          "markdown": "### Version 1.0.2\n- Automatically restarts `identityservicesd` on install and uninstall so the tweak actually loads (a normal respring only restarts SpringBoard)\n\n### Version 1.0.1\n- Now only installs on iOS 17 (it never did anything on iOS 18+)\n\n### Version 1.0\n- Initial release",
           "useSpacing": true
         }
       ]
