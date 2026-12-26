@@ -1,6 +1,6 @@
 {
   "minVersion": "0.1",
-  "headerImage": "https://github.com/shalamand3r/shalamand3r.github.io/blob/main/banners/jello.png?raw=true",
+  "headerImage": "https://shalamand3r.github.io/banners/jello.png",
   "tintColor": "#48b2c7",
   "tabs": [
     {
@@ -33,15 +33,15 @@
           "itemSize": "{162, 350}",
           "screenshots": [
             {
-              "url": "https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/media/jellowave.jpg",
+              "url": "https://shalamand3r.github.io/media/jellowave.jpg",
               "accessibilityText": "Waveform View"
             },
             {
-              "url": "https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/media/jellojello.jpg",
+              "url": "https://shalamand3r.github.io/media/jellojello.jpg",
               "accessibilityText": "Jello View"
             },
             {
-              "url": "https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/media/jellocircle.jpg",
+              "url": "https://shalamand3r.github.io/media/jellocircle.jpg",
               "accessibilityText": "Circle View"
             }
           ]

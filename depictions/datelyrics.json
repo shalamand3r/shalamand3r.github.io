@@ -1,6 +1,6 @@
 {
   "minVersion": "0.1",
-  "headerImage": "https://github.com/shalamand3r/shalamand3r.github.io/blob/main/banners/datelyrics.png?raw=true",
+  "headerImage": "https://shalamand3r.github.io/banners/datelyrics.png",
   "tintColor": "#ff7fbd",
   "tabs": [
     {
@@ -21,7 +21,7 @@
           "itemSize": "{342, 234}",
           "screenshots": [
             {
-              "url": "https://raw.githubusercontent.com/shalamand3r/shalamand3r.github.io/refs/heads/main/media/datelyrics-preview.png",
+              "url": "https://shalamand3r.github.io/media/datelyrics-preview.png",
               "accessibilityText": "DateLyrics preview"
             }
           ]

@@ -1,0 +1,46 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://shalamand3r.github.io/banners/lint.png",
+  "tintColor": "#fda7ac",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Forgotten app icons change over time! (iOS 15.0+)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Icons change more each day you don't open the app\n- Pick between dust, snow, cobwebs, and moss\n- Starts from your real app history, so unused apps update right away\n- Touch and hold an icon to wipe it clean, or just open the app\n- Fully covered after 3 days, 1 week, 2 weeks, or 1 month",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*A free alternative to Christian's [Dust](https://chariz.com/buy/dust).*",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.0\n- Initial release.",
+          "useSpacing": true
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}
