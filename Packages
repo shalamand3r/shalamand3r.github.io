@@ -2441,3 +2441,21 @@ Size: 66336
 MD5sum: 184fff14a5a6698398e88db3aabd640e
 SHA1: a3549843f0cfbed001a8b2138ed53d1e31c19fc6
 SHA256: 573dc2b50b5f7119e4fa716127748a00189af7a7010bcdff130ce9ee20a0ebf9
+
+Package: com.shalamand3r.lint
+Name: Lint
+Description: Forgotten app icons change over time!
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Icon: https://shalamand3r.github.io/icons/lint.png
+SileoDepiction: https://shalamand3r.github.io/depictions/lint.json
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 776
+Filename: ./debs/lint/com.shalamand3r.lint_1.0.1_iphoneos-arm64.deb
+Size: 259692
+MD5sum: b3565527677f1abfe2341771b8e6eb30
+SHA1: c6b3ccb52eef20306ee99ef669f227df9f6af2c4
+SHA256: a24ca78ffe1cfcea99925d3735b74b9988fd44b2c57d8849f53d772b8a25425e
