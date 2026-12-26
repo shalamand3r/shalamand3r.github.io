@@ -16,6 +16,28 @@
           "class": "DepictionSeparatorView"
         },
         {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{176, 350}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/cardots-dots.png",
+              "accessibilityText": "Dots on the Home Screen"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/cardots-settings.png",
+              "accessibilityText": "Show Vehicle Motion Cues in Settings, Accessibility, Motion"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/cardots-welcome.png",
+              "accessibilityText": "Vehicle Motion Cues welcome page"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "- Exact port of iOS 18's native Vehicle Motion Cues\n- Shows dots near the edges of the screen that follow turns, stops, and starts\n- Turn on in **Settings → Accessibility → Motion → Show Vehicle Motion Cues**",
           "useSpacing": true
