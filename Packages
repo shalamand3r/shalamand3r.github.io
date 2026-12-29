@@ -2353,7 +2353,7 @@ SHA1: 314d4b2a0d82161a7c70b042d547c473ba4bbbc6
 SHA256: fe3627a992717ba8b9675bcdc2e02c67b78cb3a1921755b33a0b0a3f734a5361
 
 Package: com.shalamand3r.hdrboost
-Name: HDR Boost
+Name: HDRBoost
 Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Description: Make your display up to 2x brighter!
 Maintainer: shalamand3r
@@ -2365,10 +2365,10 @@ Architecture: iphoneos-arm64
 Version: 1.0
 Installed-Size: 208
 Filename: ./debs/hdrboost/com.shalamand3r.hdrboost_1.0_iphoneos-arm64.deb
-Size: 19054
-MD5sum: aa03de51c517f72ad3d5716e1def9cf9
-SHA1: 0a36e93a6f8c840693ac39952e194502ca2b6db2
-SHA256: 447fa7b4d25d9b1c502911b60a24814c5e371829f4f48efcf91abfd36711f9b0
+Size: 19072
+MD5sum: 29b92c1d952c22e3319a8f2142bdf13b
+SHA1: 9498afb107fd7cca7fee5e62a24e05f019b5e276
+SHA256: dc8a7169f4bac86fa2272119a14eeebae44a85acb44a92a010a53bbec37b25b5
 
 Package: com.shalamand3r.cardots
 Name: CarDots
