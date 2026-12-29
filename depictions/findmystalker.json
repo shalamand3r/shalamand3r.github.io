@@ -70,7 +70,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.1\n- Added Hide Names, so alerts say “Someone” instead of their name (off by default).\n\n### Version 1.0\n- Initial release.",
+          "markdown": "### Version 1.0.2\n- Added Disguise As, so alerts look like they’re from another Apple app (off by default). Thanks u/RTouris for the idea!\n- The Me tab now tells you if another device is the one sharing your location.\n\n### Version 1.0.1\n- Added Hide Names, so alerts say “Someone” instead of their name (off by default).\n\n### Version 1.0\n- Initial release.",
           "useSpacing": true
         }
       ]
