@@ -1,0 +1,82 @@
+# makes the github release of a tweak from its control and the deb and changelog on sileo
+name: Release
+
+on:
+  workflow_call:
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    # a newer push takes over from one that is still waiting
+    concurrency:
+      group: release-${{ github.repository }}
+      cancel-in-progress: true
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the release if this version has none
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import hashlib, json, os, re, subprocess, sys, time, urllib.request
+
+          SILEO = "https://shalamand3r.github.io/"
+          test = "TEST" in os.environ
+
+          def get(path):
+              request = urllib.request.Request(f"{SILEO}{path}?{time.time()}", headers={"User-Agent": "release"})
+              return urllib.request.urlopen(request, timeout=30).read()
+
+          def fields(text):
+              return {k.lower(): v.strip() for k, v in re.findall(r"^([\w-]+):[ \t]*(.*)$", text, re.M)}
+
+          control = fields(open("control", encoding="utf-8").read())
+          package, version, name = control["package"], control["version"], control["name"]
+
+          if not test and subprocess.run(["gh", "release", "view", version], capture_output=True).returncode == 0:
+              sys.exit(print(f"{name} {version} is already released"))
+
+          # sileo may be pushed later so look every minute for 5 hours. github allows 6
+          end = time.time() + float(os.environ.get("TEST") or 5 * 3600)
+          while True:
+              try:
+                  found = [f for f in map(fields, get("Packages").decode().split("\n\n")) if f.get("package") == package and f.get("version") == version]
+              except OSError as error:
+                  found = print("sileo did not answer", error, flush=True)
+              if found or time.time() > end: break
+              print(f"waiting for {name} {version} on sileo", flush=True)
+              time.sleep(2 if test else 60)
+          if not found:
+              sys.exit(f"{name} {version} is not on sileo yet. push that first, then run this again")
+          found = found[0]
+
+          deb = get(found["filename"].removeprefix("./"))
+          if hashlib.sha256(deb).hexdigest() != found["sha256"]: sys.exit("the deb on sileo does not match its package list")
+          file = os.path.basename(found["filename"])
+          open(file, "wb").write(deb)
+
+          def texts(x):
+              if isinstance(x, dict):
+                  if isinstance(x.get("markdown"), str): yield x["markdown"]
+                  x = list(x.values())
+              if isinstance(x, list):
+                  for y in x: yield from texts(y)
+
+          page = json.loads(get(found["sileodepiction"].removeprefix(SILEO)))
+          changes = [m[1].strip() for t in texts(page) for m in [re.search(rf"^### Version {re.escape(version)}[ \t]*\n(.*?)(?=^### |\Z)", t, re.M | re.S)] if m]
+          if not changes: sys.exit(f"the sileo page has no changelog for {version}")
+
+          depends = control.get("depends", "")
+          low, below = re.search(r"firmware \(>= ?([\d.]+)", depends), re.search(r"firmware \(<< ?(\d+)", depends)
+          one = low and below and int(below[1]) == int(low[1].split(".")[0]) + 1
+          lines = [f"### Requires iOS {int(below[1]) - 1}.x" if one else f"### Requires iOS {low[1]} or later", "---"] if low else []
+          # a deb that needs another one of my packages does not work alone, so those are only on sileo
+          alone = "com.shalamand3r." not in depends
+          how = "Download the .deb file down below or add" if alone else "Download the tweak by adding"
+          lines += [f"### {how} my [Sileo repo]({SILEO.rstrip('/')})", "---", "### Changelog:", changes[0]]
+          body = "\n".join(lines)
+          print(f"{name} {version}\n{file if alone else 'no deb'}\n\n{body}")
+          if not test:
+              subprocess.run(["gh", "release", "create", version, *([file] if alone else []), "--title", f"{name} {version}", "--notes", body, "--target", os.environ["GITHUB_SHA"]], check=True)

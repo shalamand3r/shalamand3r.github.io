@@ -4,10 +4,9 @@
 
 ### Featured Tweaks
 
-[![](https://img.shields.io/badge/LiveSafariReborn-ff766a?style=for-the-badge&logo=safari&logoColor=white)](https://github.com/shalamand3r/LiveSafariReborn)
 [![](https://img.shields.io/badge/DateLyrics-ff7fbd?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/shalamand3r/DateLyrics)
-[![](https://img.shields.io/badge/RelayRace-564eba?style=for-the-badge&logo=icloud&logoColor=white)](https://github.com/shalamand3r/RelayRace)
-[![](https://img.shields.io/badge/Jello-48b2c7?style=for-the-badge&logo=spotify&logoColor=white)](https://github.com/shalamand3r/Jello)
+[![](https://img.shields.io/badge/Burrow-fda7ac?style=for-the-badge&logo=leaflet&logoColor=white)](https://github.com/shalamand3r/Burrow)
+[![](https://img.shields.io/badge/CarDots-c174ff?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/shalamand3r/CarDots)
 
 ---
 

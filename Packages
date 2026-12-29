@@ -1,39 +1,3 @@
-Package: April
-Version: 3.2
-Architecture: iphoneos-arm64e
-Maintainer: Luki
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader, com.mrgcgamer.libgcuniversal
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/april/april3.2.deb
-Size: 246164
-MD5sum: 9a926eba7255ac078fbc66fa5e3a84a5
-SHA1: 404ef8c70b35b1b05efb53d3c1569a3bb3fe04ae
-SHA256: af9b6b7bf4a80ecf45bb7ec897cac87022061157241d02324b7499b5315cd757
-Section: Tweaks
-Description: Settings app aesthetics
-Author: Luki
-Icon: https://shalamand3r.github.io/icons/archive/april.png
-Name: April
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/april.json
-
-Package: April
-Version: 3.3
-Architecture: iphoneos-arm64e
-Maintainer: Luki
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader, com.mrgcgamer.libgcuniversal
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/april/april3.3.deb
-Size: 209790
-MD5sum: bce0d3b6e6f5dc38acdc602c3157ef63
-SHA1: 6ca61a2775f0936885eee3d6513e75dbff70d0b4
-SHA256: 41dfea358ebad0541cef96915d97c5cf158ff5ee4f70de044524dc337b1ec650
-Section: Tweaks
-Description: Settings app aesthetics
-Author: Luki
-Icon: https://shalamand3r.github.io/icons/archive/april.png
-Name: April
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/april.json
-
 Package: TabBaraptic
 Version: 1.0.4
 Architecture: iphoneos-arm64e
@@ -555,24 +519,6 @@ Author: Baw Appie
 Icon: https://shalamand3r.github.io/icons/archive/cleantab.png
 Name: Clean Tab
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/cleantab.json
-
-Package: com.mrgcgamer.libgcuniversal
-Version: 1.7.1
-Architecture: iphoneos-arm64e
-Maintainer: MrGcGamer
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, ws.hbang.alderis
-Filename: ./debs/archive/libgcuniversal.deb
-Size: 74806
-MD5sum: 1e10e1dd292f34902f98c18b23ecc695
-SHA1: 8fcc904343f46e7b9c25a7525a1e97e32cd08a96
-SHA256: ac20445a74fa24ea3a04ef1a61e0405736c959e446525d45e560f317ddcc5e82
-Section: Tweaks
-Description: An awesome library of some sort!!
-Author: MrGcGamer
-Icon: https://shalamand3r.github.io/icons/archive/libgcuniversal.png
-Name: LibGcUniversal
-Sileodepiction: https://shalamand3r.github.io/depictions/libgcuniversal.json
 
 Package: com.shalamand3r.datelyrics
 Version: 1.0
@@ -1097,78 +1043,6 @@ Author: MTAC
 Icon: https://shalamand3r.github.io/icons/archive/lynx2.png
 Name: Lynx Lite
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/lynx2.json
-
-Package: marie
-Version: 1.0.7
-Architecture: iphoneos-arm64e
-Maintainer: Luki
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader, com.mrgcgamer.libgcuniversal
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/marie/marie1.0.7.deb
-Size: 225396
-MD5sum: d134ae5c0a30199f0d56d5d4c26fda7c
-SHA1: bf4de41b94bc761c65bd4611c0e3e5f130f6a366
-SHA256: d1972603204bd36888ed330619c554ae1b9300ccfeb866573b0cd94d3d92f1d7
-Section: Tweaks
-Description: Custom dialer backgrounds
-Author: Luki
-Icon: https://shalamand3r.github.io/icons/archive/marie.png
-Name: Marie
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/marie.json
-
-Package: marie
-Version: 1.0.8
-Architecture: iphoneos-arm64e
-Maintainer: Luki
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader, libgcuniversal
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/marie/marie1.0.8.deb
-Size: 227122
-MD5sum: 87525d5db72702d5a1c6c5050f58062e
-SHA1: 7ba7bbce4b3e9cedccb372c602091bcbb325f339
-SHA256: 0886bfa9163bb1a23273a310caf636e6ea298c6e66064d2f94aee26f207841c9
-Section: Tweaks
-Description: Custom dialer backgrounds
-Author: Luki
-Icon: https://shalamand3r.github.io/icons/archive/marie.png
-Name: Marie
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/marie.json
-
-Package: marie
-Version: 1.0.9
-Architecture: iphoneos-arm64e
-Maintainer: Luki
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader, com.mrgcgamer.libgcuniversal
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/marie/marie1.0.9.deb
-Size: 227126
-MD5sum: 70e37b46c06a2fa0c41714f66d575f29
-SHA1: f150d76e95e3ee1db12198aa5185c458f9cdeb88
-SHA256: 77a30bd397558b4072dc598ee2090cbbf1ffb55b69f16f8ddc39215087655ee6
-Section: Tweaks
-Description: Custom dialer backgrounds
-Author: Luki
-Icon: https://shalamand3r.github.io/icons/archive/marie.png
-Name: Marie
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/marie.json
-
-Package: marie
-Version: 1.1.0
-Architecture: iphoneos-arm64e
-Maintainer: Luki
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader, com.mrgcgamer.libgcuniversal
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/marie/marie1.1.0.deb
-Size: 187796
-MD5sum: 3c81c40788bae36043f9e9ef131b8702
-SHA1: ff9feb0feb8a55c446fc842251182b325e52714a
-SHA256: 6afbe2d6cd3c647c0b7644ec9f97da9c683a8951d9c3bbaa8afc457d9ebf543a
-Section: Tweaks
-Description: Custom dialer backgrounds
-Author: Luki
-Icon: https://shalamand3r.github.io/icons/archive/marie.png
-Name: Marie
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/marie.json
 
 Package: messagesxi
 Version: 2.3.3
