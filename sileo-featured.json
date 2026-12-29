@@ -4,14 +4,15 @@
     "itemCornerRadius": 12.5,
     "banners": [
         {
+            "url": "https://shalamand3r.github.io/media/findmystalker.png",
+            "title": "FindMyStalker",
+            "displayText": false,
+            "package": "com.shalamand3r.findmystalker"
+        },
+        {
             "url": "https://shalamand3r.github.io/media/datelyrics.png",
             "title": "DateLyrics",
             "package": "com.shalamand3r.datelyrics"
-        },
-        {
-            "url": "https://shalamand3r.github.io/media/barmoji.png",
-            "title": "Barmoji",
-            "package": "barmoji"
         }
     ]
 }

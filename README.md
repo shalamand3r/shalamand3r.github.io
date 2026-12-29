@@ -4,8 +4,8 @@
 
 ### Featured Tweaks
 
+[![](https://img.shields.io/badge/FindMyStalker-2acf75?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/shalamand3r/FindMyStalker)
 [![](https://img.shields.io/badge/DateLyrics-ff7fbd?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/shalamand3r/DateLyrics)
-[![](https://img.shields.io/badge/Burrow-fc8e94?style=for-the-badge&logo=leaflet&logoColor=white)](https://github.com/shalamand3r/Burrow)
 [![](https://img.shields.io/badge/CarDots-c174ff?style=for-the-badge&logo=cardano&logoColor=white)](https://github.com/shalamand3r/CarDots)
 
 ---
