@@ -1,0 +1,80 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://shalamand3r.github.io/banners/findmystalker.png",
+  "tintColor": "#2acf75",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "See who's tracking you in Find My! (iOS 15.0+)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{176, 350}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/findmystalker-lock.webp",
+              "accessibilityText": "Alex Kim is looking at your location, on the lock screen"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/findmystalker-me.webp",
+              "accessibilityText": "Who’s Looking in the Me tab, with 👀 on the map on whoever is looking right now"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/findmystalker-history.webp",
+              "accessibilityText": "Look History"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/findmystalker-look.webp",
+              "accessibilityText": "One look, with the location they saw"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/findmystalker-card.webp",
+              "accessibilityText": "Looks on a person’s card"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/findmystalker-settings.webp",
+              "accessibilityText": "Look Settings"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Get an alert with their name when someone opens you, or one of your devices, in Find My\n- **Looks** on each person's card, and **Who's Looking** in the Me tab\n- **Look History** with when, how long, and the location they got\n- 👀 on whoever is looking right now\n- **Big Heads:** the more someone looks, the bigger they get on the map",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*Doesn't work on NathanLR or RootHide Bootstrap.*",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.0\n- Initial release.",
+          "useSpacing": true
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}

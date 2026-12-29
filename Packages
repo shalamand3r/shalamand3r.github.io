@@ -2387,3 +2387,22 @@ Size: 66472
 MD5sum: b453e83e1875d4a8af7457f9fa73601e
 SHA1: d7186e9b52d87466d35336cff8e2f0df851a309e
 SHA256: 9154d69ad37f16e7ed2686c0247f47bcefc7756b9858f155d6c8f496f36c8345
+
+Package: com.shalamand3r.findmystalker
+Name: FindMyStalker
+Pre-Depends: ellekit
+Depends: firmware (>= 15.0)
+Description: See who's tracking you in Find My!
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Icon: https://shalamand3r.github.io/icons/findmystalker.png
+SileoDepiction: https://shalamand3r.github.io/depictions/findmystalker.json
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 864
+Filename: ./debs/findmystalker/com.shalamand3r.findmystalker_1.0_iphoneos-arm64.deb
+Size: 109602
+MD5sum: c017921cb260c5ae3e57a3d8bb454192
+SHA1: 99ba9969091231359d8d2f8b07d7d289464386bf
+SHA256: ebf705f86ab9d725f034227884a0fa2a7841649fd6847ec223053e463e7ab4ee
