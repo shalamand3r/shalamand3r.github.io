@@ -21,20 +21,20 @@
           "itemSize": "{176, 350}",
           "screenshots": [
             {
-              "url": "https://shalamand3r.github.io/media/lint-dust.png",
-              "accessibilityText": "Dust on the Home Screen"
+              "url": "https://shalamand3r.github.io/media/burrow-spring.webp",
+              "accessibilityText": "Spring on the Home Screen"
             },
             {
-              "url": "https://shalamand3r.github.io/media/lint-snow.png",
-              "accessibilityText": "Snow on the Home Screen"
+              "url": "https://shalamand3r.github.io/media/burrow-summer.webp",
+              "accessibilityText": "Summer on the Home Screen"
             },
             {
-              "url": "https://shalamand3r.github.io/media/lint-cobwebs.png",
-              "accessibilityText": "Cobwebs on the Home Screen"
+              "url": "https://shalamand3r.github.io/media/burrow-fall.webp",
+              "accessibilityText": "Fall on the Home Screen"
             },
             {
-              "url": "https://shalamand3r.github.io/media/lint-moss.png",
-              "accessibilityText": "Moss on the Home Screen"
+              "url": "https://shalamand3r.github.io/media/burrow-winter.webp",
+              "accessibilityText": "Winter on the Home Screen"
             }
           ]
         },
@@ -43,7 +43,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Icons change more each day you don't open the app\n- Pick between dust, snow, cobwebs, and moss\n- Starts from your real app history, so unused apps update right away\n- Touch and hold an icon to wipe it clean, or just open the app\n- Fully covered after 3 days, 1 week, 2 weeks, or 1 month",
+          "markdown": "- Icons change more each day you don't open the app\n- Pick between spring flowers, summer sand, fall leaves, and winter snow\n- Works on your CarPlay apps too\n- Starts from your real app history, so unused apps update right away\n- Touch and hold an icon to clear it, or just open the app\n- Fully covered after 3 days, 1 week, 2 weeks, or 1 month",
           "useSpacing": true
         },
         {
@@ -62,7 +62,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.1\n- Fixed other app icon shadows blinking while wiping an icon clean.\n\n### Version 1.0\n- Initial release.",
+          "markdown": "### Version 2.0\n- Lint is now called Burrow!\n- New styles: spring flowers, summer sand, and fall leaves, next to winter snow. They replace dust, cobwebs, and moss.\n- Every season clears with its own animation.\n- Added CarPlay support.\n- The settings preview fades back in after clearing an icon.\n- Fixed app history sometimes not loading right after installing.\n\n### Version 1.0.1\n- Fixed other app icon shadows blinking while wiping an icon clean.\n\n### Version 1.0\n- Initial release.",
           "useSpacing": true
         }
       ]

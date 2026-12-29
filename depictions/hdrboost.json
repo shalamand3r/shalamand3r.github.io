@@ -1,0 +1,60 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://shalamand3r.github.io/banners/hdrboost.png",
+  "tintColor": "#febc0f",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Make your display up to 2x brighter! (iOS 15.0+)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{176, 350}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/hdrboost-button.webp",
+              "accessibilityText": "HDR button in Control Center"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Uses your display's HDR headroom to push the screen up to 2x brighter than normal max brightness\n- Turn on in **Control Center**: hold the brightness slider and tap **HDR**\n- Turns off by itself in Low Power Mode",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*Needs an iPhone with an OLED screen and HDR support.*",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.0\n- Initial release.",
+          "useSpacing": true
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}

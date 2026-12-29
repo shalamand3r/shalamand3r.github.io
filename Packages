@@ -12,9 +12,9 @@ SHA256: af9b6b7bf4a80ecf45bb7ec897cac87022061157241d02324b7499b5315cd757
 Section: Tweaks
 Description: Settings app aesthetics
 Author: Luki
-Icon: https://shalamand3r.github.io/icons/april.png
+Icon: https://shalamand3r.github.io/icons/archive/april.png
 Name: April
-Sileodepiction: https://shalamand3r.github.io/depictions/april.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/april.json
 
 Package: April
 Version: 3.3
@@ -30,9 +30,9 @@ SHA256: 41dfea358ebad0541cef96915d97c5cf158ff5ee4f70de044524dc337b1ec650
 Section: Tweaks
 Description: Settings app aesthetics
 Author: Luki
-Icon: https://shalamand3r.github.io/icons/april.png
+Icon: https://shalamand3r.github.io/icons/archive/april.png
 Name: April
-Sileodepiction: https://shalamand3r.github.io/depictions/april.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/april.json
 
 Package: TabBaraptic
 Version: 1.0.4
@@ -48,9 +48,9 @@ SHA256: fbedcf6c6e036efaf03099b915d5880878dcaf8c8bde7363d88cf5bfb0114606
 Section: Tweaks
 Description: Haptics when tapping lower tab bars
 Author: CydiaGeek
-Icon: https://shalamand3r.github.io/icons/tabbaraptic.png
+Icon: https://shalamand3r.github.io/icons/archive/tabbaraptic.png
 Name: TabBaraptic
-Sileodepiction: https://shalamand3r.github.io/depictions/tabbaraptic.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/tabbaraptic.json
 
 Package: a-font
 Version: 1.11.0
@@ -66,9 +66,9 @@ SHA256: aec96e170f21bc5d438299e6b06abf28fc71421e386dd73cd3659ec9c9fad4f4
 Section: Tweaks
 Description: Change your system font!
 Author: Baw Appie
-Icon: https://shalamand3r.github.io/icons/a-font.png
+Icon: https://shalamand3r.github.io/icons/archive/a-font.png
 Name: A-Font
-Sileodepiction: https://shalamand3r.github.io/depictions/a-font.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/a-font.json
 
 Package: a-font
 Version: 1.11.1
@@ -84,9 +84,9 @@ SHA256: 97e28ca33a6898a9573bb9b40c39ee8deadeae1a437761f18c82b6d30d2b25f9
 Section: Tweaks
 Description: Change your system font!
 Author: Baw Appie
-Icon: https://shalamand3r.github.io/icons/a-font.png
+Icon: https://shalamand3r.github.io/icons/archive/a-font.png
 Name: A-Font
-Sileodepiction: https://shalamand3r.github.io/depictions/a-font.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/a-font.json
 
 Package: a-font
 Version: 1.11.2
@@ -102,9 +102,9 @@ SHA256: 977222203c2560449b1de8c818f07316d620977ff02855eaea7bce841a03f9ab
 Section: Tweaks
 Description: Change your system font!
 Author: Baw Appie
-Icon: https://shalamand3r.github.io/icons/a-font.png
+Icon: https://shalamand3r.github.io/icons/archive/a-font.png
 Name: A-Font
-Sileodepiction: https://shalamand3r.github.io/depictions/a-font.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/a-font.json
 
 Package: adkeyboard
 Version: 1.4
@@ -120,9 +120,9 @@ SHA256: 7f4bbe0c10e7e7251f4209aaef4282275a9513b15e677931b6f4c16e2bf68053
 Section: Tweaks
 Description: Tint your keyboard color!
 Author: Dcsyhi
-Icon: https://shalamand3r.github.io/icons/adkeyboard.png
+Icon: https://shalamand3r.github.io/icons/archive/adkeyboard.png
 Name: ADKeyboard
-Sileodepiction: https://shalamand3r.github.io/depictions/adkeyboard.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/adkeyboard.json
 
 Package: adkeyboard
 Version: 1.5
@@ -138,9 +138,9 @@ SHA256: b1935e5c95efe2453a1811ce0218b783dd4744e1b9770715cfc4e7911fe7e666
 Section: Tweaks
 Description: Tint your keyboard color!
 Author: Dcsyhi
-Icon: https://shalamand3r.github.io/icons/adkeyboard.png
+Icon: https://shalamand3r.github.io/icons/archive/adkeyboard.png
 Name: ADKeyboard
-Sileodepiction: https://shalamand3r.github.io/depictions/adkeyboard.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/adkeyboard.json
 
 Package: adkeyboard
 Version: 1.6
@@ -156,9 +156,9 @@ SHA256: 23f0535a9ab000d440784c808bc761e54278691ea4d12342632da88eb770e11f
 Section: Tweaks
 Description: Tint your keyboard color!
 Author: Dcsyhi
-Icon: https://shalamand3r.github.io/icons/adkeyboard.png
+Icon: https://shalamand3r.github.io/icons/archive/adkeyboard.png
 Name: ADKeyboard
-Sileodepiction: https://shalamand3r.github.io/depictions/adkeyboard.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/adkeyboard.json
 
 Package: aemulo
 Version: 2.1
@@ -174,9 +174,9 @@ SHA256: bce4a5386a1fb0fe7a4f4a290b36956c6b22fc791753cc7d411e1caf77099077
 Section: Tweaks
 Description: NFC toolbox
 Author: Amy While
-Icon: https://shalamand3r.github.io/icons/aemulo.png
+Icon: https://shalamand3r.github.io/icons/archive/aemulo.png
 Name: Aemulo Lite
-Sileodepiction: https://shalamand3r.github.io/depictions/aemulo.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/aemulo.json
 
 Package: alpine
 Version: 1.5
@@ -192,9 +192,9 @@ SHA256: 5e4d74103f09067b866ef380f693cdcf714a4cb901a4362f3e6323d7e65b6c45
 Section: Tweaks
 Description: tvOS alerts for iOS
 Author: MTAC
-Icon: https://shalamand3r.github.io/icons/alpine.png
+Icon: https://shalamand3r.github.io/icons/archive/alpine.png
 Name: Alpine
-Sileodepiction: https://shalamand3r.github.io/depictions/alpine.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/alpine.json
 
 Package: appstoreupdatestab
 Version: 1.3
@@ -210,9 +210,9 @@ SHA256: ad5348e9b018e2446c55509b4f55150506d948b5eff7c3c867da338fc36099c4
 Section: Tweaks
 Description: Revert the Arcade button
 Author: Johnzaro
-Icon: https://shalamand3r.github.io/icons/appstoreupdatestab.png
+Icon: https://shalamand3r.github.io/icons/archive/appstoreupdatestab.png
 Name: AppStoreUpdatesTab
-Sileodepiction: https://shalamand3r.github.io/depictions/appstoreupdatestab.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/appstoreupdatestab.json
 
 Package: autoscroll
 Version: 1.1
@@ -228,9 +228,9 @@ SHA256: 749960ac2e88bedfeae365b1093d2cbf760d95bbe430479aa93038df6d6b0ebe
 Section: Tweaks
 Description: Prevent finger fatigue!
 Author: pxcex
-Icon: https://shalamand3r.github.io/icons/autoscroll.png
+Icon: https://shalamand3r.github.io/icons/archive/autoscroll.png
 Name: AutoScroll
-Sileodepiction: https://shalamand3r.github.io/depictions/autoscroll.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/autoscroll.json
 
 Package: avphotos
 Version: 1.0.2
@@ -246,9 +246,9 @@ SHA256: ebedb5c85daa20f429b2f0a2e0465b61505487ccb1921b9aca1445cfc25150fb
 Section: Tweaks
 Description: PiP for the stock Photos app
 Author: MiRO
-Icon: https://shalamand3r.github.io/icons/avphotos.png
+Icon: https://shalamand3r.github.io/icons/archive/avphotos.png
 Name: AVPhotos
-Sileodepiction: https://shalamand3r.github.io/depictions/avphotos.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/avphotos.json
 
 Package: barmoji
 Version: 1.0
@@ -264,9 +264,9 @@ SHA256: e8aa919a317dc662914d940b9fdccebff14ea471609621bf767e3910afe2a9e4
 Section: Tweaks
 Description: Quick emoji access bar on notched devices!
 Author: DigitalDarkroom
-Icon: https://shalamand3r.github.io/icons/barmoji.png
+Icon: https://shalamand3r.github.io/icons/archive/barmoji.png
 Name: Barmoji
-Sileodepiction: https://shalamand3r.github.io/depictions/barmoji.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/barmoji.json
 
 Package: barmoji
 Version: 1.1
@@ -282,9 +282,9 @@ SHA256: 1242b54d6df5fdc2699c5fdea9661bd205296538bf69f114d5fa366072e93cf3
 Section: Tweaks
 Description: Quick emoji access bar on notched devices!
 Author: DigitalDarkroom
-Icon: https://shalamand3r.github.io/icons/barmoji.png
+Icon: https://shalamand3r.github.io/icons/archive/barmoji.png
 Name: Barmoji
-Sileodepiction: https://shalamand3r.github.io/depictions/barmoji.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/barmoji.json
 
 Package: bhtiktok
 Version: 1.0.1
@@ -300,9 +300,9 @@ SHA256: dc53b7ba3c7191a2153bfa04c4bb6e4c50c2c78bb53748808a364a4a61ad9fe5
 Section: Tweaks
 Description: An awesome tweak for TikTok!
 Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/bhtiktok.png
+Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
 Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/bhtiktok.png
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
 
 Package: bhtiktok
 Version: 1.1.1
@@ -318,9 +318,9 @@ SHA256: 151890273a1101516442753900ae1604b798d898d2659eeb0a98c7df9bab7e0c
 Section: Tweaks
 Description: An awesome tweak for TikTok!
 Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/bhtiktok.png
+Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
 Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/bhtiktok.png
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
 
 Package: bhtiktok
 Version: 1.2.1
@@ -336,9 +336,9 @@ SHA256: f01eef299a32c5788e06c848e2858203bd79ee5790e386f4f4fb2969ef6db749
 Section: Tweaks
 Description: An awesome tweak for TikTok!
 Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/bhtiktok.png
+Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
 Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/bhtiktok.png
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
 
 Package: bhtiktok
 Version: 1.3.1
@@ -354,9 +354,9 @@ SHA256: c44ada12dc31c7a6b0bd9875f30bf1d6ee04d5ebe600b0e0c44641d0e0ad9b08
 Section: Tweaks
 Description: An awesome tweak for TikTok!
 Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/bhtiktok.png
+Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
 Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/bhtiktok.png
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
 
 Package: bhtiktok
 Version: 1.5.1
@@ -372,9 +372,9 @@ SHA256: 74e398303193f72436c29da13c196577f6658b74af1565abc9e64f15978e71ae
 Section: Tweaks
 Description: An awesome tweak for TikTok!
 Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/bhtiktok.png
+Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
 Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/bhtiktok.png
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
 
 Package: bhtiktok
 Version: 1.7.1
@@ -390,9 +390,9 @@ SHA256: 767f8e90390d6f16abe8bd69d7265bf4ee8282271534a44b3c1d3ffd9cc592c6
 Section: Tweaks
 Description: An awesome tweak for TikTok!
 Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/bhtiktok.png
+Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
 Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/bhtiktok.png
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
 
 Package: calculatorhistory
 Version: 1.1.4
@@ -408,9 +408,9 @@ SHA256: 137d72c4b513fb70d7076b1d73036134632ebb2bd125aa71d0a0e86609a3f544
 Section: Tweaks
 Description: iOS calculator gains history!
 Author: Donato Fiore
-Icon: https://shalamand3r.github.io/icons/calculatorhistory.png
+Icon: https://shalamand3r.github.io/icons/archive/calculatorhistory.png
 Name: CalculatorHistory
-Sileodepiction: https://shalamand3r.github.io/depictions/calculatorhistory.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/calculatorhistory.json
 
 Package: calculatorhistory
 Version: 1.1.5
@@ -426,9 +426,9 @@ SHA256: 306339ceda2107eda397f96af98e8eed4e14bb38e95294a6dd4849a385936719
 Section: Tweaks
 Description: iOS calculator gains history!
 Author: Donato Fiore
-Icon: https://shalamand3r.github.io/icons/calculatorhistory.png
+Icon: https://shalamand3r.github.io/icons/archive/calculatorhistory.png
 Name: CalculatorHistory
-Sileodepiction: https://shalamand3r.github.io/depictions/calculatorhistory.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/calculatorhistory.json
 
 Package: callmemaybe
 Version: 1.2
@@ -444,9 +444,9 @@ SHA256: 430b41be018e1478a2bbc2c9e4741fc40fe5a16f9906cdd3608a5f8d87090d21
 Section: Tweaks
 Description: Enhance the stock Phone app
 Author: dvntm
-Icon: https://shalamand3r.github.io/icons/callmemaybe.png
+Icon: https://shalamand3r.github.io/icons/archive/callmemaybe.png
 Name: CallMeMaybe
-Sileodepiction: https://shalamand3r.github.io/depictions/callmemaybe.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/callmemaybe.json
 
 Package: cask3
 Version: 1.0.3
@@ -462,9 +462,9 @@ SHA256: acc0c264022556bbf499561d51ffdff2b59c71f71c4c77ade7f23a2f9adb0a54
 Section: Tweaks
 Description: Animated table scrolling
 Author: Ryan Nair
-Icon: https://shalamand3r.github.io/icons/cask3.png
+Icon: https://shalamand3r.github.io/icons/archive/cask3.png
 Name: Cask 3
-Sileodepiction: https://shalamand3r.github.io/depictions/cask3.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/cask3.json
 
 Package: cask3
 Version: 1.0.4
@@ -480,9 +480,9 @@ SHA256: 105a38ff907a2363181cc0dd8b5f823b8af520acc6dc42b473cbc429a3187fa5
 Section: Tweaks
 Description: Animated table scrolling
 Author: Ryan Nair
-Icon: https://shalamand3r.github.io/icons/cask3.png
+Icon: https://shalamand3r.github.io/icons/archive/cask3.png
 Name: Cask 3
-Sileodepiction: https://shalamand3r.github.io/depictions/cask3.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/cask3.json
 
 Package: cask3
 Version: 1.0.5
@@ -498,9 +498,9 @@ SHA256: 045da6267cc0eba1d066ee0b7a0f4154730ffdfdab2976c6a07a7d8953a934c1
 Section: Tweaks
 Description: Animated table scrolling
 Author: Ryan Nair
-Icon: https://shalamand3r.github.io/icons/cask3.png
+Icon: https://shalamand3r.github.io/icons/archive/cask3.png
 Name: Cask Lite
-Sileodepiction: https://shalamand3r.github.io/depictions/cask3.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/cask3.json
 
 Package: cask3
 Version: 1.0.6
@@ -516,9 +516,9 @@ SHA256: 1dd0f0d718ef382a2981c798ce6fa0b7d898a90b809ba912a030669e6d6281da
 Section: Tweaks
 Description: Animated table scrolling
 Author: Ryan Nair
-Icon: https://shalamand3r.github.io/icons/cask3.png
+Icon: https://shalamand3r.github.io/icons/archive/cask3.png
 Name: Cask 3
-Sileodepiction: https://shalamand3r.github.io/depictions/cask3.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/cask3.json
 
 Package: classicalerts
 Version: 1.0.1
@@ -534,9 +534,9 @@ SHA256: 7d252f3e3f52fabe9a9c8e821333664166072cb08918b8dd343acb6333f9421c
 Section: Tweaks
 Description: iOS 8 square-styled alerts!
 Author: Ginsu
-Icon: https://shalamand3r.github.io/icons/classicalerts.png
+Icon: https://shalamand3r.github.io/icons/archive/classicalerts.png
 Name: ClassicAlerts
-Sileodepiction: https://shalamand3r.github.io/depictions/classicalerts.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/classicalerts.json
 
 Package: cleantab
 Version: 1.0.2
@@ -552,9 +552,9 @@ SHA256: 3272a48309cda6846da8aab92a589ade8562d01edfe9ffac849801d52197949c
 Section: Tweaks
 Description: Remove labels from lower tab bars
 Author: Baw Appie
-Icon: https://shalamand3r.github.io/icons/cleantab.png
+Icon: https://shalamand3r.github.io/icons/archive/cleantab.png
 Name: Clean Tab
-Sileodepiction: https://shalamand3r.github.io/depictions/cleantab.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/cleantab.json
 
 Package: com.mrgcgamer.libgcuniversal
 Version: 1.7.1
@@ -570,7 +570,7 @@ SHA256: ac20445a74fa24ea3a04ef1a61e0405736c959e446525d45e560f317ddcc5e82
 Section: Tweaks
 Description: An awesome library of some sort!!
 Author: MrGcGamer
-Icon: https://shalamand3r.github.io/icons/libgcuniversal.png
+Icon: https://shalamand3r.github.io/icons/archive/libgcuniversal.png
 Name: LibGcUniversal
 Sileodepiction: https://shalamand3r.github.io/depictions/libgcuniversal.json
 
@@ -770,9 +770,9 @@ SHA256: d1379bae27960c6fa6a69c8d4e55de99edb8c27e5027eb95f98c7031bc3561cb
 Section: Tweaks
 Description: Prompt before sending messages!
 Author: CydiaGeek
-Icon: https://shalamand3r.github.io/icons/confirmtosend.png
+Icon: https://shalamand3r.github.io/icons/archive/confirmtosend.png
 Name: ConfirmToSend
-Sileodepiction: https://shalamand3r.github.io/depictions/confirmtosend.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/confirmtosend.json
 
 Package: confirmtosend
 Version: 1.1.8
@@ -788,9 +788,9 @@ SHA256: 3378ccc88984276c661e8664a98674e231414fa14112da9f3d9a98432184f506
 Section: Tweaks
 Description: Prompt before sending messages!
 Author: CydiaGeek
-Icon: https://shalamand3r.github.io/icons/confirmtosend.png
+Icon: https://shalamand3r.github.io/icons/archive/confirmtosend.png
 Name: ConfirmToSend
-Sileodepiction: https://shalamand3r.github.io/depictions/confirmtosend.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/confirmtosend.json
 
 Package: confirmtosend
 Version: 1.1.9
@@ -806,9 +806,9 @@ SHA256: 435634850328b6e2a041a62efaacde39c663164ad6fbe0f6ddbb30caa4677967
 Section: Tweaks
 Description: Prompt before sending messages
 Author: CydiaGeek
-Icon: https://shalamand3r.github.io/icons/confirmtosend.png
+Icon: https://shalamand3r.github.io/icons/archive/confirmtosend.png
 Name: ConfirmToSend
-Sileodepiction: https://shalamand3r.github.io/depictions/confirmtosend.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/confirmtosend.json
 
 Package: deleteallinactive
 Version: 1.1
@@ -824,9 +824,9 @@ SHA256: 66c5fe1a9216242c10c0c9e36640172b03d30c05fa3bc454b171337699df69d0
 Section: Tweaks
 Description: Delete all inactive alarms with a tap
 Author: AnubisTweaks
-Icon: https://shalamand3r.github.io/icons/deleteallinactive.png
+Icon: https://shalamand3r.github.io/icons/archive/deleteallinactive.png
 Name: DeleteAllInactive
-Sileodepiction: https://shalamand3r.github.io/depictions/deleteallinactive.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/deleteallinactive.json
 
 Package: elixir
 Version: 1.0.0
@@ -842,9 +842,9 @@ SHA256: e86366243eff80d5ee5cbf0f89c27fcac84a73dc5cec6aaba2f66895e31f2d1d
 Section: Tweaks
 Description: Tweak count at a glance
 Author: Luki
-Icon: https://shalamand3r.github.io/icons/elixir.png
+Icon: https://shalamand3r.github.io/icons/archive/elixir.png
 Name: Elixir
-Sileodepiction: https://shalamand3r.github.io/depictions/elixir.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/elixir.json
 
 Package: emodeji
 Version: 1.0.3
@@ -860,9 +860,9 @@ SHA256: 033ca4d8bd0017bdb43aae239fbe03a7963b3ed06ca4ecae118ae12d9a76d29f
 Section: Tweaks
 Description: Turn camera app labels into emojis!
 Author: PoomSmart
-Icon: https://shalamand3r.github.io/icons/emodeji.png
+Icon: https://shalamand3r.github.io/icons/archive/emodeji.png
 Name: eModeji
-Sileodepiction: https://shalamand3r.github.io/depictions/emodeji.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/emodeji.json
 
 Package: fastdeletekey
 Version: 1.0.5
@@ -878,9 +878,9 @@ SHA256: 27965131533c5537f8582ad11f09d9cfa3b116451f07c39af95b08667e38a909
 Section: Tweaks
 Description: A MUCH better delete key!
 Author: CydiaGeek
-Icon: https://shalamand3r.github.io/icons/fastdeletekey.png
+Icon: https://shalamand3r.github.io/icons/archive/fastdeletekey.png
 Name: FastDeleteKey
-Sileodepiction: https://shalamand3r.github.io/depictions/fastdeletekey.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/fastdeletekey.json
 
 Package: fastdeletekey
 Version: 1.0.6
@@ -896,9 +896,9 @@ SHA256: 37d2c16624b64a3f9a010c8e1824216a6533d55a2613147046aa1154ae031285
 Section: Tweaks
 Description: A MUCH better delete key!
 Author: CydiaGeek
-Icon: https://shalamand3r.github.io/icons/fastdeletekey.png
+Icon: https://shalamand3r.github.io/icons/archive/fastdeletekey.png
 Name: FastDeleteKey
-Sileodepiction: https://shalamand3r.github.io/depictions/fastdeletekey.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/fastdeletekey.json
 
 Package: fastdeletekey
 Version: 1.0.7
@@ -914,9 +914,9 @@ SHA256: eb594c0dc4d1b89916b9f6c92b60c523928b7b78bfedd398112db491ef78435f
 Section: Tweaks
 Description: A faster delete key!
 Author: CydiaGeek
-Icon: https://shalamand3r.github.io/icons/fastdeletekey.png
+Icon: https://shalamand3r.github.io/icons/archive/fastdeletekey.png
 Name: FastDeleteKey
-Sileodepiction: https://shalamand3r.github.io/depictions/fastdeletekey.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/fastdeletekey.json
 
 Package: hotspotqr
 Version: 1.1.4
@@ -932,9 +932,9 @@ SHA256: bf008d0943e6deff47e031bee9658550233ad8efb4b9de87c2aedbab0cd78cc0
 Section: Tweaks
 Description: Generate a QR code for joining your hotspot!
 Author: KingPuffdaddi
-Icon: https://shalamand3r.github.io/icons/hotspotqr.png
+Icon: https://shalamand3r.github.io/icons/archive/hotspotqr.png
 Name: HotspotQR
-Sileodepiction: https://shalamand3r.github.io/depictions/hotspotqr.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/hotspotqr.json
 
 Package: isponsorblock
 Version: 1.3.0
@@ -950,9 +950,9 @@ SHA256: 8a17d92622e4b17c4e9210feebaa786f1429fa567c585facaf05f961e0e1949c
 Section: Tweaks
 Description: SponsorBlock port for iOS
 Author: Galactic Dev
-Icon: https://shalamand3r.github.io/icons/isponsorblock.png
+Icon: https://shalamand3r.github.io/icons/archive/isponsorblock.png
 Name: iSponsorBlock
-Sileodepiction: https://shalamand3r.github.io/depictions/isponsorblock.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/isponsorblock.json
 
 Package: kbaccio
 Version: 2.4.7
@@ -968,9 +968,9 @@ SHA256: 5ec54b20a75e922c1f457b51930a6440ff9c8dbf5c0f5bd22e3f322c0856a7d0
 Section: Tweaks
 Description: Switch between keyboards with ease!
 Author: Hiraku
-Icon: https://shalamand3r.github.io/icons/kbaccio.png
+Icon: https://shalamand3r.github.io/icons/archive/kbaccio.png
 Name: Keyboard Accio
-Sileodepiction: https://shalamand3r.github.io/depictions/kbaccio.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/kbaccio.json
 
 Package: kbappdock
 Version: 1.6
@@ -986,9 +986,9 @@ SHA256: a6e24d58bb839eb30a2a3c20a0ebcbb1a0f63a7e6d0c29688adfbc489fa33dab
 Section: Tweaks
 Description: Customize the bottom of your keyboard!
 Author: Dcsyhi
-Icon: https://shalamand3r.github.io/icons/kbappdock.png
+Icon: https://shalamand3r.github.io/icons/archive/kbappdock.png
 Name: KBAppDock
-Sileodepiction: https://shalamand3r.github.io/depictions/kbappdock.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/kbappdock.json
 
 Package: kbappdock
 Version: 1.7
@@ -1004,9 +1004,9 @@ SHA256: 5d5f99f71bd9bd5faf2e9225f64fd304304df6586ca54833d10f8599e1e1dde1
 Section: Tweaks
 Description: Customize the bottom of your keyboard
 Author: Dcsyhi
-Icon: https://shalamand3r.github.io/icons/kbappdock.png
+Icon: https://shalamand3r.github.io/icons/archive/kbappdock.png
 Name: KBAppDock
-Sileodepiction: https://shalamand3r.github.io/depictions/kbappdock.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/kbappdock.json
 
 Package: keyswipe
 Version: 1.0.4
@@ -1022,9 +1022,9 @@ SHA256: cf536654329a488807753403b75dab66a2334834cfa04c23773b6039c5543ebb
 Section: Tweaks
 Description: Change keyboards by swiping up/down
 Author: julioverne
-Icon: https://shalamand3r.github.io/icons/keyswipe.png
+Icon: https://shalamand3r.github.io/icons/archive/keyswipe.png
 Name: KeySwipe
-Sileodepiction: https://shalamand3r.github.io/depictions/keyswipe.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/keyswipe.json
 
 Package: libskittycolor
 Version: 1.3
@@ -1040,9 +1040,9 @@ SHA256: c7bbd5e1268c71fe079971c22af46c1cd5b0a6b3d2bff9ee9bcfd441c29d30a1
 Section: Tweaks
 Description: A simple color picker implementation
 Author: Skitty
-Icon: https://shalamand3r.github.io/icons/libskittycolor.png
+Icon: https://shalamand3r.github.io/icons/archive/libskittycolor.png
 Name: libskittycolor
-Sileodepiction: https://shalamand3r.github.io/depictions/libskittycolor.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/libskittycolor.json
 
 Package: lynx2
 Version: 2.5.3
@@ -1058,9 +1058,9 @@ SHA256: 9d0a125617a64b2390f80da0fb436922a9091c3b24c94fee51e6ab9908c20bc2
 Section: Tweaks
 Description: Ultimate iDevice Customization
 Author: MTAC
-Icon: https://shalamand3r.github.io/icons/lynx2.png
+Icon: https://shalamand3r.github.io/icons/archive/lynx2.png
 Name: Lynx 2
-Sileodepiction: https://shalamand3r.github.io/depictions/lynx2.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/lynx2.json
 
 Package: lynx2
 Version: 2.5.4
@@ -1076,9 +1076,9 @@ SHA256: a3a2ad38b25b289bc84fa774c6d1f1d782cc6d9144a2d227d874175031a90fd2
 Section: Tweaks
 Description: Ultimate iDevice Customization
 Author: MTAC
-Icon: https://shalamand3r.github.io/icons/lynx2.png
+Icon: https://shalamand3r.github.io/icons/archive/lynx2.png
 Name: Lynx 2 🟡
-Sileodepiction: https://shalamand3r.github.io/depictions/lynx2.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/lynx2.json
 
 Package: lynx2
 Version: 2.5.5
@@ -1094,9 +1094,9 @@ SHA256: 334b51a388f157e1c6335034b991c0cb17654fc1770626396b4bbb4f52c39c4a
 Section: Tweaks
 Description: Ultimate iDevice Customization
 Author: MTAC
-Icon: https://shalamand3r.github.io/icons/lynx2.png
+Icon: https://shalamand3r.github.io/icons/archive/lynx2.png
 Name: Lynx Lite
-Sileodepiction: https://shalamand3r.github.io/depictions/lynx2.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/lynx2.json
 
 Package: marie
 Version: 1.0.7
@@ -1112,9 +1112,9 @@ SHA256: d1972603204bd36888ed330619c554ae1b9300ccfeb866573b0cd94d3d92f1d7
 Section: Tweaks
 Description: Custom dialer backgrounds
 Author: Luki
-Icon: https://shalamand3r.github.io/icons/marie.png
+Icon: https://shalamand3r.github.io/icons/archive/marie.png
 Name: Marie
-Sileodepiction: https://shalamand3r.github.io/depictions/marie.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/marie.json
 
 Package: marie
 Version: 1.0.8
@@ -1130,9 +1130,9 @@ SHA256: 0886bfa9163bb1a23273a310caf636e6ea298c6e66064d2f94aee26f207841c9
 Section: Tweaks
 Description: Custom dialer backgrounds
 Author: Luki
-Icon: https://shalamand3r.github.io/icons/marie.png
+Icon: https://shalamand3r.github.io/icons/archive/marie.png
 Name: Marie
-Sileodepiction: https://shalamand3r.github.io/depictions/marie.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/marie.json
 
 Package: marie
 Version: 1.0.9
@@ -1148,9 +1148,9 @@ SHA256: 77a30bd397558b4072dc598ee2090cbbf1ffb55b69f16f8ddc39215087655ee6
 Section: Tweaks
 Description: Custom dialer backgrounds
 Author: Luki
-Icon: https://shalamand3r.github.io/icons/marie.png
+Icon: https://shalamand3r.github.io/icons/archive/marie.png
 Name: Marie
-Sileodepiction: https://shalamand3r.github.io/depictions/marie.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/marie.json
 
 Package: marie
 Version: 1.1.0
@@ -1166,9 +1166,9 @@ SHA256: 6afbe2d6cd3c647c0b7644ec9f97da9c683a8951d9c3bbaa8afc457d9ebf543a
 Section: Tweaks
 Description: Custom dialer backgrounds
 Author: Luki
-Icon: https://shalamand3r.github.io/icons/marie.png
+Icon: https://shalamand3r.github.io/icons/archive/marie.png
 Name: Marie
-Sileodepiction: https://shalamand3r.github.io/depictions/marie.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/marie.json
 
 Package: messagesxi
 Version: 2.3.3
@@ -1184,9 +1184,9 @@ SHA256: e03170a74449a7debaed1ffc2af584997c7cd30c7ed9b8ce56922b5ce09c95bd
 Section: Tweaks
 Description: Enhance your Messages app
 Author: mrliquorman
-Icon: https://shalamand3r.github.io/icons/messagesxi.png
+Icon: https://shalamand3r.github.io/icons/archive/messagesxi.png
 Name: MessagesXI
-Sileodepiction: https://shalamand3r.github.io/depictions/messagesxi.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/messagesxi.json
 
 Package: musicbackground
 Version: 2.4
@@ -1202,9 +1202,9 @@ SHA256: 47e1294964f27414ee0a11f2a35c4478ca5bf55c2cb9c6334f3190585f01d85e
 Section: Tweaks
 Description: Listen to music in style
 Author: ETHN
-Icon: https://shalamand3r.github.io/icons/musicbackground.png
+Icon: https://shalamand3r.github.io/icons/archive/musicbackground.png
 Name: MusicBackground
-Sileodepiction: https://shalamand3r.github.io/depictions/musicbackground.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/musicbackground.json
 
 Package: musiclength
 Version: 1.0
@@ -1220,9 +1220,9 @@ SHA256: 179a63bfeeaf399b8118288f063baf273ca67d0d0f42fe1180975b97464a71da
 Section: Tweaks
 Description: Shows track length in Apple Music
 Author: KingPuffdaddi
-Icon: https://shalamand3r.github.io/icons/musiclength.png
+Icon: https://shalamand3r.github.io/icons/archive/musiclength.png
 Name: MusicLength
-Sileodepiction: https://shalamand3r.github.io/depictions/musiclength.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/musiclength.json
 
 Package: n95
 Version: 4.5
@@ -1238,9 +1238,9 @@ SHA256: 9ca18bca1715ffb114dc23e0ccfdbcd4e392a023ca786b620a153e284c5e89e3
 Section: Tweaks
 Description: Mask album artwork images!
 Author: ETHN
-Icon: https://shalamand3r.github.io/icons/n95.png
+Icon: https://shalamand3r.github.io/icons/archive/n95.png
 Name: N95
-Sileodepiction: https://shalamand3r.github.io/depictions/n95.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/n95.json
 
 Package: n95
 Version: 4.6
@@ -1256,9 +1256,9 @@ SHA256: 9dbd7737b0656dcf96bc57af0184638be7381973004a9262287b66e66303ecb7
 Section: Tweaks
 Description: Mask album artwork images!
 Author: ETHN
-Icon: https://shalamand3r.github.io/icons/n95.png
+Icon: https://shalamand3r.github.io/icons/archive/n95.png
 Name: N95
-Sileodepiction: https://shalamand3r.github.io/depictions/n95.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/n95.json
 
 Package: n95
 Version: 4.7
@@ -1274,9 +1274,9 @@ SHA256: 20a6dd81ef31ce6ae65c7716ba3be892006c9a22cd305becead2cbb37877aac8
 Section: Tweaks
 Description: Mask album artwork images!
 Author: ETHN
-Icon: https://shalamand3r.github.io/icons/n95.png
+Icon: https://shalamand3r.github.io/icons/archive/n95.png
 Name: N95
-Sileodepiction: https://shalamand3r.github.io/depictions/n95.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/n95.json
 
 Package: oleddarkmode
 Version: 1.0.0
@@ -1292,9 +1292,9 @@ SHA256: c2addc7b14998c4b9a2a7f1b2a3ca2c44d79f01c652a9107b09ef9ce5dfe7864
 Section: Tweaks
 Description: A true dark mode for OLED devices!
 Author: fr0st & b4db1r3
-Icon: https://shalamand3r.github.io/icons/oleddarkmode.png
+Icon: https://shalamand3r.github.io/icons/archive/oleddarkmode.png
 Name: OLED Dark Mode
-Sileodepiction: https://shalamand3r.github.io/depictions/oleddarkmode.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/oleddarkmode.json
 
 Package: oledkeyboard
 Version: 1.0
@@ -1310,9 +1310,9 @@ SHA256: f3b6888fd6510bc398a2ed41092272557e1c436f3ec4a893618e6ec6039dbfe2
 Section: Tweaks
 Description: An OLED system Keyboard theme
 Author: dvntm
-Icon: https://shalamand3r.github.io/icons/oledkeyboard.png
+Icon: https://shalamand3r.github.io/icons/archive/oledkeyboard.png
 Name: OledKeyboard
-Sileodepiction: https://shalamand3r.github.io/depictions/oledkeyboard.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/oledkeyboard.json
 
 Package: pancake
 Version: 2.3
@@ -1328,9 +1328,9 @@ SHA256: e8621c5a2a76f9611f25001dee3ab91537246abcb1767823eb7a697244908578
 Section: Tweaks
 Description: Interactive navigation gestures
 Author: AnthoPak
-Icon: https://shalamand3r.github.io/icons/pancake.png
+Icon: https://shalamand3r.github.io/icons/archive/pancake.png
 Name: PanCake
-Sileodepiction: https://shalamand3r.github.io/depictions/pancake.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/pancake.json
 
 Package: pancake
 Version: 2.4
@@ -1346,9 +1346,9 @@ SHA256: efd8dadefd97e967d2e4c5e275c2d069a59d403fbb6619c705001622551a2405
 Section: Tweaks
 Description: Interactive navigation gestures
 Author: AnthoPak
-Icon: https://shalamand3r.github.io/icons/pancake.png
+Icon: https://shalamand3r.github.io/icons/archive/pancake.png
 Name: PanCake
-Sileodepiction: https://shalamand3r.github.io/depictions/pancake.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/pancake.json
 
 Package: perfectcalc
 Version: 1.1
@@ -1364,9 +1364,9 @@ SHA256: 9e39c25819285f085af5f8ed9a0003136a2f8e7e1ab66c7670d806b1e3bca5cc
 Section: Tweaks
 Description: Keep calculations visible in iOS Calculator
 Author: MiRO
-Icon: https://shalamand3r.github.io/icons/perfectcalc.png
+Icon: https://shalamand3r.github.io/icons/archive/perfectcalc.png
 Name: PerfectCalc
-Sileodepiction: https://shalamand3r.github.io/depictions/perfectcalc.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/perfectcalc.json
 
 Package: preferred
 Version: 1.6.0
@@ -1382,9 +1382,9 @@ SHA256: 3841bb62432233c94bc821a2f4f3378f55644a152d30f744e47cc9ac13f99ef9
 Section: Tweaks
 Description: A preference library that doesn't suck!
 Author: CreatureSurvive
-Icon: https://shalamand3r.github.io/icons/libcspreferences.png
+Icon: https://shalamand3r.github.io/icons/archive/libcspreferences.png
 Name: libCSPreferences
-Sileodepiction: https://shalamand3r.github.io/depictions/libcspreferences.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/libcspreferences.json
 
 Package: recordpause
 Version: 2.0.3
@@ -1400,9 +1400,9 @@ SHA256: ff6d4b5b9fe05d644577cc004c997b3ffb791f6f6412576d3250378da62a4457
 Section: Tweaks
 Description: Pause/resume video recording
 Author: PoomSmart
-Icon: https://shalamand3r.github.io/icons/recordpause.png
+Icon: https://shalamand3r.github.io/icons/archive/recordpause.png
 Name: RecordPause
-Sileodepiction: https://shalamand3r.github.io/depictions/recordpause.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/recordpause.json
 
 Package: redditfilter
 Version: 1.1.7
@@ -1418,9 +1418,9 @@ SHA256: 1a50dda1dd998bff58e0a1d2af9cde774fc56d0cf5f2fbb97fab064284243b8b
 Section: Tweaks
 Description: Filter unwanted content from Reddit!
 Author: level3tjg
-Icon: https://shalamand3r.github.io/icons/redditfilter.png
+Icon: https://shalamand3r.github.io/icons/archive/redditfilter.png
 Name: RedditFilter
-Sileodepiction: https://shalamand3r.github.io/depictions/redditfilter.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/redditfilter.json
 
 Package: satella
 Version: 2.0.0
@@ -1436,9 +1436,9 @@ SHA256: 6ee8763e3cb3882bf3b4a1e80fa081a00de3596a11c1126ea5eb2e5370c85152
 Section: Tweaks
 Description: Modern in-app purchase cracker!
 Author: Paisseon
-Icon: https://shalamand3r.github.io/icons/satella.png
+Icon: https://shalamand3r.github.io/icons/archive/satella.png
 Name: Satella
-Sileodepiction: https://shalamand3r.github.io/depictions/satella.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/satella.json
 
 Package: settingswidgets
 Version: 1.2.4
@@ -1454,9 +1454,9 @@ SHA256: 08e8a5cde23e3dbeea52e6d75a82017db7716f8362cb579a030fc70b2d4bca6b
 Section: Tweaks
 Description: Add widgets to the front page of settings!
 Author: shepgoba
-Icon: https://shalamand3r.github.io/icons/settingswidgets.png
+Icon: https://shalamand3r.github.io/icons/archive/settingswidgets.png
 Name: SettingsWidgets
-Sileodepiction: https://shalamand3r.github.io/depictions/settingswidgets.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/settingswidgets.json
 
 Package: shuffle
 Version: 1.6.3
@@ -1472,9 +1472,9 @@ SHA256: 6476f132b36903f294dcc5acfef4ffcbf4f71ccc5ca3326dcbd741eba160d58b
 Section: Tweaks
 Description: Organize your settings!
 Author: CreatureSurvive
-Icon: https://shalamand3r.github.io/icons/shuffle.png
+Icon: https://shalamand3r.github.io/icons/archive/shuffle.png
 Name: Shuffle
-Sileodepiction: https://shalamand3r.github.io/depictions/shuffle.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/shuffle.json
 
 Package: smallboard
 Version: 1.2
@@ -1490,9 +1490,9 @@ SHA256: 47deaad2bc3dcec8b2c58b8cd077284d5582d3908f0e550a5e70601e3c9cd0ca
 Section: Tweaks
 Description: Shrink the keyboard gap on notched devices
 Author: iCraze
-Icon: https://shalamand3r.github.io/icons/smallboard.png
+Icon: https://shalamand3r.github.io/icons/archive/smallboard.png
 Name: SmallBoard
-Sileodepiction: https://shalamand3r.github.io/depictions/smallboard.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/smallboard.json
 
 Package: spectrum
 Version: 1.2
@@ -1508,9 +1508,9 @@ SHA256: 575d52bec4049ad7294cd9c06c5fb14fea829c06e5aa35099d6b7d30ff65fb8f
 Section: Tweaks
 Description: Customize iOS accent colors!
 Author: Skitty & EvenDev
-Icon: https://shalamand3r.github.io/icons/spectrum.png
+Icon: https://shalamand3r.github.io/icons/archive/spectrum.png
 Name: Spectrum
-Sileodepiction: https://shalamand3r.github.io/depictions/spectrum.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/spectrum.json
 
 Package: spectrum
 Version: 1.3
@@ -1526,9 +1526,9 @@ SHA256: 062054903783690e361d83437fed54bf2942c266d78b54fdb4a86b0c59290475
 Section: Tweaks
 Description: Customize iOS accent colors!
 Author: Skitty & EvenDev
-Icon: https://shalamand3r.github.io/icons/spectrum.png
+Icon: https://shalamand3r.github.io/icons/archive/spectrum.png
 Name: Spectrum
-Sileodepiction: https://shalamand3r.github.io/depictions/spectrum.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/spectrum.json
 
 Package: spectrum
 Version: 1.4
@@ -1544,9 +1544,9 @@ SHA256: 38d5ae593041102bc72060ac07cd1a4b15c4d9e381b013fa9ff66b4c4ba77bf4
 Section: Tweaks
 Description: Customize iOS accent colors!
 Author: Skitty & EvenDev
-Icon: https://shalamand3r.github.io/icons/spectrum.png
+Icon: https://shalamand3r.github.io/icons/archive/spectrum.png
 Name: Spectrum
-Sileodepiction: https://shalamand3r.github.io/depictions/spectrum.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/spectrum.json
 
 Package: ssactions
 Version: 1.3
@@ -1562,9 +1562,9 @@ SHA256: 230165ecace360645bcff3429a538d5b8d50c3ad95e6c9ed76211e74d0824474
 Section: Tweaks
 Description: Add quick actions to the screenshot preview!
 Author: P2KDev
-Icon: https://shalamand3r.github.io/icons/ssactions.png
+Icon: https://shalamand3r.github.io/icons/archive/ssactions.png
 Name: ScreenshotActions
-Sileodepiction: https://shalamand3r.github.io/depictions/ssactions.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/ssactions.json
 
 Package: ssactions
 Version: 1.4
@@ -1580,9 +1580,9 @@ SHA256: ac7c498adf11f9de25e8d12fe0dc0a3ba7b1134927dd058c16694c49c41c7662
 Section: Tweaks
 Description: Add quick actions to the screenshot preview!
 Author: P2KDev
-Icon: https://shalamand3r.github.io/icons/ssactions.png
+Icon: https://shalamand3r.github.io/icons/archive/ssactions.png
 Name: ScreenshotActions
-Sileodepiction: https://shalamand3r.github.io/depictions/ssactions.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/ssactions.json
 
 Package: storeswitcher
 Version: 1.0.5
@@ -1598,9 +1598,9 @@ SHA256: 984cd5ad43f3ed7f2f0d4503910747af91ee23c3f38c16a5bd586f4f4f480be9
 Section: Tweaks
 Description: Switch between App Store accounts with ease
 Author: 0xkuj
-Icon: https://shalamand3r.github.io/icons/storeswitcher.png
+Icon: https://shalamand3r.github.io/icons/archive/storeswitcher.png
 Name: StoreSwitcher
-Sileodepiction: https://shalamand3r.github.io/depictions/storeswitcher.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/storeswitcher.json
 
 Package: tabbaraptic
 Version: 1.0.5
@@ -1616,9 +1616,9 @@ SHA256: da5226cbdb0545a99014f2cea58aba0af83c5076ef6863ce21aaffa98540a289
 Section: Tweaks
 Description: Haptics when tapping bottom tab bars
 Author: CydiaGeek
-Icon: https://shalamand3r.github.io/icons/tabbaraptic.png
+Icon: https://shalamand3r.github.io/icons/archive/tabbaraptic.png
 Name: TabBaraptic 🟢
-Sileodepiction: https://shalamand3r.github.io/depictions/tabbaraptic.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/tabbaraptic.json
 
 Package: trim
 Version: 1.0.0
@@ -1634,9 +1634,9 @@ SHA256: b0aeb404cdbd4459194c4c3e520d4ca80adeb75f74f5c2a1e36453665ed80f32
 Section: Tweaks
 Description: Masterfully minimized mobile margins
 Author: iGerman
-Icon: https://shalamand3r.github.io/icons/trim.png
+Icon: https://shalamand3r.github.io/icons/archive/trim.png
 Name: Trim
-Sileodepiction: https://shalamand3r.github.io/depictions/trim.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/trim.json
 
 Package: trim
 Version: 1.1
@@ -1652,9 +1652,9 @@ SHA256: ce17990ad8aeeb6b97be6b73fa3e9c278a27a8e819696c6851b89bcc41c84626
 Section: Tweaks
 Description: Masterfully minimized mobile margins
 Author: iGerman
-Icon: https://shalamand3r.github.io/icons/trim.png
+Icon: https://shalamand3r.github.io/icons/archive/trim.png
 Name: Trim
-Sileodepiction: https://shalamand3r.github.io/depictions/trim.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/trim.json
 
 Package: tweaksettings
 Version: 1.2
@@ -1670,9 +1670,9 @@ SHA256: 0baa06dedfb48b2cf03492c9eb3188d63f030d97bc55f71e5968a093b0240968
 Section: Tweaks
 Description: Dedicated settings app for tweaks
 Author: CreatureSurvive
-Icon: https://shalamand3r.github.io/icons/tweaksettings.png
+Icon: https://shalamand3r.github.io/icons/archive/tweaksettings.png
 Name: TweakSettings
-Sileodepiction: https://shalamand3r.github.io/depictions/tweaksettings.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/tweaksettings.json
 
 Package: twitter.nowesr1.photosplus
 Version: 0.0.1
@@ -1710,9 +1710,9 @@ SHA256: d431a89ee9d88534c2d51bafb55e2016011acd4deb520253b69879628748a381
 Section: Tweaks
 Description: Generate a QR code for your current WiFi
 Author: KingPuffdaddi
-Icon: https://shalamand3r.github.io/icons/wifiqr.png
+Icon: https://shalamand3r.github.io/icons/archive/wifiqr.png
 Name: WifiQR
-Sileodepiction: https://shalamand3r.github.io/depictions/wifiqr.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/wifiqr.json
 
 Package: youtubepatcher
 Version: 1.0
@@ -1728,9 +1728,9 @@ SHA256: 4790eb233f9b3c2724c8ada70d6c7d90488c071831430867207d70c4731c6f51
 Section: Tweaks
 Description: No ads and background playback for YouTube & YouTubeMusic!
 Author: ichitaso
-Icon: https://shalamand3r.github.io/icons/youtubepatcher.png
+Icon: https://shalamand3r.github.io/icons/archive/youtubepatcher.png
 Name: YouTubePatcher
-Sileodepiction: https://shalamand3r.github.io/depictions/youtubepatcher.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/youtubepatcher.json
 
 Package: com.shalamand3r.datelyrics
 Version: 3.0
@@ -1764,9 +1764,9 @@ SHA256: 13799759b90b9aa5ab17a3273d91d2b6aecc5570b73af609709a4d74cbb0771f
 Section: Tweaks
 Description: No ads and background playback for YouTube
 Author: ichitaso
-Icon: https://shalamand3r.github.io/icons/youtubepatcher.png
+Icon: https://shalamand3r.github.io/icons/archive/youtubepatcher.png
 Name: YouTubePatcher
-Sileodepiction: https://shalamand3r.github.io/depictions/youtubepatcher.json
+Sileodepiction: https://shalamand3r.github.io/depictions/archive/youtubepatcher.json
 
 Package: com.shalamand3r.livesafarireborn
 Version: 1.1
@@ -2459,3 +2459,57 @@ Size: 259692
 MD5sum: b3565527677f1abfe2341771b8e6eb30
 SHA1: c6b3ccb52eef20306ee99ef669f227df9f6af2c4
 SHA256: a24ca78ffe1cfcea99925d3735b74b9988fd44b2c57d8849f53d772b8a25425e
+
+Package: com.shalamand3r.lint
+Name: Burrow
+Description: Forgotten app icons change over time!
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Icon: https://shalamand3r.github.io/icons/lint.png
+SileoDepiction: https://shalamand3r.github.io/depictions/lint.json
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.0
+Installed-Size: 824
+Filename: ./debs/lint/com.shalamand3r.lint_2.0_iphoneos-arm64.deb
+Size: 272386
+MD5sum: 02b2f42f9cbad5cb0832c5329ad0a04e
+SHA1: 314d4b2a0d82161a7c70b042d547c473ba4bbbc6
+SHA256: fe3627a992717ba8b9675bcdc2e02c67b78cb3a1921755b33a0b0a3f734a5361
+
+Package: com.shalamand3r.hdrboost
+Name: HDR Boost
+Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Description: Make your display up to 2x brighter!
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Icon: https://shalamand3r.github.io/icons/hdrboost.png
+SileoDepiction: https://shalamand3r.github.io/depictions/hdrboost.json
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 208
+Filename: ./debs/hdrboost/com.shalamand3r.hdrboost_1.0_iphoneos-arm64.deb
+Size: 19054
+MD5sum: aa03de51c517f72ad3d5716e1def9cf9
+SHA1: 0a36e93a6f8c840693ac39952e194502ca2b6db2
+SHA256: 447fa7b4d25d9b1c502911b60a24814c5e371829f4f48efcf91abfd36711f9b0
+
+Package: com.shalamand3r.cardots
+Name: CarDots
+Description: Native Vehicle Motion Cues for iOS 16 and 17!
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Icon: https://shalamand3r.github.io/icons/cardots.png
+SileoDepiction: https://shalamand3r.github.io/depictions/cardots.json
+Depends: firmware (>= 16.0), ellekit | mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 488
+Filename: ./debs/cardots/com.shalamand3r.cardots_1.0.1_iphoneos-arm64.deb
+Size: 66472
+MD5sum: b453e83e1875d4a8af7457f9fa73601e
+SHA1: d7186e9b52d87466d35336cff8e2f0df851a309e
+SHA256: 9154d69ad37f16e7ed2686c0247f47bcefc7756b9858f155d6c8f496f36c8345
