@@ -1,21 +1,3 @@
-Package: TabBaraptic
-Version: 1.0.4
-Architecture: iphoneos-arm64e
-Maintainer: CydiaGeek
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/tabbaraptic/tabbaraptic1.0.4.deb
-Size: 37592
-MD5sum: 1cb41c9cec599b810ed266cf95629eaa
-SHA1: e5a11dd8fcc153e6352739d4f7e9ca41f9e30ca1
-SHA256: fbedcf6c6e036efaf03099b915d5880878dcaf8c8bde7363d88cf5bfb0114606
-Section: Tweaks
-Description: Haptics when tapping lower tab bars
-Author: CydiaGeek
-Icon: https://shalamand3r.github.io/icons/archive/tabbaraptic.png
-Name: TabBaraptic
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/tabbaraptic.json
-
 Package: a-font
 Version: 1.11.0
 Architecture: iphoneos-arm64e
@@ -70,78 +52,6 @@ Icon: https://shalamand3r.github.io/icons/archive/a-font.png
 Name: A-Font
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/a-font.json
 
-Package: adkeyboard
-Version: 1.4
-Architecture: iphoneos-arm64e
-Maintainer: Dcsyhi
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/adkeyboard/adkeyboard1.4.deb
-Size: 72292
-MD5sum: f0e42d6e3bd824b32b5ce0c3615fd5b1
-SHA1: 17b680fb015ffaf0bfa54b17c4064341e149b664
-SHA256: 7f4bbe0c10e7e7251f4209aaef4282275a9513b15e677931b6f4c16e2bf68053
-Section: Tweaks
-Description: Tint your keyboard color!
-Author: Dcsyhi
-Icon: https://shalamand3r.github.io/icons/archive/adkeyboard.png
-Name: ADKeyboard
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/adkeyboard.json
-
-Package: adkeyboard
-Version: 1.5
-Architecture: iphoneos-arm64e
-Maintainer: Dcsyhi
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/adkeyboard/adkeyboard1.5.deb
-Size: 65702
-MD5sum: b589b750446606a19e846e0e0ed11b8c
-SHA1: d68215bdcda2d4b46d92d6b3d169371c8f611b17
-SHA256: b1935e5c95efe2453a1811ce0218b783dd4744e1b9770715cfc4e7911fe7e666
-Section: Tweaks
-Description: Tint your keyboard color!
-Author: Dcsyhi
-Icon: https://shalamand3r.github.io/icons/archive/adkeyboard.png
-Name: ADKeyboard
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/adkeyboard.json
-
-Package: adkeyboard
-Version: 1.6
-Architecture: iphoneos-arm64e
-Maintainer: Dcsyhi
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/adkeyboard/adkeyboard1.6.deb
-Size: 63954
-MD5sum: 96c5144d1d35e7cd2cc7606e444c70fc
-SHA1: f86d99cc47b0f9835b267458b9a702add41a01cc
-SHA256: 23f0535a9ab000d440784c808bc761e54278691ea4d12342632da88eb770e11f
-Section: Tweaks
-Description: Tint your keyboard color!
-Author: Dcsyhi
-Icon: https://shalamand3r.github.io/icons/archive/adkeyboard.png
-Name: ADKeyboard
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/adkeyboard.json
-
-Package: aemulo
-Version: 2.1
-Architecture: iphoneos-arm64e
-Maintainer: Amy While
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/aemulo.deb
-Size: 724458
-MD5sum: aac08cf9a3657fd4cbc42bca031dcad6
-SHA1: c2cb2fbeb82f1262e9a9e6a59147aeec17c382a4
-SHA256: bce4a5386a1fb0fe7a4f4a290b36956c6b22fc791753cc7d411e1caf77099077
-Section: Tweaks
-Description: NFC toolbox
-Author: Amy While
-Icon: https://shalamand3r.github.io/icons/archive/aemulo.png
-Name: Aemulo Lite
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/aemulo.json
-
 Package: alpine
 Version: 1.5
 Architecture: iphoneos-arm64e
@@ -178,42 +88,6 @@ Icon: https://shalamand3r.github.io/icons/archive/appstoreupdatestab.png
 Name: AppStoreUpdatesTab
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/appstoreupdatestab.json
 
-Package: autoscroll
-Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: pxcex
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/autoscroll.deb
-Size: 7294
-MD5sum: 3c02686728697b596686817b5167756c
-SHA1: f3d4f58ff345bcecb1020a66f26412be4acaf026
-SHA256: 749960ac2e88bedfeae365b1093d2cbf760d95bbe430479aa93038df6d6b0ebe
-Section: Tweaks
-Description: Prevent finger fatigue!
-Author: pxcex
-Icon: https://shalamand3r.github.io/icons/archive/autoscroll.png
-Name: AutoScroll
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/autoscroll.json
-
-Package: avphotos
-Version: 1.0.2
-Architecture: iphoneos-arm64e
-Maintainer: MiRO
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/avphotos.deb
-Size: 9708
-MD5sum: e1ef33fbf7e5ee6cd8ec301a6e1b8836
-SHA1: 8b99f9e0b6c5c802f54f0ac44875ed2d84420e3e
-SHA256: ebedb5c85daa20f429b2f0a2e0465b61505487ccb1921b9aca1445cfc25150fb
-Section: Tweaks
-Description: PiP for the stock Photos app
-Author: MiRO
-Icon: https://shalamand3r.github.io/icons/archive/avphotos.png
-Name: AVPhotos
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/avphotos.json
-
 Package: barmoji
 Version: 1.0
 Architecture: iphoneos-arm64e
@@ -249,150 +123,6 @@ Author: DigitalDarkroom
 Icon: https://shalamand3r.github.io/icons/archive/barmoji.png
 Name: Barmoji
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/barmoji.json
-
-Package: bhtiktok
-Version: 1.0.1
-Architecture: iphoneos-arm64e
-Maintainer: raulsaeed
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, ws.hbang.common
-Filename: ./debs/archive/bhtiktok/bhtiktok1.0.1.deb
-Size: 174332
-MD5sum: 067cb8218dfaddfdecbfc61eb6bd69c5
-SHA1: fa3b262e90daab24edc544c708a32d5ecb813622
-SHA256: dc53b7ba3c7191a2153bfa04c4bb6e4c50c2c78bb53748808a364a4a61ad9fe5
-Section: Tweaks
-Description: An awesome tweak for TikTok!
-Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
-Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
-
-Package: bhtiktok
-Version: 1.1.1
-Architecture: iphoneos-arm64e
-Maintainer: raulsaeed
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, ws.hbang.common
-Filename: ./debs/archive/bhtiktok/bhtiktok1.1.1.deb
-Size: 175546
-MD5sum: 9dbc6c827c6d04f530e5520162457136
-SHA1: 708bc24f44ae6a5a4e42168643d733b268193417
-SHA256: 151890273a1101516442753900ae1604b798d898d2659eeb0a98c7df9bab7e0c
-Section: Tweaks
-Description: An awesome tweak for TikTok!
-Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
-Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
-
-Package: bhtiktok
-Version: 1.2.1
-Architecture: iphoneos-arm64e
-Maintainer: raulsaeed
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, ws.hbang.common
-Filename: ./debs/archive/bhtiktok/bhtiktok1.2.1.deb
-Size: 177554
-MD5sum: 095be6e559a570c6963d80f4a0172dca
-SHA1: ab93af2470f62f178fef435390080ad461ec2d4f
-SHA256: f01eef299a32c5788e06c848e2858203bd79ee5790e386f4f4fb2969ef6db749
-Section: Tweaks
-Description: An awesome tweak for TikTok!
-Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
-Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
-
-Package: bhtiktok
-Version: 1.3.1
-Architecture: iphoneos-arm64e
-Maintainer: raulsaeed
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, ws.hbang.common
-Filename: ./debs/archive/bhtiktok/bhtiktok1.3.1.deb
-Size: 183648
-MD5sum: 69a6333cc9c5f81082db984b953c83b5
-SHA1: 5b5134ffb749df9a71496457feaa46077edac1fc
-SHA256: c44ada12dc31c7a6b0bd9875f30bf1d6ee04d5ebe600b0e0c44641d0e0ad9b08
-Section: Tweaks
-Description: An awesome tweak for TikTok!
-Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
-Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
-
-Package: bhtiktok
-Version: 1.5.1
-Architecture: iphoneos-arm64e
-Maintainer: raulsaeed
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, ws.hbang.common
-Filename: ./debs/archive/bhtiktok/bhtiktok1.5.1.deb
-Size: 200242
-MD5sum: 11a5cff710a879536064ce65d603f55a
-SHA1: 82b788d46f6362fbcaea2d4be6db2a25d08d405e
-SHA256: 74e398303193f72436c29da13c196577f6658b74af1565abc9e64f15978e71ae
-Section: Tweaks
-Description: An awesome tweak for TikTok!
-Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
-Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
-
-Package: bhtiktok
-Version: 1.7.1
-Architecture: iphoneos-arm64e
-Maintainer: raulsaeed
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, ws.hbang.common
-Filename: ./debs/archive/bhtiktok/bhtiktok1.7.1.deb
-Size: 224418
-MD5sum: 323f5e91db5e770fda1b1f0bfaddbb3b
-SHA1: cb6782504936a9f234a00f53c554eaa52b6cce37
-SHA256: 767f8e90390d6f16abe8bd69d7265bf4ee8282271534a44b3c1d3ffd9cc592c6
-Section: Tweaks
-Description: An awesome tweak for TikTok!
-Author: raulsaeed
-Icon: https://shalamand3r.github.io/icons/archive/bhtiktok.png
-Name: BHTikTok++
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/bhtiktok.json
-
-Package: calculatorhistory
-Version: 1.1.4
-Architecture: iphoneos-arm64e
-Maintainer: Donato Fiore
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/calculatorhistory/calculatorhistory1.1.4.deb
-Size: 21934
-MD5sum: 0630b666deb82bcfe1279a6034611de1
-SHA1: 8e9771508a3d5d15422b1e170b67944b13999f43
-SHA256: 137d72c4b513fb70d7076b1d73036134632ebb2bd125aa71d0a0e86609a3f544
-Section: Tweaks
-Description: iOS calculator gains history!
-Author: Donato Fiore
-Icon: https://shalamand3r.github.io/icons/archive/calculatorhistory.png
-Name: CalculatorHistory
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/calculatorhistory.json
-
-Package: calculatorhistory
-Version: 1.1.5
-Architecture: iphoneos-arm64e
-Maintainer: Donato Fiore
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/calculatorhistory/calculatorhistory1.1.5.deb
-Size: 31328
-MD5sum: dc8152d31f75188acd0300d7753f603a
-SHA1: 3f852c47dbc4138da131a59edd072ee7355e8682
-SHA256: 306339ceda2107eda397f96af98e8eed4e14bb38e95294a6dd4849a385936719
-Section: Tweaks
-Description: iOS calculator gains history!
-Author: Donato Fiore
-Icon: https://shalamand3r.github.io/icons/archive/calculatorhistory.png
-Name: CalculatorHistory
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/calculatorhistory.json
 
 Package: callmemaybe
 Version: 1.2
@@ -774,24 +504,6 @@ Icon: https://shalamand3r.github.io/icons/archive/deleteallinactive.png
 Name: DeleteAllInactive
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/deleteallinactive.json
 
-Package: elixir
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Luki
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/elixir.deb
-Size: 9582
-MD5sum: db3e2db420a15c2b6c04a47745c337b5
-SHA1: 4b3e95ba1d12e3ad07649230eafd57cfca7b4e21
-SHA256: e86366243eff80d5ee5cbf0f89c27fcac84a73dc5cec6aaba2f66895e31f2d1d
-Section: Tweaks
-Description: Tweak count at a glance
-Author: Luki
-Icon: https://shalamand3r.github.io/icons/archive/elixir.png
-Name: Elixir
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/elixir.json
-
 Package: emodeji
 Version: 1.0.3
 Architecture: iphoneos-arm64e
@@ -972,78 +684,6 @@ Icon: https://shalamand3r.github.io/icons/archive/keyswipe.png
 Name: KeySwipe
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/keyswipe.json
 
-Package: libskittycolor
-Version: 1.3
-Architecture: iphoneos-arm64e
-Maintainer: Skitty
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/libskittycolor.deb
-Size: 30376
-MD5sum: f2a574fe9f4f787471e1a41b99e0c2e2
-SHA1: 0e8de1df81c9161595f6420481d897f3b5e6208e
-SHA256: c7bbd5e1268c71fe079971c22af46c1cd5b0a6b3d2bff9ee9bcfd441c29d30a1
-Section: Tweaks
-Description: A simple color picker implementation
-Author: Skitty
-Icon: https://shalamand3r.github.io/icons/archive/libskittycolor.png
-Name: libskittycolor
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/libskittycolor.json
-
-Package: lynx2
-Version: 2.5.3
-Architecture: iphoneos-arm64e
-Maintainer: MTAC
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader, ws.hbang.common
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/lynx2/lynx22.5.3.deb
-Size: 1603424
-MD5sum: 45348f1c81289942da9b82ad7ba4de44
-SHA1: d2b5c42bce1e1becc8be1e1dcff871e6b5e06c17
-SHA256: 9d0a125617a64b2390f80da0fb436922a9091c3b24c94fee51e6ab9908c20bc2
-Section: Tweaks
-Description: Ultimate iDevice Customization
-Author: MTAC
-Icon: https://shalamand3r.github.io/icons/archive/lynx2.png
-Name: Lynx 2
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/lynx2.json
-
-Package: lynx2
-Version: 2.5.4
-Architecture: iphoneos-arm64e
-Maintainer: MTAC
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader, ws.hbang.common
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/lynx2/lynx22.5.4.deb
-Size: 1610864
-MD5sum: 07859fd14d244af0c20ace671a2ac99f
-SHA1: a452b4b680a74f01c6f0f6a84b8faccd7423bf3b
-SHA256: a3a2ad38b25b289bc84fa774c6d1f1d782cc6d9144a2d227d874175031a90fd2
-Section: Tweaks
-Description: Ultimate iDevice Customization
-Author: MTAC
-Icon: https://shalamand3r.github.io/icons/archive/lynx2.png
-Name: Lynx 2 🟡
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/lynx2.json
-
-Package: lynx2
-Version: 2.5.5
-Architecture: iphoneos-arm64e
-Maintainer: MTAC
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader, ws.hbang.common
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/lynx2/lynxlite2.5.5.deb
-Size: 1698602
-MD5sum: bb3b3a216a3316dbb71aed7cf84d1b7d
-SHA1: 99483be79f30380f46b1dc4135bd890cc410b6f5
-SHA256: 334b51a388f157e1c6335034b991c0cb17654fc1770626396b4bbb4f52c39c4a
-Section: Tweaks
-Description: Ultimate iDevice Customization
-Author: MTAC
-Icon: https://shalamand3r.github.io/icons/archive/lynx2.png
-Name: Lynx Lite
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/lynx2.json
-
 Package: messagesxi
 Version: 2.3.3
 Architecture: iphoneos-arm64e
@@ -1097,60 +737,6 @@ Author: KingPuffdaddi
 Icon: https://shalamand3r.github.io/icons/archive/musiclength.png
 Name: MusicLength
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/musiclength.json
-
-Package: n95
-Version: 4.5
-Architecture: iphoneos-arm64e
-Maintainer: ETHN
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/n95/n954.5.deb
-Size: 28336738
-MD5sum: 3bc4b72b5a287d3ab183c47f1016d1eb
-SHA1: 0fc29055b6d22adf8132b69c635e9b31a87ae2c6
-SHA256: 9ca18bca1715ffb114dc23e0ccfdbcd4e392a023ca786b620a153e284c5e89e3
-Section: Tweaks
-Description: Mask album artwork images!
-Author: ETHN
-Icon: https://shalamand3r.github.io/icons/archive/n95.png
-Name: N95
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/n95.json
-
-Package: n95
-Version: 4.6
-Architecture: iphoneos-arm64e
-Maintainer: ETHN
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/n95/n954.6.deb
-Size: 9510522
-MD5sum: 2c8a2c921b2694ee35c0e1f3d8fa3079
-SHA1: 8e013cd960041a1b7a4b0d0b8207969968eeafa8
-SHA256: 9dbd7737b0656dcf96bc57af0184638be7381973004a9262287b66e66303ecb7
-Section: Tweaks
-Description: Mask album artwork images!
-Author: ETHN
-Icon: https://shalamand3r.github.io/icons/archive/n95.png
-Name: N95
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/n95.json
-
-Package: n95
-Version: 4.7
-Architecture: iphoneos-arm64e
-Maintainer: ETHN
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/n95/n954.7.deb
-Size: 7917296
-MD5sum: 0c2ac1bc560ae58742a6ef12ae5615e9
-SHA1: c07210437cd931672af34c1ac1e97f1f1956e57d
-SHA256: 20a6dd81ef31ce6ae65c7716ba3be892006c9a22cd305becead2cbb37877aac8
-Section: Tweaks
-Description: Mask album artwork images!
-Author: ETHN
-Icon: https://shalamand3r.github.io/icons/archive/n95.png
-Name: N95
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/n95.json
 
 Package: oleddarkmode
 Version: 1.0.0
@@ -1241,24 +827,6 @@ Author: MiRO
 Icon: https://shalamand3r.github.io/icons/archive/perfectcalc.png
 Name: PerfectCalc
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/perfectcalc.json
-
-Package: preferred
-Version: 1.6.0
-Architecture: iphoneos-arm64e
-Maintainer: CreatureSurvive
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/libcspreferences.deb
-Size: 977114
-MD5sum: c6e142fe3da6d2f1229e7ad5d1aa58d4
-SHA1: f71aa6dd34d561852df15fc5d32201d9baa35f9b
-SHA256: 3841bb62432233c94bc821a2f4f3378f55644a152d30f744e47cc9ac13f99ef9
-Section: Tweaks
-Description: A preference library that doesn't suck!
-Author: CreatureSurvive
-Icon: https://shalamand3r.github.io/icons/archive/libcspreferences.png
-Name: libCSPreferences
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/libcspreferences.json
 
 Package: recordpause
 Version: 2.0.3
@@ -1368,60 +936,6 @@ Icon: https://shalamand3r.github.io/icons/archive/smallboard.png
 Name: SmallBoard
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/smallboard.json
 
-Package: spectrum
-Version: 1.2
-Architecture: iphoneos-arm64e
-Maintainer: Skitty & EvenDev
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, libskittycolor
-Filename: ./debs/archive/spectrum/spectrum1.2.deb
-Size: 87146
-MD5sum: d76ab18c584b3c7a6b5ab98ab4b41f53
-SHA1: 3bb3adf3a64128cc8aaa865e338d6aeb79b645bd
-SHA256: 575d52bec4049ad7294cd9c06c5fb14fea829c06e5aa35099d6b7d30ff65fb8f
-Section: Tweaks
-Description: Customize iOS accent colors!
-Author: Skitty & EvenDev
-Icon: https://shalamand3r.github.io/icons/archive/spectrum.png
-Name: Spectrum
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/spectrum.json
-
-Package: spectrum
-Version: 1.3
-Architecture: iphoneos-arm64e
-Maintainer: Skitty & EvenDev
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, libskittycolor
-Filename: ./debs/archive/spectrum/spectrum1.3.deb
-Size: 85464
-MD5sum: 455ad4f18e748e75efe9bcfdfc99c64a
-SHA1: c3645ab5805e38268398e492ff6c164e651c8e8f
-SHA256: 062054903783690e361d83437fed54bf2942c266d78b54fdb4a86b0c59290475
-Section: Tweaks
-Description: Customize iOS accent colors!
-Author: Skitty & EvenDev
-Icon: https://shalamand3r.github.io/icons/archive/spectrum.png
-Name: Spectrum
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/spectrum.json
-
-Package: spectrum
-Version: 1.4
-Architecture: iphoneos-arm64e
-Maintainer: Skitty & EvenDev
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, libskittycolor
-Filename: ./debs/archive/spectrum/spectrum1.4.deb
-Size: 85274
-MD5sum: 3bcc11e6e35a0d831fed7fa27c141911
-SHA1: fdfd7d05062b337807996d2a0f5449cee15d2d24
-SHA256: 38d5ae593041102bc72060ac07cd1a4b15c4d9e381b013fa9ff66b4c4ba77bf4
-Section: Tweaks
-Description: Customize iOS accent colors!
-Author: Skitty & EvenDev
-Icon: https://shalamand3r.github.io/icons/archive/spectrum.png
-Name: Spectrum
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/spectrum.json
-
 Package: ssactions
 Version: 1.3
 Architecture: iphoneos-arm64e
@@ -1475,24 +989,6 @@ Author: 0xkuj
 Icon: https://shalamand3r.github.io/icons/archive/storeswitcher.png
 Name: StoreSwitcher
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/storeswitcher.json
-
-Package: tabbaraptic
-Version: 1.0.5
-Architecture: iphoneos-arm64e
-Maintainer: CydiaGeek
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/tabbaraptic/tabbaraptic1.0.5.deb
-Size: 48038
-MD5sum: 118385ef808bf146756c69fac0d16b53
-SHA1: f1b90f880915e516c1d0c1f6d1c76a1f6ea76edd
-SHA256: da5226cbdb0545a99014f2cea58aba0af83c5076ef6863ce21aaffa98540a289
-Section: Tweaks
-Description: Haptics when tapping bottom tab bars
-Author: CydiaGeek
-Icon: https://shalamand3r.github.io/icons/archive/tabbaraptic.png
-Name: TabBaraptic 🟢
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/tabbaraptic.json
 
 Package: trim
 Version: 1.0.0
@@ -1588,24 +1084,6 @@ Icon: https://shalamand3r.github.io/icons/archive/wifiqr.png
 Name: WifiQR
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/wifiqr.json
 
-Package: youtubepatcher
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: ichitaso
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/youtubepatcher/youtubepatcher1.0.deb
-Size: 7326
-MD5sum: 4368f736d82c8b60cbe95a5d5cf5c4e8
-SHA1: d443fdb7ba044db82ad3ed7dd151dc58a09ec19f
-SHA256: 4790eb233f9b3c2724c8ada70d6c7d90488c071831430867207d70c4731c6f51
-Section: Tweaks
-Description: No ads and background playback for YouTube & YouTubeMusic!
-Author: ichitaso
-Icon: https://shalamand3r.github.io/icons/archive/youtubepatcher.png
-Name: YouTubePatcher
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/youtubepatcher.json
-
 Package: com.shalamand3r.datelyrics
 Version: 3.0
 Architecture: iphoneos-arm64
@@ -1623,24 +1101,6 @@ Author: shalamand3r
 Icon: https://shalamand3r.github.io/icons/datelyrics.png
 Name: DateLyrics
 Sileodepiction: https://shalamand3r.github.io/depictions/datelyrics.json
-
-Package: youtubepatcher
-Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: ichitaso
-Pre-Depends: rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/youtubepatcher/youtubepatcher1.1.deb
-Size: 5500
-MD5sum: ad9590d2fcbfe8e25c12015d22396e12
-SHA1: 7da8e3d773fdc27e1e4b5a7d0359aa77b85e4882
-SHA256: 13799759b90b9aa5ab17a3273d91d2b6aecc5570b73af609709a4d74cbb0771f
-Section: Tweaks
-Description: No ads and background playback for YouTube
-Author: ichitaso
-Icon: https://shalamand3r.github.io/icons/archive/youtubepatcher.png
-Name: YouTubePatcher
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/youtubepatcher.json
 
 Package: com.shalamand3r.livesafarireborn
 Version: 1.1
