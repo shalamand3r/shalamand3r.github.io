@@ -39,7 +39,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "*Needs an iPhone with an OLED screen and HDR support.*",
+          "markdown": "*Requires an OLED iPhone or a mini-LED/OLED iPad. A brighter screen uses more battery and can make your device warm. If it gets too hot, iOS dims the screen by itself.*",
           "useSpacing": true
         }
       ]
