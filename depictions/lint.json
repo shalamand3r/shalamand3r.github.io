@@ -53,6 +53,15 @@
           "class": "DepictionMarkdownView",
           "markdown": "*A free alternative to Christian's [Dust](https://chariz.com/buy/dust).*",
           "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Support me on Ko-fi",
+          "action": "https://ko-fi.com/shalamand3r",
+          "openExternal": true
         }
       ]
     },

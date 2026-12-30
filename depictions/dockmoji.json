@@ -1,0 +1,89 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://shalamand3r.github.io/banners/dockmoji.png",
+  "tintColor": "#eba9ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Barmoji, reimagined (iOS 15.0+)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{176, 350}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/dockmoji-dock.webp",
+              "accessibilityText": "DockMoji between the globe and the microphone"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/dockmoji-dock-in-use.webp",
+              "accessibilityText": "Emojis growing under a finger"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/dockmoji-skin-tones.webp",
+              "accessibilityText": "Picking a skin tone"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/dockmoji-suggestions.webp",
+              "accessibilityText": "DockMoji on top of the suggestions"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/dockmoji-suggestions-in-use.webp",
+              "accessibilityText": "Emojis growing on top of the suggestions"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/dockmoji-landscape.webp",
+              "accessibilityText": "A small Dock next to the keys in landscape"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Tap** an emoji to type it\n- **Slide** and they grow under your finger, like the Dock on a Mac\n- **Swipe up or down** on top of the suggestions to switch between emojis and words\n- Works in **landscape** next to the keys (or on top of suggestions)\n- Use your **frequently used** emojis or your own **custom** list\n- **Touch and hold** to repeat, pick a skin tone, or do nothing",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*Inspired by CP Digital Darkroom's [Barmoji](https://github.com/Lessica/Barmoji).*",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Support me on Ko-fi",
+          "action": "https://ko-fi.com/shalamand3r",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.0\n- Initial release.",
+          "useSpacing": true
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}

@@ -41,6 +41,15 @@
           "class": "DepictionMarkdownView",
           "markdown": "*Requires an OLED iPhone or a mini-LED/OLED iPad. A brighter screen uses more battery and can make your device warm. If it gets too hot, iOS dims the screen by itself.*",
           "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Support me on Ko-fi",
+          "action": "https://ko-fi.com/shalamand3r",
+          "openExternal": true
         }
       ]
     },

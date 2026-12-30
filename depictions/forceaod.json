@@ -31,6 +31,15 @@
           "class": "DepictionMarkdownView",
           "markdown": "*Tested on iPhone 13 Pro on iOS 17.0. iOS 16, 18 and 26 are untested. YMMV.*",
           "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Support me on Ko-fi",
+          "action": "https://ko-fi.com/shalamand3r",
+          "openExternal": true
         }
       ]
     },

@@ -57,6 +57,15 @@
           "class": "DepictionMarkdownView",
           "markdown": "*Inspired by the many iterations of the Mitsuha tweak.*",
           "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Support me on Ko-fi",
+          "action": "https://ko-fi.com/shalamand3r",
+          "openExternal": true
         }
       ]
     },

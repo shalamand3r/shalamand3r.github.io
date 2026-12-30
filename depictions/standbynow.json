@@ -19,6 +19,15 @@
           "class": "DepictionMarkdownView",
           "markdown": "*This is a **fork** of pookjw's [StandPad](https://github.com/pookjw/StandPad). Button shortcuts in 1.x were taken from wrp1002's [FlashlightSettings](https://github.com/wrp1002/FlashlightSettings).*",
           "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Support me on Ko-fi",
+          "action": "https://ko-fi.com/shalamand3r",
+          "openExternal": true
         }
       ]
     },

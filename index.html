@@ -1,356 +1,602 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>shalaREPO</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --primary: #1BC0BC;
-            --secondary: #ff766a;
-            --bg-light: #f8f9fa;
-            --bg-dark: #121212;
-            --text-light: #333;
-            --text-dark: #f4f4f4;
-            --card-bg-light: #ffffff;
-            --card-bg-dark: #1e1e1e;
-            --spacing: clamp(16px, 3vw, 24px);
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>shalaREPO</title>
+<meta name="description" content="shalamand3r's jailbreak tweaks for iOS 15 and later. Add the repo to Sileo or Zebra.">
+<meta name="theme-color" content="#fbf4f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#140f0f" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+:root {
+    color-scheme: light dark;
+    --hue: 356;
+    --one: #d3202f;
+    --two: #a98bd0;
+    --bg: hsl(var(--hue), 45%, 97%);
+    --text: #2b2b2e;
+    --dim: #6b6b72;
+    --card: #fff;
+    --line: rgba(0, 0, 0, .09);
+    --press: rgba(0, 0, 0, .05);
+    --gap: clamp(14px, 2vw, 22px);
+    --tint: var(--one);
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: hsl(var(--hue), 14%, 7%);
+        --text: #f4f4f4;
+        --dim: #a3a3aa;
+        --card: hsl(var(--hue), 9%, 12%);
+        --line: rgba(255, 255, 255, .1);
+        --press: rgba(255, 255, 255, .07);
+    }
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+    margin: 0;
+    font: 500 17px/1.45 Urbanist, ui-rounded, system-ui, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+}
+h1, h2, h3, p, ul { margin: 0; }
+img { display: block; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; padding: 0; }
+:focus-visible { outline: 3px solid var(--tint); outline-offset: 2px; }
 
-        * {
-            box-sizing: border-box;
-            -webkit-tap-highlight-color: transparent;
-        }
+/* phones stack everything a wide window has the list on the left like sileo on ipad */
+.app {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+    max-width: 640px;
+    margin: 0 auto;
+    padding: max(var(--gap), env(safe-area-inset-top)) max(var(--gap), env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom)) max(var(--gap), env(safe-area-inset-left));
+}
+.side, .main { display: contents; }
+.hero { order: 1; }
+#featured { order: 2; }
+#browse { order: 3; }
+#fresh { display: none; }
+.open .side, .open #featured { display: none; }
+.card { background: var(--card); border-radius: 28px; }
+.above { display: none; }
+@media (min-width: 900px) {
+    .app {
+        display: grid;
+        grid-template-columns: minmax(320px, 380px) minmax(0, 1fr);
+        max-width: 1240px;
+        align-items: start;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+    .side, .open .side {
+        display: flex;
+        flex-direction: column;
+        gap: var(--gap);
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow-y: auto;
+        scrollbar-width: none;
+        padding: var(--gap);
+        margin: 0 calc(var(--gap) * -1);
+    }
+    .side::-webkit-scrollbar { display: none; }
+    .side > * { flex: none; }
+    .main { display: flex; flex-direction: column; gap: var(--gap); padding: var(--gap) 0; min-height: 100vh; }
+    #featured { order: 0; }
+    #fresh { display: block; order: 1; }
+    #up { align-self: start; }
+    .open #fresh, #up { display: none; }
+    .above, .open #up { display: block; margin-bottom: calc(2px - var(--gap)); }
+}
+/* computers have no sileo to open */
+@media (hover: hover) and (pointer: fine) { .pill.get { display: none; } }
 
-        body {
-            font-family: 'Urbanist', sans-serif;
-            background-color: var(--bg-light);
-            color: var(--text-light);
-            text-align: center;
-            margin: 0;
-            padding: var(--spacing);
-            height: 100vh;
-            height: 100dvh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            overflow: hidden;
-            position: relative;
-            transition: background-color 0.5s ease, color 0.5s ease;
-            perspective: 1000px;
-        }
+.hero { position: relative; padding: 24px 20px 20px; text-align: center; }
+.logo {
+    width: 84px;
+    height: 84px;
+    border-radius: 22px;
+    overflow: hidden;
+    margin: 0 auto 10px;
+    display: block;
+    transform: rotate(calc(-3deg + var(--spin, 0deg))) scale(var(--grow, 1));
+    transition: transform .55s cubic-bezier(.3, .2, .2, 1);
+}
+.logo img { width: 100%; height: 100%; object-fit: cover; }
+.hero h1 {
+    font-size: 2.4rem;
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -1.4px;
+    background: linear-gradient(135deg, var(--one), var(--two));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.hero p { color: var(--dim); font-size: .92rem; }
+.add { display: grid; grid-template-columns: 1fr 1fr 46px; gap: 8px; max-width: 400px; margin: 16px auto 0; }
+.add img { width: 26px; height: 26px; border-radius: 6.5px; }
+.pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 18px;
+    border-radius: 50px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+.add .pill { padding: 0; gap: 7px; background: var(--press); }
+.tip { position: absolute; top: 10px; right: 10px; width: 46px; padding: 0; color: var(--dim); }
+.pill svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.tip svg { width: 23px; }
+.tip .heart { fill: #ff5e5b; stroke: none; }
+.copy .check, .copy.done .clip { display: none; }
+.copy.done .check { display: inline; }
+@media (max-width: 359px) {
+    .hero { padding-left: 12px; padding-right: 12px; }
+    .add { grid-template-columns: 1fr 1fr 40px; gap: 6px; }
+    .add .pill { min-height: 40px; gap: 6px; }
+}
+@media (min-width: 900px) {
+    .hero { min-height: 220px; padding: 15px 20px; }
+    .logo { width: 66px; height: 66px; border-radius: 17px; margin-bottom: 6px; }
+    .hero h1 { font-size: 2rem; }
+    .add { margin-top: 12px; }
+}
 
-        @media (prefers-color-scheme: dark) {
-            body {
-                background-color: var(--bg-dark);
-                color: var(--text-dark);
-            }
-        }
+.glow { display: block; position: relative; overflow: hidden; isolation: isolate; background: var(--card); }
+.glow::after { content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: soft-light; background: radial-gradient(ellipse 90% 110% at 50% 0, rgba(255, 255, 255, .75), transparent 65%), linear-gradient(transparent 25%, rgba(0, 0, 30, .7)); }
 
-        .content {
-            position: relative;
-            z-index: 10;
-            background: rgba(255, 255, 255, 0.7);
-            padding: calc(var(--spacing) * 2) var(--spacing);
-            border-radius: 40px;
-            backdrop-filter: blur(15px);
-            -webkit-backdrop-filter: blur(15px);
-            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
-            width: min(90vw, 480px);
-            border: 1px solid rgba(255,255,255,0.3);
-            display: flex;
-            flex-direction: column;
-            gap: var(--spacing);
-            transition: transform 0.1s ease-out;
-            transform-style: preserve-3d;
-        }
+.pill, .button, .fresh, .banner, .tweak, .shots button, #back { transition: transform .25s ease-out, background .2s; }
+@media (hover: hover) {
+    .tip:hover { color: var(--text); }
+    .pill:hover, .fresh:hover, .banner:hover, .shots button:hover, #back:hover { transform: scale(1.03); }
+    .button:hover, .tweak:hover { transform: scale(1.015); }
+    .logo:hover { --grow: 1.05; }
+}
+.pill:active, .button:active, .fresh:active, .banner:active, .shots button:active, #back:active { transform: scale(.98); }
+.tweak:active { transform: scale(.99); }
 
-        @media (prefers-color-scheme: dark) {
-            .content {
-                background: rgba(30, 30, 30, 0.7);
-                box-shadow: none;
-                border: 1px solid rgba(255,255,255,0.1);
-            }
-        }
+.title { font-size: 1.35rem; font-weight: 800; letter-spacing: -.4px; padding: 0 6px 10px; }
+.row { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; margin: 0 calc(var(--gap) * -1); padding: 8px var(--gap); margin-block: -6px 0; scroll-padding: var(--gap); }
+.row::-webkit-scrollbar { display: none; }
+.banner { flex: 0 0 min(84%, 400px); aspect-ratio: 263 / 148; border-radius: 20px; scroll-snap-align: start; background: var(--press); }
+.banner img { width: 100%; height: 100%; object-fit: cover; }
+.banner span { position: absolute; z-index: 1; inset: auto 0 0; padding: 34px 16px 12px; color: #fff; font-size: 1.2rem; font-weight: 800; background: linear-gradient(transparent, rgba(0, 0, 0, .6)); }
+.banner small { display: block; font-size: .88rem; font-weight: 600; opacity: .88; }
+@media (min-width: 900px) {
+    #featured .row { margin: -6px -10px 0; padding: 8px 10px; }
+    .banner { flex: 1 1 0; min-width: 391px; height: 220px; aspect-ratio: auto; }
+}
 
-        .icon-container {
-            width: clamp(80px, 20vw, 100px);
-            height: clamp(80px, 20vw, 100px);
-            margin: 0 auto;
-            border-radius: 24px;
-            overflow: hidden;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-            transform: rotate(calc(-3deg + var(--extra-rotation, 0deg)));
-            transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
-            cursor: pointer;
-        }
+.search { display: block; width: 100%; min-height: 46px; padding: 0 18px; margin-bottom: 12px; border-radius: 50px; border: 0; background: var(--card); font-size: 1rem; appearance: none; }
+.search::placeholder { color: var(--dim); }
+.list { padding: 6px; }
+.tweak { display: flex; align-items: center; gap: 12px; padding: 9px 10px; border-radius: 20px; min-height: 64px; }
+.tweak:hover, .tweak[aria-current] { background: var(--press); }
+.icon { flex: none; width: 48px; height: 48px; border-radius: 11px; overflow: hidden; background: var(--press); }
+.icon img { width: 100%; height: 100%; object-fit: cover; }
+.letter { display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 1.4em; background: linear-gradient(135deg, var(--one), var(--two)); }
+.text { min-width: 0; flex: 1; }
+.text b, .text small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.text b { font-weight: 750; line-height: 1.3; }
+.text small { color: var(--dim); font-size: .87rem; }
+.version { color: var(--dim); font-size: .82rem; }
+details { margin-top: var(--gap); }
+summary { cursor: pointer; padding: 6px 6px 10px; font-weight: 750; color: var(--dim); }
+.note { padding: 0 6px 12px; color: var(--dim); font-size: .88rem; }
 
-        .icon-container:hover, .icon-container:active {
-            transform: rotate(calc(3deg + var(--extra-rotation, 0deg))) scale(1.1);
-        }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--gap); }
+.fresh { overflow: hidden; border-radius: 22px; }
+.fresh .art { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--press); }
+.fresh .letter { font-size: 2.6rem; background: linear-gradient(135deg, var(--one), var(--two)); }
+.fresh .text { display: block; padding: 12px 16px 14px; }
+.fresh .text small { white-space: normal; }
 
-        .icon-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
+#detail { order: 1; overflow: hidden; outline: 0; animation: fade .2s; }
+@keyframes fade { from { opacity: 0; } }
+.header { width: 100%; height: clamp(170px, 26vw, 270px); object-fit: cover; }
+#back { position: absolute; z-index: 2; margin: 12px; width: 44px; height: 44px; border-radius: 50%; color: #fff; background: rgba(0, 0, 0, .5); display: grid; place-items: center; }
+.blank { height: 56px; }
+@media (min-width: 900px) { #back { display: none; } .blank { height: 8px; } }
+.inside { padding: 18px clamp(16px, 3vw, 30px) 26px; }
+.top { display: flex; align-items: center; gap: 14px; }
+.top .icon { width: 68px; height: 68px; border-radius: 16px; }
+.top h2 { font-size: 1.6rem; line-height: 1.15; font-weight: 800; letter-spacing: -.5px; overflow-wrap: anywhere; }
+.top p { color: var(--dim); font-size: .92rem; }
+@media (max-width: 480px) { .top { gap: 10px; } .top .icon { width: 56px; height: 56px; border-radius: 13px; } .top h2 { font-size: clamp(1rem, 5.2vw, 1.5rem); } }
+.get { background: var(--tint); color: var(--on); }
+.tabs { display: flex; margin: 18px 0; border-bottom: 1px solid var(--line); }
+.tabs button { flex: 1; min-height: 46px; font-weight: 700; color: var(--dim); border-bottom: 3px solid transparent; margin-bottom: -1px; }
+.tabs [aria-selected=true] { color: var(--text); border-color: var(--tint); }
+.sheet > * + * { margin-top: 14px; }
+.sheet hr { border: 0; border-top: 1px solid var(--line); }
+.md > * + * { margin-top: 8px; }
+.md h3 { font-size: 1.1rem; font-weight: 800; }
+.md * + h3 { margin-top: 20px; }
+.md ul { padding-left: 1.2em; }
+.md li + li { margin-top: 4px; }
+.md li::marker { color: var(--tint); }
+.md a { text-decoration: underline; text-decoration-color: var(--tint); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.md code { font-size: .86em; padding: 2px 6px; border-radius: 6px; background: var(--press); overflow-wrap: anywhere; }
+.shots { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; margin-inline: calc(clamp(16px, 3vw, 30px) * -1); padding: 10px clamp(16px, 3vw, 30px); scroll-padding: 16px; }
+.shots button { flex: none; max-width: 100%; scroll-snap-align: start; }
+.shots img { height: 100%; width: auto; max-width: 100%; object-fit: contain; }
+.button { display: grid; place-items: center; min-height: 44px; padding: 4px 16px; border-radius: 10px; font-weight: 700; text-align: center; color: var(--on); background: var(--tint); }
+.info { margin: 20px 0 0; border-top: 1px solid var(--line); }
+.info div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.info dt { color: var(--dim); }
+.info dd { margin: 0; text-align: right; font-weight: 650; overflow-wrap: anywhere; }
+.info dd a { text-decoration: underline; text-underline-offset: 3px; }
+.empty { padding: 26px; text-align: center; color: var(--dim); }
 
-        h1 {
-            font-size: clamp(2rem, 10vw, 2.8rem);
-            font-weight: 800;
-            margin: 0;
-            letter-spacing: -1.5px;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
+dialog { border: 0; padding: 0; background: none; max-width: 94vw; max-height: 94vh; max-height: 94dvh; }
+dialog::backdrop { background: rgba(0, 0, 0, .75); }
+dialog img { max-width: 94vw; max-height: 94vh; max-height: 94dvh; }
 
-        .buttons {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            gap: calc(var(--spacing) * 0.5);
-        }
+.front { z-index: 3; position: fixed; inset: 0; overflow: hidden; contain: strict; pointer-events: none; user-select: none; -webkit-user-select: none; }
+.front span { position: absolute; left: 0; top: 0; line-height: 1; }
 
-        a {
-            text-decoration: none;
-            padding: 14px 30px;
-            border-radius: 50px;
-            font-weight: 700;
-            font-size: 1rem;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            color: white;
-            position: relative;
-        }
-
-        a:active {
-            transform: scale(0.95);
-            filter: brightness(0.9);
-        }
-
-        .btn-emoji {
-            position: absolute;
-            left: 20px;
-            font-size: 1.1rem;
-        }
-
-        .btn-sileo {
-            background-color: var(--primary);
-        }
-
-        .btn-sileo:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 20px rgba(27, 192, 188, 0.3);
-            filter: brightness(1.1);
-        }
-
-        .btn-zebra {
-            background-color: #444;
-        }
-
-        .btn-zebra:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-            filter: brightness(1.2);
-        }
-
-        .footer-info {
-            display: flex;
-            flex-direction: column;
-            gap: calc(var(--spacing) * 0.4);
-            align-items: center;
-        }
-
-        .badge {
-            display: inline-block;
-            padding: 6px 16px;
-            border-radius: 50px;
-            background: rgba(0,0,0,0.05);
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: var(--secondary);
-        }
-
-        @media (prefers-color-scheme: dark) {
-            .badge {
-                background: rgba(255,255,255,0.1);
-            }
-        }
-
-        .emoji {
-            position: absolute;
-            top: -50px;
-            font-size: 2rem;
-            opacity: 0.6;
-            animation: fall linear forwards;
-            pointer-events: auto;
-            cursor: pointer;
-            z-index: 1;
-        }
-
-        @keyframes fall {
-            0% { transform: translateY(0) rotate(0deg); }
-            100% { transform: translateY(110vh) rotate(360deg); }
-        }
-
-        .explosion {
-            position: absolute;
-            font-size: 2.5rem;
-            pointer-events: none;
-            animation: explode 0.6s ease-out forwards;
-            z-index: 5;
-        }
-
-        @keyframes explode {
-            0% { transform: scale(0.5); opacity: 1; }
-            50% { transform: scale(1.5); opacity: 0.8; }
-            100% { transform: scale(2); opacity: 0; }
-        }
-
-        .support-text {
-            color: var(--secondary);
-            animation: pulse 2s infinite;
-        }
-
-        @keyframes pulse {
-            0%, 100% { opacity: 0.6; transform: scale(1); }
-            50% { opacity: 1; transform: scale(1.05); }
-        }
-    </style>
-	</head>
-	<body>
-	    <div class="content">
-        <div class="icon-container">
-            <img src="CydiaIcon.png" alt="shalaREPO Icon">
-        </div>
-        <h1>shalaREPO</h1>
-        
-        <div class="buttons">
-            <a href="sileo://source/https://shalamand3r.github.io/" class="btn-sileo">
-                <span class="btn-emoji">📦</span>
-                <span>Add to Sileo</span>
-            </a>
-            <a href="zbra://sources/add/https://shalamand3r.github.io/" class="btn-zebra">
-                <span class="btn-emoji">🦓</span>
-                <span>Add to Zebra</span>
-            </a>
-        </div>
-
-        <div class="footer-info">
-            <div style="opacity: 0.5;">Compatible with iOS 15.0+</div>
-        </div>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="app">
+    <div class="side">
+        <h2 class="title above">Add this repo</h2>
+        <header class="hero card">
+            <a class="pill tip" href="https://ko-fi.com/shalamand3r" target="_blank" rel="noopener" aria-label="Support me on Ko-fi" title="Support me on Ko-fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h13v6a5.5 5.5 0 0 1-5.5 5.5H9a5.5 5.5 0 0 1-5.5-5.5zM16.5 9H18a3 3 0 0 1 0 6h-1.7"/><path class="heart" d="M10 16l-2.7-2.7a1.75 1.75 0 0 1 2.7-2.2 1.75 1.75 0 0 1 2.7 2.2z"/></svg></a>
+            <button class="logo" aria-label="Spin the icon"><img src="https://avatars.githubusercontent.com/u/66134489?s=240" crossorigin="anonymous" alt=""></button>
+            <h1>shalaREPO</h1>
+            <p>Compatible with iOS 15.0+</p>
+            <div class="add">
+                <a class="pill" href="sileo://source/https://shalamand3r.github.io/"><img src="sileo-app.png" alt=""> Sileo</a>
+                <a class="pill" href="zbra://sources/add/https://shalamand3r.github.io/"><img src="zebra-app.png" alt=""> Zebra</a>
+                <button class="pill copy" aria-label="Copy repo link" title="Copy repo link"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="clip"><rect x="5" y="5" width="14" height="16" rx="3"/><path d="M9 5a3 2 0 0 1 6 0v1.5H9z"/></g><path class="check" d="m5 13 4.5 4.5L19 7"/></svg></button>
+            </div>
+        </header>
+        <section id="browse">
+            <input class="search" type="search" placeholder="Search tweaks" aria-label="Search tweaks" autocomplete="off">
+            <div class="list card" id="mine"><p class="empty">Loading tweaks…</p></div>
+            <details id="old" hidden>
+                <summary>arm64e archive</summary>
+                <p class="note">Older tweaks by other developers. Add the repo on an arm64e jailbreak to get them.</p>
+                <div class="list card" id="archive"></div>
+            </details>
+        </section>
     </div>
+    <main class="main">
+        <section id="featured" hidden><h2 class="title">Featured</h2><div class="row"></div></section>
+        <section id="fresh" hidden><h2 class="title">New &amp; updated</h2><div class="grid"></div></section>
+        <a class="title above" id="up" href="#">‹ All tweaks</a>
+        <article id="detail" class="card" tabindex="-1" hidden></article>
+    </main>
+</div>
+<div class="front" aria-hidden="true"></div>
+<dialog aria-label="Screenshot"><img alt=""></dialog>
 
-    <script>
-        const emojis = ['🍆'];
-        let cursorX = 0;
-        let cursorY = 0;
+<script>
+const REPO = 'https://shalamand3r.github.io/';
+const $ = selector => document.querySelector(selector);
+const local = url => (url || '').replace(REPO, '').replace(/^\.\//, '');
+const web = url => /^https?:\/\//.test(url || '');
 
-        const updateCursor = (x, y) => {
-            cursorX = x;
-            cursorY = y;
-        };
+// text is always set as text so nothing from a file can become html
+function el(tag, props = {}, ...children) {
+    const node = document.createElement(tag);
+    for (const [key, value] of Object.entries(props)) key in node && key !== 'style' ? node[key] = value : node.setAttribute(key, value);
+    node.append(...children.filter(child => child != null));
+    return node;
+}
 
-        document.addEventListener('mousemove', (e) => updateCursor(e.clientX, e.clientY));
-        document.addEventListener('touchstart', (e) => updateCursor(e.touches[0].clientX, e.touches[0].clientY));
-        document.addEventListener('touchmove', (e) => {
-            updateCursor(e.touches[0].clientX, e.touches[0].clientY);
+// the last entry of a tweak is its newest version
+function parse(text) {
+    const all = new Map();
+    text.split(/\n\s*\n/).forEach((entry, order) => {
+        const fields = {};
+        for (const [, key, value] of entry.matchAll(/^([\w-]+):[ \t]*(.*)$/gm)) fields[key.toLowerCase()] = value.trim();
+        if (!fields.package) return;
+        const file = local(fields.filename);
+        all.set(fields.package, {
+            id: fields.package,
+            name: fields.name || fields.package,
+            about: fields.description || '',
+            author: (fields.author || fields.maintainer || '').replace(/\s*<.*>/, ''),
+            version: fields.version,
+            icon: web(fields.icon) ? local(fields.icon) : '',
+            page: local(fields.sileodepiction),
+            size: +fields.size || 0,
+            ios: (/firmware \(>= ?([\d.]+)/.exec(fields.depends) || [])[1],
+            needs: (fields.depends || '').split(',').map(item => item.trim().split(/[ (|]/)[0]),
+            file, order,
+            archived: file.startsWith('debs/archive/'),
         });
+    });
+    return all;
+}
 
-        const icon = document.querySelector('.icon-container');
-        const card = document.querySelector('.content');
-        let currentRotation = 0;
+function icon(tweak) {
+    const letter = () => el('span', { className: 'icon letter', ariaHidden: 'true' }, tweak.name[0].toUpperCase());
+    if (!tweak.icon) return letter();
+    const box = el('span', { className: 'icon' });
+    box.append(el('img', { src: tweak.icon, alt: '', loading: 'lazy', decoding: 'async', onerror: () => box.replaceWith(letter()) }));
+    return box;
+}
 
-        const handleParallax = (x, y) => {
-            const rotateX = (y - window.innerHeight / 2) / 250;
-            const rotateY = -(x - window.innerWidth / 2) / 250;
-            card.style.transform = `rotateX(${-rotateX}deg) rotateY(${-rotateY}deg)`;
-        };
+const rows = new Map();
+const link = id => '#' + encodeURIComponent(id);
+const line = tweak => rows.get(tweak.id) || rows.set(tweak.id, el('a', { className: 'tweak', href: link(tweak.id) }, icon(tweak),
+    el('span', { className: 'text' }, el('b', {}, tweak.name), el('small', {}, tweak.about)),
+    el('span', { className: 'version' }, tweak.version))).get(tweak.id);
 
-        document.addEventListener('mousemove', (e) => {
-            updateCursor(e.clientX, e.clientY);
-            if (window.innerWidth > 768) handleParallax(e.clientX, e.clientY);
-        });
+function fresh(tweak) {
+    const letter = () => el('span', { className: 'letter art', ariaHidden: 'true' }, tweak.name[0].toUpperCase());
+    const art = el('img', { className: 'art', src: tweak.page.replace('depictions/', 'banners/').replace('.json', '.png'), alt: '', loading: 'lazy', decoding: 'async', onerror: () => art.replaceWith(letter()) });
+    return el('a', { className: 'fresh card', href: link(tweak.id) }, el('span', { className: 'glow' }, art),
+        el('span', { className: 'text' }, el('b', {}, `${tweak.name} ${tweak.version}`), el('small', {}, tweak.about)));
+}
 
-        document.addEventListener('touchstart', (e) => {
-            updateCursor(e.touches[0].clientX, e.touches[0].clientY);
-        });
+function inline(text) {
+    const parts = [];
+    let last = 0;
+    for (const m of text.matchAll(/\[([^\]]+)\]\(([^)\s]+)\)|`([^`]+)`|\*\*(.+?)\*\*|\*([^*\s][^*]*(?:\[[^\]]*\]\([^)]*\)[^*]*)*)\*/g)) {
+        parts.push(text.slice(last, m.index));
+        if (m[1]) parts.push(web(m[2]) ? el('a', { href: m[2], target: '_blank', rel: 'noopener' }, m[1]) : m[1]);
+        else if (m[3]) parts.push(el('code', {}, m[3]));
+        else parts.push(el(m[4] ? 'strong' : 'em', {}, ...inline(m[4] || m[5])));
+        last = m.index + m[0].length;
+    }
+    parts.push(text.slice(last));
+    return parts;
+}
 
-        document.addEventListener('touchmove', (e) => {
-            updateCursor(e.touches[0].clientX, e.touches[0].clientY);
-        });
-
-        icon.addEventListener('click', () => {
-            currentRotation += 720;
-            icon.style.setProperty('--extra-rotation', `${currentRotation}deg`);
-        });
-
-        function createEmoji() {
-            const emoji = document.createElement('div');
-            emoji.className = 'emoji';
-            emoji.textContent = emojis[Math.floor(Math.random() * emojis.length)];
-            
-            const startX = Math.random() * window.innerWidth;
-            emoji.style.left = startX + 'px';
-            
-            const duration = Math.random() * 4 + 3;
-            emoji.style.animationDuration = duration + 's';
-            
-            document.body.appendChild(emoji);
-
-            const pop = () => {
-                explode(parseFloat(emoji.style.left), emoji.getBoundingClientRect().top);
-                emoji.remove();
-            };
-            
-            emoji.addEventListener('mousedown', pop);
-            emoji.addEventListener('touchstart', (e) => {
-                e.preventDefault();
-                pop();
-            });
-
-            const checkCollision = setInterval(() => {
-                const rect = emoji.getBoundingClientRect();
-                const topElement = document.elementFromPoint(cursorX, cursorY);
-
-                if (topElement === emoji && 
-                    cursorX > rect.left && cursorX < rect.right && 
-                    cursorY > rect.top && cursorY < rect.bottom) {
-                    explode(rect.left + rect.width/2, rect.top + rect.height/2);
-                    emoji.remove();
-                    clearInterval(checkCollision);
-                }
-            }, 50);
-
-            emoji.addEventListener('animationend', () => {
-                clearInterval(checkCollision);
-                emoji.remove();
-            });
+function markdown(text) {
+    const box = el('div', { className: 'md' });
+    let list;
+    for (const row of text.split('\n')) {
+        const item = /^\s*[-*] (.*)/.exec(row), heading = /^#+\s*(.*)/.exec(row);
+        if (item) {
+            if (!list) box.append(list = el('ul'));
+            list.append(el('li', {}, ...inline(item[1])));
+            continue;
         }
+        list = null;
+        if (heading) box.append(el('h3', {}, ...inline(heading[1])));
+        else if (row.trim()) box.append(el('p', {}, ...inline(row)));
+    }
+    return box;
+}
 
-        function explode(x, y) {
-            const explosion = document.createElement('div');
-            explosion.className = 'explosion';
-            explosion.textContent = '💥';
-            explosion.style.left = (x - 20) + 'px';
-            explosion.style.top = (y - 20) + 'px';
-            document.body.appendChild(explosion);
-            
-            setTimeout(() => explosion.remove(), 600);
-        }
+function shots(view) {
+    const height = +(/,\s*([\d.]+)/.exec(view.itemSize) || [])[1] || 350;
+    return el('div', { className: 'shots' }, ...view.screenshots.map(shot => {
+        const image = el('img', { src: local(shot.url), alt: shot.accessibilityText || 'Screenshot', loading: 'lazy', decoding: 'async' });
+        const button = el('button', { onclick() { Object.assign($('dialog img'), { src: image.src, alt: image.alt }); $('dialog').showModal(); } }, image);
+        button.style.height = height + 'px';
+        image.style.borderRadius = (view.itemCornerRadius || 0) + 'px';
+        return button;
+    }));
+}
 
-        setInterval(createEmoji, 800);
-    </script>
+function button(view) {
+    if (!web(view.action)) return null;
+    const own = /^#[\da-f]{6}$/i.test(view.tintColor) ? `--tint: ${view.tintColor}; --on: ${on(view.tintColor)}` : '';
+    return el('a', { className: 'button', href: view.action, target: '_blank', rel: 'noopener', style: own }, view.text);
+}
+
+function show(view) {
+    switch (view.class) {
+        case 'DepictionMarkdownView': return markdown(view.markdown || '');
+        case 'DepictionSeparatorView': return el('hr');
+        case 'DepictionScreenshotsView': return shots(view);
+        case 'DepictionButtonView': return button(view);
+        case 'DepictionStackView': return el('div', { className: 'sheet' }, ...view.views.map(show));
+    }
+    return null;
+}
+
+// black or white whichever is easier to read on the color
+const on = color => light(color) > .18 ? '#111' : '#fff';
+function light(color) {
+    const [r, g, b] = [1, 3, 5].map(i => parseInt(color.slice(i, i + 2), 16) / 255).map(v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4);
+    return .2126 * r + .7152 * g + .0722 * b;
+}
+
+// the two strongest colors in the github picture
+const hex = (h, s, l) => '#' + [0, 8, 4].map(n => { const k = (n + h / 30) % 12; return Math.round(255 * (l - s * Math.min(l, 1 - l) * Math.max(-1, Math.min(k - 3, 9 - k, 1)))).toString(16).padStart(2, '0'); }).join('');
+const apart = (a, b) => Math.abs((a - b + 540) % 360 - 180);
+const clamp = (value, low, high) => Math.min(high, Math.max(low, value));
+
+function colors(image) {
+    const canvas = el('canvas', { width: 48, height: 48 }), brush = canvas.getContext('2d', { willReadFrequently: true });
+    brush.drawImage(image, 0, 0, 48, 48);
+    const { data } = brush.getImageData(0, 0, 48, 48);
+    const groups = Array.from({ length: 24 }, () => ({ weight: 0, count: 0, x: 0, y: 0, s: 0, l: 0, range: 0 }));
+    for (let i = 0; i < data.length; i += 4) {
+        const [r, g, b] = [data[i] / 255, data[i + 1] / 255, data[i + 2] / 255];
+        const top = Math.max(r, g, b), low = Math.min(r, g, b), range = top - low, l = (top + low) / 2;
+        if (range < .02 || data[i + 3] < 128) continue;
+        const h = 60 * (top === r ? (g - b) / range + 6 : top === g ? (b - r) / range + 2 : (r - g) / range + 4) % 360;
+        const group = groups[Math.round(h / 15) % 24], weight = range ** 4;
+        group.weight += weight;
+        group.count++;
+        group.range += range * weight;
+        group.x += Math.cos(h * Math.PI / 180) * weight;
+        group.y += Math.sin(h * Math.PI / 180) * weight;
+        group.s += range / (1 - Math.abs(2 * l - 1)) * weight;
+        group.l += l * weight;
+    }
+    const found = groups.filter(g => g.count > 40).sort((a, b) => b.weight - a.weight)
+        .map(g => ({ h: (Math.atan2(g.y, g.x) * 180 / Math.PI + 360) % 360, s: g.s / g.weight, l: g.l / g.weight, range: g.range / g.weight }));
+    const gray = !found.length || found[0].range < .1;
+    const first = found[0] || { h: 0, s: 0, l: .5 };
+    const second = found.find(c => apart(c.h, first.h) > 35) || { h: (first.h + 320) % 360, s: first.s, l: first.l };
+    const one = gray ? '#77777d' : hex(first.h, clamp(first.s, .72, .9), clamp(first.l, .45, .58));
+    const two = gray ? '#b4b4ba' : hex(second.h, clamp(second.s, .45, .75), clamp(second.l, .62, .7));
+    return { '--hue': Math.round(first.h), '--one': one, '--two': two };
+}
+
+// last times colors show until the picture is here
+const paint = found => Object.entries(found).forEach(([name, value]) => document.documentElement.style.setProperty(name, value));
+try { paint(JSON.parse(localStorage.colors)); } catch { }
+const picture = $('.logo img');
+const read = () => {
+    try {
+        const found = colors(picture);
+        paint(found);
+        localStorage.colors = JSON.stringify(found);
+    } catch { }
+};
+picture.onload = read;
+picture.onerror = () => { picture.onerror = null; picture.src = 'CydiaIcon.png'; };
+if (picture.complete) picture.naturalWidth ? read() : picture.onerror();
+
+let tweaks = new Map(), scroll = 0, opened = 0;
+
+async function open(tweak) {
+    const turn = ++opened, detail = $('#detail');
+    let page = {};
+    try { page = await (await fetch(tweak.page)).json(); } catch { } // then there is just the description
+    if (turn !== opened) return;
+
+    const tint = /^#[\da-f]{6}$/i.test(page.tintColor) ? page.tintColor : getComputedStyle(document.documentElement).getPropertyValue('--one').trim();
+    detail.style.setProperty('--tint', tint);
+    detail.style.setProperty('--on', on(tint));
+
+    const views = (page.tabs || []).map(tab => [tab.tabname, show({ ...tab, class: 'DepictionStackView' })]);
+    if (!views.length) views.push(['Details', el('div', { className: 'sheet' }, el('p', {}, tweak.about))]);
+    const tabs = el('div', { className: 'tabs', role: 'tablist' }, ...views.map(([name, sheet], at) => {
+        sheet.hidden = at > 0;
+        sheet.setAttribute('role', 'tabpanel');
+        return el('button', { role: 'tab', ariaSelected: String(!at), onclick() {
+            views.forEach(([, other], i) => { other.hidden = i !== at; tabs.children[i].ariaSelected = String(i === at); });
+        } }, name);
+    }));
+
+    const info = el('dl', { className: 'info' });
+    const fact = (name, ...value) => info.append(el('div', {}, el('dt', {}, name), el('dd', {}, ...value)));
+    fact('Version', tweak.version);
+    if (tweak.ios) fact('Requires', `iOS ${tweak.ios} or later`);
+    if (tweak.size) fact('Size', tweak.size < 1e6 ? `${Math.ceil(tweak.size / 1e3)} KB` : `${(tweak.size / 1e6).toFixed(1)} MB`);
+    const needs = tweak.needs.map(id => tweaks.get(id)).filter(Boolean);
+    if (needs.length) fact('Needs', ...needs.flatMap((need, i) => [i ? ', ' : '', el('a', { href: link(need.id) }, need.name)]));
+    if (!tweak.archived) fact('File', el('a', { href: tweak.file, download: '' }, 'Download .deb'));
+
+    detail.replaceChildren(
+        el('a', { id: 'back', href: '#', ariaLabel: 'Back to all tweaks' }, '✕'),
+        page.headerImage ? el('div', { className: 'glow' }, el('img', { className: 'header', src: local(page.headerImage), alt: '', onerror() { this.parentNode.replaceWith(el('div', { className: 'blank' })); } })) : el('div', { className: 'blank' }),
+        el('div', { className: 'inside' },
+            el('div', { className: 'top' }, icon(tweak),
+                el('div', { className: 'text' }, el('h2', {}, tweak.name), el('p', {}, tweak.author)),
+                el('a', { className: 'pill get', href: `sileo://package/${tweak.id}`, ariaLabel: `Open ${tweak.name} in Sileo` }, 'Get')),
+            tabs, ...views.map(view => view[1]), info),
+    );
+    if (!document.body.classList.contains('open')) scroll = scrollY;
+    document.body.classList.add('open');
+    detail.hidden = false;
+    document.title = `${tweak.name} · shalaREPO`;
+    document.querySelectorAll('.tweak').forEach(row => row.hash === location.hash ? row.setAttribute('aria-current', 'page') : row.removeAttribute('aria-current'));
+    scrollTo(0, 0);
+    detail.focus({ preventScroll: true });
+}
+
+function close() {
+    opened++;
+    if (!document.body.classList.contains('open')) return;
+    document.body.classList.remove('open');
+    $('#detail').hidden = true;
+    $('.tweak[aria-current]')?.removeAttribute('aria-current');
+    document.title = 'shalaREPO';
+    scrollTo(0, scroll);
+}
+
+function route() {
+    let id = '';
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { }
+    tweaks.has(id) ? open(tweaks.get(id)) : close();
+}
+
+function list() {
+    const words = $('.search').value.trim().toLowerCase();
+    const found = [...tweaks.values()].sort((a, b) => b.order - a.order).filter(t => `${t.name} ${t.about} ${t.author}`.toLowerCase().includes(words));
+    const mine = found.filter(t => !t.archived), old = found.filter(t => t.archived).sort((a, b) => a.name.localeCompare(b.name));
+    $('#mine').replaceChildren(...mine.length ? mine.map(line) : [el('p', { className: 'empty' }, 'Nothing found')]);
+    $('#archive').replaceChildren(...old.map(line));
+    $('#old').hidden = !old.length;
+    if (words) $('#old').open = old.length > 0;
+    return mine;
+}
+
+async function start() {
+    try {
+        const answer = await fetch('Packages');
+        if (!answer.ok) throw answer.status;
+        tweaks = parse(await answer.text());
+    } catch {
+        $('#mine').replaceChildren(el('p', { className: 'empty' }, 'The tweaks could not load. Reload to try again.'));
+        return;
+    }
+    $('#fresh .grid').append(...list().slice(0, 6).map(fresh));
+    $('#fresh').hidden = false;
+    addEventListener('hashchange', route);
+    route();
+    try {
+        const { banners } = await (await fetch('sileo-featured.json')).json();
+        $('#featured .row').append(...banners.filter(b => tweaks.has(b.package)).map(b => el('a', { className: 'banner glow', href: link(b.package), ariaLabel: b.title },
+            el('img', { src: local(b.url), alt: '' }), b.displayText === false ? null : el('span', {}, b.title, el('small', {}, tweaks.get(b.package).about)))));
+        $('#featured').hidden = false;
+    } catch { }
+}
+
+$('.search').oninput = list;
+$('dialog').onclick = () => $('dialog').close();
+$('.copy').onclick = async event => {
+    const button = event.currentTarget;
+    const say = (done, label) => { button.classList.toggle('done', done); button.title = button.ariaLabel = label; };
+    try { await navigator.clipboard.writeText(REPO); } catch { return void prompt('Copy the repo link:', REPO); }
+    say(true, 'Copied');
+    setTimeout(say, 1500, false, 'Copy repo link');
+};
+
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const random = (from, to) => from + Math.random() * (to - from);
+let spin = 0;
+
+// the browser gets the whole path at once so no code runs while they fly
+function toss(x, y) {
+    const node = el('span', {}, '🍆'), seconds = random(1.3, 1.9);
+    const vx = random(-260, 260), vy = random(-620, -280), turn = random(0, 360), speed = random(-400, 400);
+    node.style.fontSize = random(18, 32) + 'px';
+    $('.front').append(node);
+    const path = Array.from({ length: 15 }, (_, i) => {
+        const part = i / 14, t = part * seconds;
+        return { transform: `translate(${x + vx * t}px, ${y + vy * t + 500 * t * t}px) translate(-50%, -50%) rotate(${turn + speed * t}deg)`, opacity: Math.min(1, (1 - part) * 2) };
+    });
+    node.animate(path, { duration: seconds * 1000, fill: 'both' }).onfinish = () => node.remove();
+}
+
+$('.logo').onclick = event => {
+    const logo = event.currentTarget, box = logo.getBoundingClientRect();
+    logo.style.setProperty('--spin', `${spin += 360}deg`);
+    if (!calm) for (let i = 0; i < 6; i++) toss(box.left + box.width / 2, box.top + box.height / 2);
+};
+
+start();
+</script>
 </body>
 </html>

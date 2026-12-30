@@ -32,6 +32,15 @@
           "class": "DepictionMarkdownView",
           "markdown": "*Tested on iOS 17.0 with Dopamine. iOS 17.0.1+ is untested. Doesn't work on NathanLR or RootHide Bootstrap. YMMV.*",
           "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Support me on Ko-fi",
+          "action": "https://ko-fi.com/shalamand3r",
+          "openExternal": true
         }
       ]
     },

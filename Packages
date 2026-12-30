@@ -52,42 +52,6 @@ Icon: https://shalamand3r.github.io/icons/archive/a-font.png
 Name: A-Font
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/a-font.json
 
-Package: alpine
-Version: 1.5
-Architecture: iphoneos-arm64e
-Maintainer: MTAC
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, ws.hbang.common
-Filename: ./debs/archive/alpine.deb
-Size: 387680
-MD5sum: 3909487868859f897fbd543d8550a537
-SHA1: 0314c7a9280d8c5038fa60427dc7459a3c6b7738
-SHA256: 5e4d74103f09067b866ef380f693cdcf714a4cb901a4362f3e6323d7e65b6c45
-Section: Tweaks
-Description: tvOS alerts for iOS
-Author: MTAC
-Icon: https://shalamand3r.github.io/icons/archive/alpine.png
-Name: Alpine
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/alpine.json
-
-Package: appstoreupdatestab
-Version: 1.3
-Architecture: iphoneos-arm64e
-Maintainer: Johnzaro
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/appstoreupdatestab.deb
-Size: 7384
-MD5sum: de1bdd98fd248d7d6fec922f36ac3026
-SHA1: 0764ce026ebb3a6ab740a84da10375efc2fc1dfe
-SHA256: ad5348e9b018e2446c55509b4f55150506d948b5eff7c3c867da338fc36099c4
-Section: Tweaks
-Description: Revert the Arcade button
-Author: Johnzaro
-Icon: https://shalamand3r.github.io/icons/archive/appstoreupdatestab.png
-Name: AppStoreUpdatesTab
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/appstoreupdatestab.json
-
 Package: barmoji
 Version: 1.0
 Architecture: iphoneos-arm64e
@@ -123,24 +87,6 @@ Author: DigitalDarkroom
 Icon: https://shalamand3r.github.io/icons/archive/barmoji.png
 Name: Barmoji
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/barmoji.json
-
-Package: callmemaybe
-Version: 1.2
-Architecture: iphoneos-arm64e
-Maintainer: dvntm
-Pre-Depends: rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/callmemaybe.deb
-Size: 34060
-MD5sum: 41f65a6d0308323a28e3d734701fea2f
-SHA1: 9372a91e8ddd7d91836b9fdfe401aa2899f2d4c3
-SHA256: 430b41be018e1478a2bbc2c9e4741fc40fe5a16f9906cdd3608a5f8d87090d21
-Section: Tweaks
-Description: Enhance the stock Phone app
-Author: dvntm
-Icon: https://shalamand3r.github.io/icons/archive/callmemaybe.png
-Name: CallMeMaybe
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/callmemaybe.json
 
 Package: cask3
 Version: 1.0.3
@@ -702,42 +648,6 @@ Icon: https://shalamand3r.github.io/icons/archive/messagesxi.png
 Name: MessagesXI
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/messagesxi.json
 
-Package: musicbackground
-Version: 2.4
-Architecture: iphoneos-arm64e
-Maintainer: ETHN
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/musicbackground.deb
-Size: 4584956
-MD5sum: 62138b7c092aa440137701094785f0ed
-SHA1: 8539714bb98c27c61b4109ae273c5489fa54d4ff
-SHA256: 47e1294964f27414ee0a11f2a35c4478ca5bf55c2cb9c6334f3190585f01d85e
-Section: Tweaks
-Description: Listen to music in style
-Author: ETHN
-Icon: https://shalamand3r.github.io/icons/archive/musicbackground.png
-Name: MusicBackground
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/musicbackground.json
-
-Package: musiclength
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: KingPuffdaddi
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit
-Filename: ./debs/archive/musiclength.deb
-Size: 6924
-MD5sum: 711b618a4daff6f2053f44f2f908f9fa
-SHA1: 77ea7fe2e4fc036951bb545c293cf88f875b8cd5
-SHA256: 179a63bfeeaf399b8118288f063baf273ca67d0d0f42fe1180975b97464a71da
-Section: Tweaks
-Description: Shows track length in Apple Music
-Author: KingPuffdaddi
-Icon: https://shalamand3r.github.io/icons/archive/musiclength.png
-Name: MusicLength
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/musiclength.json
-
 Package: oleddarkmode
 Version: 1.0.0
 Architecture: iphoneos-arm64e
@@ -863,24 +773,6 @@ Author: level3tjg
 Icon: https://shalamand3r.github.io/icons/archive/redditfilter.png
 Name: RedditFilter
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/redditfilter.json
-
-Package: satella
-Version: 2.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Paisseon
-Pre-Depends: rootless-compat(>= 0.9), rootless-compat, com.roothide.patchloader, preferenceloader
-Depends: mobilesubstrate, preferenceloader, ellekit, com.opa334.altlist
-Filename: ./debs/archive/satella.deb
-Size: 89416
-MD5sum: 675e1ff05a10757e51cf8f528f87dab0
-SHA1: a6a65a0181ceceff76fccb9a3d45fa82e3bb9f71
-SHA256: 6ee8763e3cb3882bf3b4a1e80fa081a00de3596a11c1126ea5eb2e5370c85152
-Section: Tweaks
-Description: Modern in-app purchase cracker!
-Author: Paisseon
-Icon: https://shalamand3r.github.io/icons/archive/satella.png
-Name: Satella
-Sileodepiction: https://shalamand3r.github.io/depictions/archive/satella.json
 
 Package: settingswidgets
 Version: 1.2.4
@@ -1043,28 +935,6 @@ Author: CreatureSurvive
 Icon: https://shalamand3r.github.io/icons/archive/tweaksettings.png
 Name: TweakSettings
 Sileodepiction: https://shalamand3r.github.io/depictions/archive/tweaksettings.json
-
-Package: twitter.nowesr1.photosplus
-Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 376
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: ./debs/archive/twitter.nowesr1.photosplus.deb
-Size: 31964
-MD5sum: b2f7fd6787eb24e1b869612ab83f0544
-SHA1: 6d480e225b45d05c4dde9ddc0fe258bf4e7549a3
-SHA256: 83f8fb1e57b889715b8f9058be2a8f0d5e316281d87087dc1c3301bf5eb3b7ef
-Section: Tweaks
-Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=photosplusDp
-Description: Awesome tweak for stock iOS Photos App
-Author: nowesr1 <nowe9r@hotmail.com>
-Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=photosplusDp
-Dev: nowesr1
-Icon: file:///var/jb/Library/PreferenceBundles/PhotosPlusPrefs.bundle/icon@2x.png
-Name: PhotosPlus
-Sponsor: thebigboss.org <http://thebigboss.org>
 
 Package: wifiqr
 Version: 1.2
@@ -1922,3 +1792,20 @@ Size: 121926
 MD5sum: 7b7d74635122072a92bcabac630c7392
 SHA1: cad375446902f3ce44f695c6039e33b8f88d238a
 SHA256: 2bfe1aa892a1771807e860fa4be9e9fe12f3f4d360dd8c40f5788b44af014e27
+
+Package: com.shalamand3r.dockmoji
+Name: DockMoji
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: Barmoji, reimagined
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Icon: https://shalamand3r.github.io/icons/dockmoji.png
+SileoDepiction: https://shalamand3r.github.io/depictions/dockmoji.json
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/dockmoji/com.shalamand3r.dockmoji_1.0_iphoneos-arm64.deb
+Size: 232950
+MD5sum: 72fe695a269dab431b503c88c236b5f6
+SHA1: aa4aaeef4f739af8f047db600a5400ae1d38fc49
+SHA256: 257e06685cc4b102ed49fda3c049c1f1aadc5092d8221ce15b28b60727216bfc
