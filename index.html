@@ -236,6 +236,8 @@ summary { cursor: pointer; padding: 6px 6px 10px; font-weight: 750; color: var(-
 .md code { font-size: .86em; padding: 2px 6px; border-radius: 6px; background: var(--press); overflow-wrap: anywhere; }
 .shots { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; margin-inline: calc(clamp(16px, 3vw, 30px) * -1); padding: 10px clamp(16px, 3vw, 30px); scroll-padding: 16px; }
 .shots button { flex: none; max-width: 100%; scroll-snap-align: start; }
+.shots button:first-child { margin-left: auto; }
+.shots button:last-child { margin-right: auto; }
 .shots img { height: 100%; width: auto; max-width: 100%; object-fit: contain; }
 .button { display: grid; place-items: center; min-height: 44px; padding: 4px 16px; border-radius: 10px; font-weight: 700; text-align: center; color: var(--on); background: var(--tint); }
 .info { margin: 20px 0 0; border-top: 1px solid var(--line); }
@@ -246,6 +248,7 @@ summary { cursor: pointer; padding: 6px 6px 10px; font-weight: 750; color: var(-
 .empty { padding: 26px; text-align: center; color: var(--dim); }
 
 dialog { border: 0; padding: 0; background: none; max-width: 94vw; max-height: 94vh; max-height: 94dvh; }
+dialog:focus-visible { outline: 0; }
 dialog::backdrop { background: rgba(0, 0, 0, .75); }
 dialog img { max-width: 94vw; max-height: 94vh; max-height: 94dvh; }
 

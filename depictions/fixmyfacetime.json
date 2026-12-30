@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Fix Group FaceTime and SharePlay! (iOS 17.x)",
+          "markdown": "Fix Group FaceTime, SharePlay, and Live Captions! (iOS 17.x)",
           "useSpacing": true
         },
         {
@@ -17,7 +17,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "FixMyFaceTime fixes Group FaceTime and SharePlay by bumping `x-protocol-version` to `1850` during FaceTime registration in `identityservicesd`.",
+          "markdown": "FixMyFaceTime fixes Group FaceTime, SharePlay, and Live Captions by bumping `x-protocol-version` to `1850` during FaceTime registration in `identityservicesd`.",
           "useSpacing": true
         },
         {
