@@ -62,7 +62,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 2.0\n- Lint is now called Burrow!\n- New styles: spring flowers, summer sand, and fall leaves, next to winter snow. They replace dust, cobwebs, and moss.\n- Every season clears with its own animation.\n- Added CarPlay support.\n- The settings preview fades back in after clearing an icon.\n- Fixed app history sometimes not loading right after installing.\n\n### Version 1.0.1\n- Fixed other app icon shadows blinking while wiping an icon clean.\n\n### Version 1.0\n- Initial release.",
+          "markdown": "### Version 2.0.1\n- The settings preview now fades when you turn Burrow on or off, or switch seasons.\n- Fixed the small title in settings showing before you scroll past the big one.\n\n### Version 2.0\n- Lint is now called Burrow!\n- New styles: spring flowers, summer sand, and fall leaves, next to winter snow. They replace dust, cobwebs, and moss.\n- Every season clears with its own animation.\n- Added CarPlay support.\n- The settings preview fades back in after clearing an icon.\n- Fixed app history sometimes not loading right after installing.\n\n### Version 1.0.1\n- Fixed other app icon shadows blinking while wiping an icon clean.\n\n### Version 1.0\n- Initial release.",
           "useSpacing": true
         }
       ]

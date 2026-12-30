@@ -1812,6 +1812,24 @@ MD5sum: 02b2f42f9cbad5cb0832c5329ad0a04e
 SHA1: 314d4b2a0d82161a7c70b042d547c473ba4bbbc6
 SHA256: fe3627a992717ba8b9675bcdc2e02c67b78cb3a1921755b33a0b0a3f734a5361
 
+Package: com.shalamand3r.lint
+Name: Burrow
+Description: Forgotten app icons change over time!
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Icon: https://shalamand3r.github.io/icons/lint.png
+SileoDepiction: https://shalamand3r.github.io/depictions/lint.json
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.0.1
+Installed-Size: 824
+Filename: ./debs/lint/com.shalamand3r.lint_2.0.1_iphoneos-arm64.deb
+Size: 274046
+MD5sum: 81f5635ede86ebbd8fd93910b7063bc6
+SHA1: c9b728044f259be2b8782e53a1049e9537ac1f77
+SHA256: 3b5f600dfd36680998e785ee81069c408bc9a024d267b7df41b65034bf7cfd43
+
 Package: com.shalamand3r.hdrboost
 Name: HDRBoost
 Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
