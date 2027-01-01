@@ -87,6 +87,11 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
+          "markdown": "### Version 5.0.1\n- Held words now keep growing and glowing while an ad-lib is sung",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "### Version 5.0\n- Line changes and word highlights now resemble Apple Music\n- Added breaks: when nobody sings, Dancing Bars, a Record or Sheet Music show in place of the lyrics and follow the music\n- Added a small second line for ad-libs, under the main lyric\n- Lyrics now move along live while you drag the player's bar\n- Always-On lyrics stay in sync better\n- Much simpler settings",
           "useSpacing": true
         },
