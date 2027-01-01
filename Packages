@@ -1936,3 +1936,21 @@ Size: 103338
 MD5sum: f36654fd2d2a85df870084121f2de8d6
 SHA1: 3d96bb14ec5830020ee26ad3e32fc240dae2860e
 SHA256: 0e18bd94ff00210c5674f01aab8a86e1e332bc2a3130e57fcbad1557073b8688
+
+Package: com.shalamand3r.datelyrics
+Name: DateLyrics
+Depends: com.shalamand3r.corelyrics (>= 2.0), ellekit | mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.0)
+Description: Lyrics in the Lock Screen date view!
+Icon: https://shalamand3r.github.io/icons/datelyrics.png
+SileoDepiction: https://shalamand3r.github.io/depictions/datelyrics.json
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 5.0
+Installed-Size: 2432
+Filename: ./debs/datelyrics/com.shalamand3r.datelyrics_5.0_iphoneos-arm64.deb
+Size: 636174
+MD5sum: 2b13aaa4d4b5f47c3c3dce1786e90b4f
+SHA1: 9efa64c844287d7478eeadbb7b36987c726dd254
+SHA256: 7cd653d541771a7347ca094113fc29be78361a0cbb61bc887256dee4c5da4830

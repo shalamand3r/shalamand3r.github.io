@@ -18,11 +18,31 @@
         {
           "class": "DepictionScreenshotsView",
           "itemCornerRadius": 16,
-          "itemSize": "{342, 234}",
+          "itemSize": "{176, 350}",
           "screenshots": [
             {
-              "url": "https://shalamand3r.github.io/media/datelyrics-preview.png",
-              "accessibilityText": "DateLyrics preview"
+              "url": "https://shalamand3r.github.io/media/datelyrics-adlib.webp",
+              "accessibilityText": "A lyric that lights up word by word, with its ad-lib in the line"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/datelyrics-marquee.webp",
+              "accessibilityText": "A long line that scrolls as it is sung"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/datelyrics-bars.webp",
+              "accessibilityText": "Dancing Bars during a break"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/datelyrics-record.webp",
+              "accessibilityText": "A Record during a break"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/datelyrics-sheet.webp",
+              "accessibilityText": "Sheet Music during a break"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/datelyrics-always-on.webp",
+              "accessibilityText": "Lyrics on the Always-On Display"
             }
           ]
         },
@@ -31,7 +51,15 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**Semi-jailbreak note:** Inject into the stock Music app if using native Apple Music lyrics, or enable Musixmatch in settings to fetch lyrics independently.",
+          "markdown": "- Word-by-word lyrics that resemble Apple Music\n- Dancing Bars, a Record, or Sheet Music when nobody sings\n- Ad-libs on their own small line, inside the line, or off\n- Works on the Always-On Display\n- Supports Apple Music best, but works with third-party music apps too",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Semi-jailbreak note:** Inject into the stock Music app to use Apple Music's own lyrics, or keep Online Lyrics on in settings to find them without it.",
           "useSpacing": true
         },
         {
@@ -57,6 +85,11 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 5.0\n- Line changes and word highlights now resemble Apple Music\n- Added breaks: when nobody sings, Dancing Bars, a Record or Sheet Music show in place of the lyrics and follow the music\n- Added a small second line for ad-libs, under the main lyric\n- Lyrics now move along live while you drag the player's bar\n- Always-On lyrics stay in sync better\n- Much simpler settings",
+          "useSpacing": true
+        },
         {
           "class": "DepictionMarkdownView",
           "markdown": "### Version 4.1.1\n- AOD options stay off when unavailable or disabled\n- Reduced repeated lyric updates\n- Safer handling of cached lyrics",
