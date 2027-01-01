@@ -1610,24 +1610,6 @@ MD5sum: cdd77c640e6a6af38e0c0186fc857736
 SHA1: cf6b2960d96abf50e148805c65ef934841a5d541
 SHA256: 170952e53d925f23bdc53a51e81ef6adc086ead63fb60e97ab979a4a8bd7c7e6
 
-Package: com.shalamand3r.fixmyfacetime
-Name: FixMyFaceTime
-Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 17.0), firmware (<< 18.0)
-Description: Fix Group FaceTime, SharePlay, and Live Captions on iOS 17.x
-Icon: https://shalamand3r.github.io/icons/fixmyfacetime.png
-SileoDepiction: https://shalamand3r.github.io/depictions/fixmyfacetime.json
-Maintainer: shalamand3r
-Author: shalamand3r
-Section: Tweaks
-Architecture: iphoneos-arm64
-Version: 1.1.0
-Installed-Size: 224
-Filename: ./debs/fixmyfacetime/com.shalamand3r.fixmyfacetime_1.1.0_iphoneos-arm64.deb
-Size: 15782
-MD5sum: e1a64ef7886572c80690b73771e05dad
-SHA1: d057e8f273f9d00ebf72490956893e0cfb8ae3ea
-SHA256: d39be70ca9e55a6db5988b1619b860d87696fd7f41fd8b2f0e500c6a11a59ba5
-
 Package: com.shalamand3r.lint
 Name: Lint
 Description: Forgotten app icons change over time!
@@ -1897,3 +1879,21 @@ Size: 3990
 MD5sum: e5f229aed072cef3bc6384118258a826
 SHA1: 149a4b920ab013a88db1df54b6d66401b9623fe2
 SHA256: 7914d5e8954088dbea56f8d00c81cf5a7d049e27e0b5eefd084e95a5f068b45c
+
+Package: com.shalamand3r.fixmyfacetime
+Name: FixMyFaceTime
+Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 17.0), firmware (<< 18.0)
+Description: Fix Group FaceTime, SharePlay, and Live Captions on iOS 17.x
+Icon: https://shalamand3r.github.io/icons/fixmyfacetime.png
+SileoDepiction: https://shalamand3r.github.io/depictions/fixmyfacetime.json
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 224
+Filename: ./debs/fixmyfacetime/com.shalamand3r.fixmyfacetime_1.1.0_iphoneos-arm64.deb
+Size: 15782
+MD5sum: e1a64ef7886572c80690b73771e05dad
+SHA1: d057e8f273f9d00ebf72490956893e0cfb8ae3ea
+SHA256: d39be70ca9e55a6db5988b1619b860d87696fd7f41fd8b2f0e500c6a11a59ba5
