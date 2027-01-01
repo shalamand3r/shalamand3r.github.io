@@ -1861,3 +1861,21 @@ Size: 233866
 MD5sum: 9b9019170659e9b06c2e3437813fd4ab
 SHA1: 8e43229ea0706b7be7ddf591e93dcd134dd0b8c6
 SHA256: a5b201f4e751444e8f1c62de2830d353dffdbdcc6ca4afb6e50d355a475dc779
+
+Package: com.shalamand3r.standbynow
+Name: StandByNow
+Description: StandBy without a charger!
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Depends: firmware (>= 17.0), ellekit | mobilesubstrate (>= 0.9.5000)
+Icon: https://shalamand3r.github.io/icons/standbynow.png
+SileoDepiction: https://shalamand3r.github.io/depictions/standbynow.json
+Architecture: iphoneos-arm64
+Version: 2.0.1
+Installed-Size: 168
+Filename: ./debs/standbynow/com.shalamand3r.standbynow_2.0.1_iphoneos-arm64.deb
+Size: 3990
+MD5sum: e5f229aed072cef3bc6384118258a826
+SHA1: 149a4b920ab013a88db1df54b6d66401b9623fe2
+SHA256: 7914d5e8954088dbea56f8d00c81cf5a7d049e27e0b5eefd084e95a5f068b45c

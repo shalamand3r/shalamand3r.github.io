@@ -9,7 +9,41 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "StandBy without a charger. Lock your iPhone and turn it sideways. (iOS 17.0+)",
+          "markdown": "StandBy without a charger! (iOS 17.0+)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{350, 176}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/standbynow-float.webp",
+              "accessibilityText": "Float clock in StandBy"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/standbynow-solar.webp",
+              "accessibilityText": "Solar clock in StandBy"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/standbynow-analog.webp",
+              "accessibilityText": "Analog clock in StandBy"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/standbynow-calendar.webp",
+              "accessibilityText": "Calendar widgets in StandBy"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Lock your iPhone and turn it sideways\n- In Low Power Mode, it only opens while charging",
           "useSpacing": true
         },
         {
@@ -17,7 +51,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "*This is a **fork** of pookjw's [StandPad](https://github.com/pookjw/StandPad). Button shortcuts in 1.x were taken from wrp1002's [FlashlightSettings](https://github.com/wrp1002/FlashlightSettings).*",
+          "markdown": "*This is a fork of pookjw's [StandPad](https://github.com/pookjw/StandPad).*",
           "useSpacing": true
         },
         {
@@ -35,6 +69,11 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 2.0.1\n- StandBy no longer opens in Low Power Mode unless your iPhone is charging",
+          "useSpacing": true
+        },
         {
           "class": "DepictionMarkdownView",
           "markdown": "### Version 2.0\n- Simplified to open StandBy automatically when your locked iPhone is turned sideways\n- Lets iOS handle opening and closing StandBy natively (with a 3-second settle window)\n- Removed button shortcuts, CoreMotion polling, and the settings page\n- Dropped UIKit, CoreMotion, and PreferenceLoader dependencies",
