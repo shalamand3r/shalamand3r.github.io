@@ -16,6 +16,20 @@
           "class": "DepictionSeparatorView"
         },
         {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{176, 350}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/livesafarireborn-home.webp",
+              "accessibilityText": "Safari's needle pointing north on the Home Screen"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "*This is a **fork** of Skitty's original [LiveSafari](https://github.com/Skittyblock/LiveSafari) for rootless jailbreaks.*",
           "useSpacing": true
