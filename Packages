@@ -1897,3 +1897,22 @@ Size: 15782
 MD5sum: e1a64ef7886572c80690b73771e05dad
 SHA1: d057e8f273f9d00ebf72490956893e0cfb8ae3ea
 SHA256: d39be70ca9e55a6db5988b1619b860d87696fd7f41fd8b2f0e500c6a11a59ba5
+
+Package: com.shalamand3r.relayrace
+Name: RelayRace
+Pre-Depends: ellekit
+Depends: firmware (>= 17.0)
+Description: Fix iCloud Private Relay on iOS
+Icon: https://shalamand3r.github.io/icons/relayrace.png
+SileoDepiction: https://shalamand3r.github.io/depictions/relayrace.json
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.2
+Installed-Size: 200
+Filename: ./debs/relayrace/com.shalamand3r.relayrace_1.2_iphoneos-arm64.deb
+Size: 6044
+MD5sum: 21f6ac3ba938763a409ddec4baaf8d1c
+SHA1: a0331a065c2a5418ca521de429016d9c83e8ce90
+SHA256: 477c3fbda9a6f4031462eb555ace01b00be75977979e36293e9120d220af5b2f

@@ -16,6 +16,20 @@
           "class": "DepictionSeparatorView"
         },
         {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{176, 350}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/relayrace-settings.webp",
+              "accessibilityText": "Private Relay turned on in Settings"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "RelayRace fixes iCloud Private Relay (Safari, Mail) on iOS by patching `networkserviceproxy` so configuration validation can complete normally.",
           "useSpacing": true
@@ -37,7 +51,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.1\n- Added support for Dopamine 3\n\n### Version 1.0\n- Initial release",
+          "markdown": "### Version 1.2\n- Much smaller download\n- Now for Dopamine only. If you use NathanLR, stay on your current version\n- Removed an unnecessary reboot message\n\n### Version 1.1\n- Added support for Dopamine 3\n\n### Version 1.0\n- Initial release",
           "useSpacing": true
         }
       ]
