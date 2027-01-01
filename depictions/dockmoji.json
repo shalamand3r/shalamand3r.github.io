@@ -79,7 +79,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.1\n- Fixed emojis not typing in web pages.\n- Number keyboards and Safari's address bar now use the bottom Dock when Suggestions is selected.\n- DockMoji now hides in password fields, where emojis can't be typed.\n\n### Version 1.0\n- Initial release.",
+          "markdown": "### Version 1.0.2\n- Number emojis like 1️⃣ now work in Custom.\n- Fixed emojis covering the suggestions while typing in Japanese.\n- Symbols like € and → no longer count as emojis.\n- Hide Globe & Mic no longer affects keyboards when Suggestions is selected.\n\n### Version 1.0.1\n- Fixed emojis not typing in web pages.\n- Number keyboards and Safari's address bar now use the bottom Dock when Suggestions is selected.\n- DockMoji now hides in password fields, where emojis can't be typed.\n\n### Version 1.0\n- Initial release.",
           "useSpacing": true
         }
       ]

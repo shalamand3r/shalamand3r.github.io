@@ -1844,3 +1844,20 @@ Size: 97386
 MD5sum: 293e538068245185a6bf2214462dcf64
 SHA1: cc7b657703525850853aa86ad6b223084624c88b
 SHA256: e8e81dec2750854bb43418715816800854602c7fb58464f5cba092d7ee9f9fbd
+
+Package: com.shalamand3r.dockmoji
+Name: DockMoji
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Description: Barmoji, reimagined
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Icon: https://shalamand3r.github.io/icons/dockmoji.png
+SileoDepiction: https://shalamand3r.github.io/depictions/dockmoji.json
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/dockmoji/com.shalamand3r.dockmoji_1.0.2_iphoneos-arm64.deb
+Size: 233866
+MD5sum: 9b9019170659e9b06c2e3437813fd4ab
+SHA1: 8e43229ea0706b7be7ddf591e93dcd134dd0b8c6
+SHA256: a5b201f4e751444e8f1c62de2830d353dffdbdcc6ca4afb6e50d355a475dc779
