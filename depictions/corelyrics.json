@@ -8,7 +8,15 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Description coming soon.",
+          "markdown": "Finds and saves lyrics for DateLyrics and LyricBridge! (iOS 16.0+)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Installed automatically with either tweak\n- Nothing to set up\n- Saved lyrics also work offline",
           "useSpacing": true
         },
         {
@@ -26,6 +34,11 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 2.0\n- Finds lyrics for more songs, even with common titles or several artists\n- Lyrics match the length of your song better\n- Credits are no longer shown as lyrics\n- Uses less data, also when you skip through songs\n- Picks up again by itself after you were offline",
+          "useSpacing": true
+        },
         {
           "class": "DepictionMarkdownView",
           "markdown": "### Version 1.0.7\n- Reduced repeated processing when matching songs\n- Avoided duplicate lyric updates",

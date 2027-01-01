@@ -1916,3 +1916,23 @@ Size: 6044
 MD5sum: 21f6ac3ba938763a409ddec4baaf8d1c
 SHA1: a0331a065c2a5418ca521de429016d9c83e8ce90
 SHA256: 477c3fbda9a6f4031462eb555ace01b00be75977979e36293e9120d220af5b2f
+
+Package: com.shalamand3r.corelyrics
+Name: CoreLyrics
+Description: Finds lyrics for DateLyrics and LyricBridge, and keeps them for offline use.
+Depends: firmware (>= 16.0)
+Conflicts: com.shalamand3r.datelyrics (<< 4.0.9)
+Breaks: com.shalamand3r.datelyrics (<< 4.0.9)
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Libraries
+Icon: https://shalamand3r.github.io/icons/corelyrics.png
+SileoDepiction: https://shalamand3r.github.io/depictions/corelyrics.json
+Architecture: iphoneos-arm64
+Version: 2.0
+Installed-Size: 516
+Filename: ./debs/corelyrics/com.shalamand3r.corelyrics_2.0_iphoneos-arm64.deb
+Size: 103338
+MD5sum: f36654fd2d2a85df870084121f2de8d6
+SHA1: 3d96bb14ec5830020ee26ad3e32fc240dae2860e
+SHA256: 0e18bd94ff00210c5674f01aab8a86e1e332bc2a3130e57fcbad1557073b8688
