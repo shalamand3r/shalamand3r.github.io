@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Native Vehicle Motion Cues for iOS 16 and 17! (iOS 16.0+)",
+          "markdown": "Native Vehicle Motion Cues for iOS 15, 16 and 17! (iOS 15.0+)",
           "useSpacing": true
         },
         {
@@ -59,7 +59,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.1\n- Only trust iOS about driving, and updated stop delay.\n\n### Version 1.0\n- Initial release.",
+          "markdown": "### Version 1.1.0\n- Added iOS 15 support.\n- Added all of iOS 18's languages.\n- Dots now stay on at red lights and go away sooner after a drive.\n\n### Version 1.0.1\n- Only trust iOS about driving, and updated stop delay.\n\n### Version 1.0\n- Initial release.",
           "useSpacing": true
         }
       ]
