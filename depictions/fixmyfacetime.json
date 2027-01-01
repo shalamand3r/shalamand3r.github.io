@@ -9,20 +9,46 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Fix Group FaceTime, SharePlay, and Live Captions! (iOS 17.x)",
+          "markdown": "Fix Group FaceTime, SharePlay, Live Captions, and FaceTime Handoff! (iOS 17.x)",
           "useSpacing": true
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{176, 350}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/fixmyfacetime-lock.webp",
+              "accessibilityText": "FaceTime Patched notification on the lock screen"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/fixmyfacetime-call.webp",
+              "accessibilityText": "Group FaceTime call with Alex, Sam, and Jo"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/fixmyfacetime-shareplay.webp",
+              "accessibilityText": "Listening to a playlist together with SharePlay"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/fixmyfacetime-captions.webp",
+              "accessibilityText": "Live Captions in a Group FaceTime call"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
-          "markdown": "FixMyFaceTime fixes Group FaceTime, SharePlay, and Live Captions by bumping `x-protocol-version` to `1850` during FaceTime registration in `identityservicesd`.",
+          "markdown": "FixMyFaceTime fixes Group FaceTime, SharePlay, Live Captions, and FaceTime Handoff by bumping `x-protocol-version` to `1850` during FaceTime registration in `identityservicesd`.",
           "useSpacing": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**Important:** After installing (or uninstalling), `identityservicesd` restarts automatically (do a **userspace reboot** if needed; a regular respring does not restart it). Then go to **Settings → FaceTime**, turn FaceTime **off for 5 seconds**, and turn it back **on** (or sign out and back in) so your device re-registers.",
+          "markdown": "**Important:** FaceTime patches itself after you install, update, or restart and jailbreak. Just wait for the **FaceTime Patched** notification, which usually takes about 10 seconds. If you get **FaceTime Not Patched**, tap it to see why, then go to **Settings → FaceTime**, turn FaceTime **off for 5 seconds**, and turn it back **on**. If FaceTime is on and nothing shows up, do a **userspace reboot** (a regular respring isn't enough).\n\nAfter uninstalling, turn FaceTime **off for 5 seconds** and back **on** to go back to normal.",
           "useSpacing": true
         },
         {
@@ -50,7 +76,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.3\n- Now refuses to install on NathanLR and RootHide Bootstrap (they can't load tweaks into `identityservicesd`, so it never worked there)\n- Improved code signing for newer iPhones\n\n### Version 1.0.2\n- Automatically restarts `identityservicesd` on install and uninstall so the tweak actually loads (a normal respring only restarts SpringBoard)\n\n### Version 1.0.1\n- Now only installs on iOS 17 (it never did anything on iOS 18+)\n\n### Version 1.0\n- Initial release",
+          "markdown": "### Version 1.1.0\n- No more turning FaceTime off and on! It now patches itself after you install, update, or restart and jailbreak\n- Sends you a notification when it's done. If it didn't work, tap it to see why\n- Waits until FaceTime, your SIM, and your internet are ready\n- Does nothing if FaceTime is off\n\n### Version 1.0.3\n- Now refuses to install on NathanLR and RootHide Bootstrap (they can't load tweaks into `identityservicesd`, so it never worked there)\n- Improved code signing for newer iPhones\n\n### Version 1.0.2\n- Automatically restarts `identityservicesd` on install and uninstall so the tweak actually loads (a normal respring only restarts SpringBoard)\n\n### Version 1.0.1\n- Now only installs on iOS 17 (it never did anything on iOS 18+)\n\n### Version 1.0\n- Initial release",
           "useSpacing": true
         }
       ]
