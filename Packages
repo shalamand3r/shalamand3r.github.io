@@ -1574,6 +1574,24 @@ MD5sum: 6fb059feb42ffcc5d21ed0e34e744cc0
 SHA1: e4987508dab1b4c03589559be086c7e6bd2ffc36
 SHA256: 9599d3145b5b8ba340fe36156b7deeca2b3cc9c002d9ca6aa4c9d09c13d7b662
 
+Package: com.shalamand3r.colorboardreborn
+Name: ColorBoardReborn
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Depends: ellekit, firmware (>= 15.0)
+Description: Adaptive keyboard colors matching the active app
+Icon: https://shalamand3r.github.io/icons/colorboardreborn.png
+SileoDepiction: https://shalamand3r.github.io/depictions/colorboardreborn.json
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Installed-Size: 169
+Filename: ./debs/colorboardreborn/com.shalamand3r.colorboardreborn_1.0.2_iphoneos-arm64.deb
+Size: 24078
+MD5sum: e619c41523324c4a986e9a216b2d2638
+SHA1: d6332d1b1abe1c9d9e992c717a7c695b14a68882
+SHA256: 92212e35d74790ca7ccb08585a400345a78053dc3ea116ecb66453dc9d081eb1
+
 Package: com.shalamand3r.fixmyfacetime
 Name: FixMyFaceTime
 Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 17.0), firmware (<< 18.0)

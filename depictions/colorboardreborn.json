@@ -1,7 +1,7 @@
 {
   "minVersion": "0.1",
   "headerImage": "https://shalamand3r.github.io/banners/colorboardreborn.png",
-  "tintColor": "#f95bfb",
+  "tintColor": "#87d51f",
   "tabs": [
     {
       "class": "DepictionStackView",
@@ -16,8 +16,34 @@
           "class": "DepictionSeparatorView"
         },
         {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{176, 350}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/colorboardreborn-messages.webp",
+              "accessibilityText": "Green keyboard in Messages"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/colorboardreborn-safari.webp",
+              "accessibilityText": "Blue keyboard in Safari, with the address bar"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/colorboardreborn-calendar.webp",
+              "accessibilityText": "Red keyboard in Calendar"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/colorboardreborn-reminders.webp",
+              "accessibilityText": "Orange keyboard in Reminders, with the toolbar"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
-          "markdown": "ColorBoardReborn tints the keyboard backdrop with the dominant color of the active app's icon and uses the dark frosted keyboard style so keys stay translucent glass across the keyboard, predictive bar, and dock bar.",
+          "markdown": "- Every app gets its **own keyboard color**, from its icon\n- Colors the keys and suggestions",
           "useSpacing": true
         },
         {
@@ -45,7 +71,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### Version 1.0.1\n- Skip all gray and white pixels when picking an app icon's dominant color\n- Fix hue wrap so red icons aren't split across bins\n- Override inherited methods cleanly without touching the parent class",
+          "markdown": "### Version 1.0.2\n- The suggestion that's about to be filled in is no longer gray\n- Color the area behind Safari's address bar\n- Color toolbars right above the keys, like in Reminders\n- New icon\n\n### Version 1.0.1\n- Skip all gray and white pixels when picking an app icon's dominant color\n- Fix hue wrap so red icons aren't split across bins\n- Override inherited methods cleanly without touching the parent class",
           "useSpacing": true
         },
         {

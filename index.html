@@ -259,7 +259,7 @@ dialog::-webkit-scrollbar { display: none; }
 dialog div { flex: 0 0 100%; display: grid; place-items: center; scroll-snap-align: center; scroll-snap-stop: always; }
 dialog:focus-visible { outline: 0; }
 dialog::backdrop { background: rgba(0, 0, 0, .75); }
-dialog img { max-width: 94vw; max-height: 94vh; max-height: 94dvh; }
+dialog img { width: 94vw; height: 94vh; height: 94dvh; object-fit: contain; }
 
 .front { z-index: 3; position: fixed; inset: 0; overflow: hidden; contain: strict; pointer-events: none; user-select: none; -webkit-user-select: none; }
 .front span { position: absolute; left: 0; top: 0; line-height: 1; }
@@ -395,7 +395,7 @@ function markdown(text) {
 }
 
 function shots(view) {
-    const height = +(/,\s*([\d.]+)/.exec(view.itemSize) || [])[1] || 350;
+    const [width, height] = (view.itemSize || '').match(/[\d.]+/g) || [176, 350];
     const images = [];
     return el('div', { className: 'shots' }, ...view.screenshots.map((shot, at) => {
         const image = el('img', { src: local(shot.url), alt: shot.accessibilityText || 'Screenshot', loading: 'lazy', decoding: 'async' });
@@ -403,6 +403,7 @@ function shots(view) {
         images.push(image);
         button.style.height = height + 'px';
         image.style.borderRadius = (view.itemCornerRadius || 0) + 'px';
+        image.style.aspectRatio = `auto ${width} / ${height}`;
         return button;
     }));
 }
