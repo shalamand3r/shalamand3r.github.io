@@ -1,6 +1,7 @@
 {
   "minVersion": "0.1",
-  "tintColor": "#ff7fbd",
+  "headerImage": "https://shalamand3r.github.io/banners/corelyrics.png",
+  "tintColor": "#ff86c0",
   "tabs": [
     {
       "class": "DepictionStackView",
@@ -34,6 +35,11 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 2.0.1\n- Duets from Musixmatch now show who sings each line in Apple Music, with LyricBridge",
+          "useSpacing": true
+        },
         {
           "class": "DepictionMarkdownView",
           "markdown": "### Version 2.0\n- Finds lyrics for more songs, even with common titles or several artists\n- Lyrics match the length of your song better\n- Credits are no longer shown as lyrics\n- Uses less data, also when you skip through songs\n- Picks up again by itself after you were offline",

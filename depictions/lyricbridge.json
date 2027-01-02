@@ -1,6 +1,7 @@
 {
   "minVersion": "0.1",
-  "tintColor": "#ff7fbd",
+  "headerImage": "https://shalamand3r.github.io/banners/lyricbridge.png",
+  "tintColor": "#ff86c0",
   "tabs": [
     {
       "class": "DepictionStackView",

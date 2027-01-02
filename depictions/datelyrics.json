@@ -1,7 +1,7 @@
 {
   "minVersion": "0.1",
   "headerImage": "https://shalamand3r.github.io/banners/datelyrics.png",
-  "tintColor": "#ff7fbd",
+  "tintColor": "#ff86c0",
   "tabs": [
     {
       "class": "DepictionStackView",

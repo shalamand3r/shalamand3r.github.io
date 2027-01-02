@@ -5,7 +5,7 @@
 ### Featured Tweaks
 
 [![](https://img.shields.io/badge/FindMyStalker-2acf75?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/shalamand3r/FindMyStalker)
-[![](https://img.shields.io/badge/DateLyrics-ff7fbd?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/shalamand3r/DateLyrics)
+[![](https://img.shields.io/badge/DateLyrics-ff86c0?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/shalamand3r/DateLyrics)
 [![](https://img.shields.io/badge/CarDots-c174ff?style=for-the-badge&logo=cardano&logoColor=white)](https://github.com/shalamand3r/CarDots)
 
 ---
