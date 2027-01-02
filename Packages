@@ -1972,3 +1972,22 @@ Size: 646060
 MD5sum: 0ff5d59e05e1274f473c5ac8ac5d193b
 SHA1: 952879c2b800407d5eb4f8b04a52b24252c2b0eb
 SHA256: fe12fb40e17ae04de577bdcabad1b4c92e6e6fb49b2672d6d6c66f5c57e3880b
+
+Package: com.shalamand3r.afterglow
+Name: Afterglow
+Depends: ellekit | mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.0)
+Suggests: com.shalamand3r.pobble
+Description: New Siri animations for iOS 16 and 17!
+Icon: https://shalamand3r.github.io/icons/afterglow.png
+SileoDepiction: https://shalamand3r.github.io/depictions/afterglow.json
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 0.1
+Installed-Size: 5052
+Filename: ./debs/afterglow/com.shalamand3r.afterglow_0.1_iphoneos-arm64.deb
+Size: 1601864
+MD5sum: dd351d9dd66a5be1cfa1f1923cf11ac9
+SHA1: 37c1229a899a2e96d95fc3acf021e2068d0c8420
+SHA256: 1cf9f29a693e190d258f0deabf446496127dd4d5c7f1b1820b1bb3874ac5909e

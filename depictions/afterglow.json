@@ -1,0 +1,93 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://shalamand3r.github.io/banners/afterglow.png",
+  "tintColor": "#dba7c8",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "New Siri animations for iOS 16 and 17! (iOS 16.0+)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{176, 350}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/afterglow-ios18-answer.webp",
+              "accessibilityText": "iOS 18 style: what you asked, the answer, and the glow around the edge"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/afterglow-ios18-typing.webp",
+              "accessibilityText": "iOS 18 style: Type to Siri"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/afterglow-ios27-listening.webp",
+              "accessibilityText": "iOS 27 style: the drop of glass while Siri listens"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/afterglow-ios27-thinking.webp",
+              "accessibilityText": "iOS 27 style: Siri is looking into it"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/afterglow-ios27-answer.webp",
+              "accessibilityText": "iOS 27 style: an answer about the weather"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/afterglow-ios27-search.webp",
+              "accessibilityText": "iOS 27 style: Search or Ask finds apps"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/afterglow-settings.webp",
+              "accessibilityText": "Afterglow’s settings, with a live preview"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **iOS 18:** the wave from the side button, and the glow around the edge that follows your voice\n- **iOS 27:** a drop of glass out of the Dynamic Island or the notch, with **Search or Ask**\n- Answers, cards and **Type to Siri** in the style you choose\n- Haptics, the sound of iOS 18, and HDR on screens that can do it\n- Works sideways and in **CarPlay**",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*This tweak doesn't bring Apple Intelligence. Siri is still stupid.*",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Support me on Ko-fi",
+          "action": "https://ko-fi.com/shalamand3r",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 0.1\n- Initial release.",
+          "useSpacing": true
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}
