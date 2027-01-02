@@ -43,12 +43,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "FixMyFaceTime fixes Group FaceTime, SharePlay, Live Captions, and FaceTime Handoff by bumping `x-protocol-version` to `1850` during FaceTime registration in `identityservicesd`.",
-          "useSpacing": true
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**Important:** FaceTime patches itself after you install, update, or restart and jailbreak. Just wait for the **FaceTime Patched** notification, which usually takes about 10 seconds. If you get **FaceTime Not Patched**, tap it to see why, then go to **Settings → FaceTime**, turn FaceTime **off for 5 seconds**, and turn it back **on**. If FaceTime is on and nothing shows up, do a **userspace reboot** (a regular respring isn't enough).\n\nAfter uninstalling, turn FaceTime **off for 5 seconds** and back **on** to go back to normal.",
+          "markdown": "- Patches FaceTime by itself after you install, update, or restart and jailbreak\n- Sends you a **FaceTime Patched** notification when it's done, usually in about 10 seconds\n- Bumps `x-protocol-version` to `1850` when `identityservicesd` registers FaceTime",
           "useSpacing": true
         },
         {
@@ -56,7 +51,15 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "*Tested on iOS 17.0 with Dopamine. iOS 17.0.1+ is untested. Doesn't work on NathanLR or RootHide Bootstrap. YMMV.*",
+          "markdown": "- **FaceTime Not Patched?** Tap it to see why, then turn FaceTime off for 5 seconds and back on in **Settings → FaceTime**\n- **No notification?** Make sure FaceTime is on and you have internet, then do a **userspace reboot** (a respring isn't enough)\n- **Uninstalled it?** Turn FaceTime off for 5 seconds and back on to go back to normal",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*FixMyFaceTime doesn't support NathanLR/RootHide Bootstrap.*",
           "useSpacing": true
         },
         {

@@ -31,7 +31,15 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "RelayRace fixes iCloud Private Relay (Safari, Mail) on iOS by patching `networkserviceproxy` so configuration validation can complete normally.",
+          "markdown": "- Gets Private Relay working again in Safari and Mail\n- Makes `networkserviceproxy` accept the Private Relay setup by skipping its signature and certificate checks\n- No reboot or respring needed",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*NathanLR is no longer supported. The last version for it is 1.1.*",
           "useSpacing": true
         },
         {

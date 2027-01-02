@@ -31,6 +31,14 @@
         },
         {
           "class": "DepictionMarkdownView",
+          "markdown": "- The needle glides smoothly as you turn\n- **Easy on your battery:** the compass turns off when the icon isn't showing, and in Low Power Mode\n- Nothing to set up",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "*This is a **fork** of Skitty's original [LiveSafari](https://github.com/Skittyblock/LiveSafari) for rootless jailbreaks.*",
           "useSpacing": true
         },
