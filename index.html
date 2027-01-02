@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>shalaREPO</title>
 <meta name="description" content="shalamand3r's jailbreak tweaks for iOS 15 and later. Add the repo to Sileo or Zebra.">
+<meta property="og:title" content="shalaREPO">
+<meta property="og:description" content="Jailbreak tweaks for iOS 15 and later. Add the repo to Sileo or Zebra.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shalamand3r.github.io/">
+<meta property="og:image" content="https://shalamand3r.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#fbf4f4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#140f0f" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -108,14 +116,11 @@ button { cursor: pointer; border: 0; background: none; padding: 0; }
 .logo {
     width: 84px;
     height: 84px;
-    border-radius: 22px;
-    overflow: hidden;
     margin: 0 auto 10px;
     display: block;
-    transform: rotate(calc(-3deg + var(--spin, 0deg))) scale(var(--grow, 1));
-    transition: transform .55s cubic-bezier(.3, .2, .2, 1);
+    transition: transform .25s ease-out;
 }
-.logo img { width: 100%; height: 100%; object-fit: cover; }
+.logo img { width: 100%; height: 100%; object-fit: cover; border-radius: 22px; transform: rotate(-3deg); }
 .hero h1 {
     font-size: 2.4rem;
     line-height: 1.15;
@@ -167,7 +172,7 @@ button { cursor: pointer; border: 0; background: none; padding: 0; }
     .tip:hover { color: var(--text); }
     .pill:hover, .fresh:hover, .banner:hover, .shots button:hover, #back:hover { transform: scale(1.03); }
     .button:hover, .tweak:hover { transform: scale(1.015); }
-    .logo:hover { --grow: 1.05; }
+    .logo:hover { transform: scale(1.05); }
 }
 .pill:active, .button:active, .fresh:active, .banner:active, .shots button:active, #back:active { transform: scale(.98); }
 .tweak:active { transform: scale(.99); }
@@ -188,14 +193,15 @@ button { cursor: pointer; border: 0; background: none; padding: 0; }
 .search::placeholder { color: var(--dim); }
 .list { padding: 6px; }
 .tweak { display: flex; align-items: center; gap: 12px; padding: 9px 10px; border-radius: 20px; min-height: 64px; }
+.tweak + .tweak { margin-top: 4px; }
 .tweak:hover, .tweak[aria-current] { background: var(--press); }
 .icon { flex: none; width: 48px; height: 48px; border-radius: 11px; overflow: hidden; background: var(--press); }
 .icon img { width: 100%; height: 100%; object-fit: cover; }
 .letter { display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 1.4em; background: linear-gradient(135deg, var(--one), var(--two)); }
 .text { min-width: 0; flex: 1; }
-.text b, .text small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.text b { font-weight: 750; line-height: 1.3; }
-.text small { color: var(--dim); font-size: .87rem; }
+.text b, .text small { display: block; overflow: hidden; text-overflow: ellipsis; line-height: 1.3; }
+.text b { font-weight: 750; white-space: nowrap; }
+.text small { color: var(--dim); font-size: .87rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
 .version { color: var(--dim); font-size: .82rem; }
 details { margin-top: var(--gap); }
 summary { cursor: pointer; padding: 6px 6px 10px; font-weight: 750; color: var(--dim); }
@@ -206,7 +212,7 @@ summary { cursor: pointer; padding: 6px 6px 10px; font-weight: 750; color: var(-
 .fresh .art { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--press); }
 .fresh .letter { font-size: 2.6rem; background: linear-gradient(135deg, var(--one), var(--two)); }
 .fresh .text { display: block; padding: 12px 16px 14px; }
-.fresh .text small { white-space: normal; }
+.fresh .text small { -webkit-line-clamp: none; }
 
 #detail { order: 1; overflow: hidden; outline: 0; animation: fade .2s; }
 @keyframes fade { from { opacity: 0; } }
@@ -247,7 +253,10 @@ summary { cursor: pointer; padding: 6px 6px 10px; font-weight: 750; color: var(-
 .info dd a { text-decoration: underline; text-underline-offset: 3px; }
 .empty { padding: 26px; text-align: center; color: var(--dim); }
 
-dialog { border: 0; padding: 0; background: none; max-width: 94vw; max-height: 94vh; max-height: 94dvh; }
+dialog { border: 0; padding: 0; background: none; width: 100%; height: 100%; max-width: none; max-height: none; overflow: auto hidden; overscroll-behavior: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+dialog[open] { display: flex; }
+dialog::-webkit-scrollbar { display: none; }
+dialog div { flex: 0 0 100%; display: grid; place-items: center; scroll-snap-align: center; scroll-snap-stop: always; }
 dialog:focus-visible { outline: 0; }
 dialog::backdrop { background: rgba(0, 0, 0, .75); }
 dialog img { max-width: 94vw; max-height: 94vh; max-height: 94dvh; }
@@ -291,7 +300,7 @@ dialog img { max-width: 94vw; max-height: 94vh; max-height: 94dvh; }
     </main>
 </div>
 <div class="front" aria-hidden="true"></div>
-<dialog aria-label="Screenshot"><img alt=""></dialog>
+<dialog aria-label="Screenshots"></dialog>
 
 <script>
 const REPO = 'https://shalamand3r.github.io/';
@@ -387,13 +396,22 @@ function markdown(text) {
 
 function shots(view) {
     const height = +(/,\s*([\d.]+)/.exec(view.itemSize) || [])[1] || 350;
-    return el('div', { className: 'shots' }, ...view.screenshots.map(shot => {
+    const images = [];
+    return el('div', { className: 'shots' }, ...view.screenshots.map((shot, at) => {
         const image = el('img', { src: local(shot.url), alt: shot.accessibilityText || 'Screenshot', loading: 'lazy', decoding: 'async' });
-        const button = el('button', { onclick() { Object.assign($('dialog img'), { src: image.src, alt: image.alt }); $('dialog').showModal(); } }, image);
+        const button = el('button', { onclick: () => zoom(images, at) }, image);
+        images.push(image);
         button.style.height = height + 'px';
         image.style.borderRadius = (view.itemCornerRadius || 0) + 'px';
         return button;
     }));
+}
+
+function zoom(images, at) {
+    const box = $('dialog');
+    box.replaceChildren(...images.map(image => el('div', {}, el('img', { src: image.src, alt: image.alt }))));
+    box.showModal();
+    box.scrollLeft = at * box.clientWidth;
 }
 
 function button(view) {
@@ -541,7 +559,7 @@ function list() {
     $('#mine').replaceChildren(...mine.length ? mine.map(line) : [el('p', { className: 'empty' }, 'Nothing found')]);
     $('#archive').replaceChildren(...old.map(line));
     $('#old').hidden = !old.length;
-    if (words) $('#old').open = old.length > 0;
+    $('#old').open = words && old.length;
     return mine;
 }
 
@@ -568,6 +586,12 @@ async function start() {
 
 $('.search').oninput = list;
 $('dialog').onclick = () => $('dialog').close();
+$('dialog').onkeydown = event => {
+    const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key], box = event.currentTarget;
+    if (!step) return;
+    event.preventDefault();
+    box.scrollLeft += step * box.clientWidth;
+};
 $('.copy').onclick = async event => {
     const button = event.currentTarget;
     const say = (done, label) => { button.classList.toggle('done', done); button.title = button.ariaLabel = label; };
@@ -578,7 +602,7 @@ $('.copy').onclick = async event => {
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const random = (from, to) => from + Math.random() * (to - from);
-let spin = 0;
+let spin;
 
 // the browser gets the whole path at once so no code runs while they fly
 function toss(x, y) {
@@ -595,8 +619,9 @@ function toss(x, y) {
 
 $('.logo').onclick = event => {
     const logo = event.currentTarget, box = logo.getBoundingClientRect();
-    logo.style.setProperty('--spin', `${spin += 360}deg`);
-    if (!calm) for (let i = 0; i < 6; i++) toss(box.left + box.width / 2, box.top + box.height / 2);
+    if (calm) return;
+    if (spin?.playState !== 'running') spin = logo.firstElementChild.animate({ transform: ['rotate(-3deg)', 'rotate(357deg)'] }, { duration: 550, easing: 'cubic-bezier(.3, .2, .2, 1)' });
+    for (let i = 0; i < 6; i++) toss(box.left + box.width / 2, box.top + box.height / 2);
 };
 
 start();
