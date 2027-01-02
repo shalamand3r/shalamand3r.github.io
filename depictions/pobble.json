@@ -1,0 +1,77 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://shalamand3r.github.io/banners/pobble.png",
+  "tintColor": "#bf70ff",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "iOS 18's button pop-outs for iOS 16 and 17! (iOS 16.0+)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 16,
+          "itemSize": "{176, 350}",
+          "screenshots": [
+            {
+              "url": "https://shalamand3r.github.io/media/pobble-volume.webp",
+              "accessibilityText": "Volume up pushes the edge of the screen and the volume slider"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/pobble-side.webp",
+              "accessibilityText": "The side button pushes the edge of the screen"
+            },
+            {
+              "url": "https://shalamand3r.github.io/media/pobble-lock-screen.webp",
+              "accessibilityText": "Volume down on the Lock Screen"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- The edge of your screen moves with every button you press, like in iOS 18\n- Works with the **side button**, **volume buttons**, and **Action button**\n- Doesn't appear in your own screenshots",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*Companion tweak for [Afterglow](https://github.com/shalamand3r/Afterglow).*",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Support me on Ko-fi",
+          "action": "https://ko-fi.com/shalamand3r",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Version 1.0\n- Initial release.",
+          "useSpacing": true
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView"
+}
