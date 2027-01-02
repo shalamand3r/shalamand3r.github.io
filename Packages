@@ -2009,6 +2009,23 @@ MD5sum: aa5eaf20a04fdde548f578060544eee7
 SHA1: 635fbdefd473f41a15e34293b23926215335ed78
 SHA256: a6128f40497fc98678bbf26bd3580c60a7cb3baa3cf0b36c49fb35aef6f0537b
 
+Package: com.shalamand3r.encore
+Name: Encore
+Depends: firmware (>= 16.0), ellekit | mobilesubstrate (>= 0.9.5000), preferenceloader
+Description: Discord RPC for music!
+Icon: https://shalamand3r.github.io/icons/encore.png
+SileoDepiction: https://shalamand3r.github.io/depictions/encore.json
+Maintainer: shalamand3r
+Author: shalamand3r
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Filename: ./debs/encore/com.shalamand3r.encore_1.0.1_iphoneos-arm64.deb
+Size: 547474
+MD5sum: e57dedc145b006341d0ae8659fbe40e5
+SHA1: 1a8a61888102e44d5e5d602d47c73880bc377e2c
+SHA256: 78b897a39910698f79be8dfe37b30199d1079077a28a621e5bca2fdf2d9c62ad
+
 Package: com.shalamand3r.corelyrics
 Name: CoreLyrics
 Description: Finds lyrics for DateLyrics and LyricBridge, and keeps them for offline use.
